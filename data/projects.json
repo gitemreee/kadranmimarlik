@@ -1,0 +1,27 @@
+{
+  "_aciklama": "Portföy verisi. type: 'gercek' (tamamlanmış KADRAN projesi) veya 'konsept' (görselleştirme). Gerçek projeleri bu yapıda ekleyin; boş alanlar sayfada gösterilmez.",
+  "_kategoriler": ["hospitality", "architecture", "interior", "renovation", "timber", "furniture", "commercial", "residential", "outdoor"],
+  "projects": [
+    {"slug": "konsept-sahil-villasi", "type": "konsept", "title": "Sahil Villası — Konsept", "location": "", "categories": ["residential", "architecture", "outdoor"],
+     "scope": "Mimari konsept ve dış mekân kurgusu", "area_m2": "", "approach": "Cam cephe, kontrollü gün ışığı ve havuzla bütünleşen yaşam alanları.",
+     "materials": ["Brüt beton", "Koyu ahşap kaplama", "Cam"], "image": "villa-dusk", "before_image": "", "delivery": "", "technical": ""},
+    {"slug": "konsept-ege-villasi", "type": "konsept", "title": "Ege Villası — Konsept", "location": "", "categories": ["residential", "architecture"],
+     "scope": "Mimari konsept", "area_m2": "", "approach": "Taş ve ahşabın sade bir hacimde buluştuğu, peyzajla iç içe plan.",
+     "materials": ["Doğal taş", "Ahşap", "Sürme cam doğrama"], "image": "villa", "before_image": "", "delivery": "", "technical": ""},
+    {"slug": "konsept-konut-cephesi", "type": "konsept", "title": "Konut Cephesi — Konsept", "location": "", "categories": ["architecture", "timber"],
+     "scope": "Cephe tasarımı", "area_m2": "", "approach": "Düşey ahşap panjurlarla güneş kontrolü ve mahremiyet.",
+     "materials": ["Ahşap panjur", "Taş panel", "Cam korkuluk"], "image": "konut", "before_image": "", "delivery": "", "technical": ""},
+    {"slug": "konsept-yonetici-ofisi", "type": "konsept", "title": "Yönetici Ofisi — Konsept", "location": "", "categories": ["interior", "commercial", "furniture"],
+     "scope": "İç mimari konsept", "area_m2": "", "approach": "Ceviz panel duvarlar ve lineer aydınlatma ile sakin bir çalışma ortamı.",
+     "materials": ["Ceviz kaplama", "Mermer", "Pirinç detay"], "image": "ofis", "before_image": "", "delivery": "", "technical": ""},
+    {"slug": "konsept-cephe-yenileme", "type": "konsept", "title": "Cephe Yenileme — Konsept", "location": "", "categories": ["renovation", "commercial", "architecture"],
+     "scope": "Cephe renovasyonu konsepti", "area_m2": "", "approach": "Alüminyum ve cam giydirme cephe, gece aydınlatmasıyla kimlik.",
+     "materials": ["Alüminyum", "Cam", "LED aydınlatma"], "image": "cephe", "before_image": "", "delivery": "", "technical": ""},
+    {"slug": "konsept-restoran", "type": "konsept", "title": "Restoran — Konsept", "location": "", "categories": ["hospitality", "interior", "commercial"],
+     "scope": "İç mimari konsept", "area_m2": "", "approach": "Kemerli açıklıklar, sıcak tonlar ve terasla bütünleşen salon.",
+     "materials": ["Mermer tezgâh", "Ahşap", "Terrakota tonlu sıva"], "image": "cafe", "before_image": "", "delivery": "", "technical": ""},
+    {"slug": "konsept-dag-evi", "type": "konsept", "title": "Dağ Evi — Konsept", "location": "", "categories": ["residential", "timber", "architecture"],
+     "scope": "Mimari konsept", "area_m2": "", "approach": "Siyah ahşap kaplama ve geniş üçgen cam cephe.",
+     "materials": ["Siyah ahşap kaplama", "Cam"], "image": "dagevi", "before_image": "", "delivery": "", "technical": ""}
+  ]
+}
