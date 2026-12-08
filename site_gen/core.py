@@ -10,6 +10,8 @@ INSTAGRAM = "https://www.instagram.com/kadranmimarlik/"
 PHONE = "+90 553 543 53 42"
 PHONE_TEL = "+905535435342"
 WHATSAPP = "905535435342"
+# Google Search Console HTML etiketi doğrulama kodu (content="..." içindeki değer)
+GSC_TOKEN = ""
 ASSET_V = "20261208"
 
 def esc(s):
@@ -216,7 +218,7 @@ def layout(p):
 <meta name="twitter:title" content="%(title)s">
 <meta name="twitter:description" content="%(desc)s">
 <meta name="twitter:image" content="%(og)s">
-<meta name="theme-color" content="#1E2023">
+%(gsc)s<meta name="theme-color" content="#1E2023">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
@@ -239,7 +241,8 @@ def layout(p):
 """ % dict(lang=lang, dir=' dir="rtl"' if lang == "ar" else "", title=esc(title), desc=esc(p["desc"]), robots=robots, canonical=canonical,
            alt_links=alt_links, ogtype=p.get("ogtype", "website"), oglocale="en_GB" if lang == "en" else "tr_TR", og=og, v=ASSET_V,
            head_script=HEAD_SCRIPT, ld=ld, header=header(lang, alt_url, p.get("current")), body=p["body"], footer=footer(lang),
-           cookie=cookie_banner(lang), extra=extra)
+           cookie=cookie_banner(lang), extra=extra,
+           gsc=('<meta name="google-site-verification" content="%s">\n' % esc(GSC_TOKEN)) if GSC_TOKEN else "")
 
 # ------------------------------------------------------------------ şema
 ORG_ID = BASE + "/#organization"
