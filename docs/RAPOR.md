@@ -87,7 +87,7 @@ Ayrıca `www.kadranmimarlik.com` → `kadranmimarlik.com` (301).
 | Iroko hesaplayıcı | 100 m², 21×140 mm, 6 mm derz, %10 fire → 2,22 m³; 1.798 klips (elle doğrulandı) |
 | Form doğrulama | Boş adımda ilerleme engelleniyor, hatalı alanlar `aria-invalid` ile işaretleniyor |
 | Erişilebilirlik | İçeriğe geç bağlantısı, klavye ile menü (Esc kapatır), görünür odak, form etiketleri, `prefers-reduced-motion` |
-| Sayfa ağırlığı | JS framework yok; CSS ~20 KB, JS ~15 KB (sıkıştırmasız) |
+| Sayfa ağırlığı | JS framework yok; CSS ~26 KB, JS ~23 KB (sıkıştırmasız, gzip ile çok daha küçük) |
 
 **Yapılamayan:** Bu oturumun ağ kısıtı nedeniyle canlı sitede Lighthouse/PageSpeed ölçümü yapılamadı. Yayından sonra PageSpeed Insights ile LCP/CLS/INP ölçülmeli (beklenti: statik HTML olduğu için iyi; en büyük risk hero görseli).
 
