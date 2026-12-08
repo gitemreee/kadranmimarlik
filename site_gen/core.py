@@ -11,7 +11,7 @@ PHONE = "+90 553 543 53 42"
 PHONE_TEL = "+905535435342"
 WHATSAPP = "905535435342"
 # Google Search Console HTML etiketi doğrulama kodu (content="..." içindeki değer)
-GSC_TOKEN = ""
+GSC_TOKEN = "iVBqzHqL8S7HgJca_lIr3Wjrudko5MIrvJ3yjfDWYfE"
 ASSET_V = "20261208"
 
 def esc(s):
