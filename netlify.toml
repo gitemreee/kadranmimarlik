@@ -8,7 +8,7 @@
 
 # Konsept görseller Higgsfield CDN'inde; Netlify Image CDN ile WebP/AVIF + yeniden boyutlandırma
 [images]
-  remote_images = ["https://d8j0ntlcm91z4\\.cloudfront\\.net/.*"]
+  remote_images = ["https://d8j0ntlcm91z4\\.cloudfront\\.net/.*", "https://d2ol7oe51mr4n9\\.cloudfront\\.net/.*"]
 
 [[headers]]
   for = "/*"

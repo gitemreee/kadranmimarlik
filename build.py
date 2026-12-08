@@ -7,6 +7,7 @@ from content.services_tr import SERVICES, GROUP_ORDER
 from content.locations_tr import LOCATIONS, OFFICE_NOTE, REGIONS_1, REGIONS_2, REGION_LINKS
 from content.blog_tr import POSTS
 from content.en import EN_PAGES, INTL_NOTE
+from content.gcc import GCC, MODEL
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(ROOT, "dist")
@@ -29,14 +30,12 @@ def render(path, title, desc, body, lang="tr", group="pages", alternates=None, s
                     current=current, extra_js=extra_js or [], ogtype=ogtype, og_image=og_image))
     write(path, h, lang, group, alternates, index=not noindex)
 
-def svc_card(slug, lang="tr"):
+def svc_card(slug, lang="tr", label=None, num=None, go="İncele →"):
     s = SERVICES[slug]
-    if s.get("img"):
-        media = '<div class="svc-img">%s</div>' % img(s["img"], lang, "(max-width: 560px) 100vw, (max-width: 1060px) 50vw, 25vw")
-    else:
-        media = '<div class="svc-img svc-noimg%s"%s</div>' % (" wood" if s.get("woodcard") else "", lab(s["group"], "tr"))
-    return ('<a class="svc rv" href="%s">%s<div class="svc-b"><h3>%s</h3><p>%s</p><span class="go">İncele →</span></div></a>'
-            % (u(slug), media, esc(s["name"]), esc(s["card"])))
+    media = '<div class="svc-img">%s</div>' % img(s["img"], lang, "(max-width: 560px) 100vw, (max-width: 1060px) 50vw, 25vw")
+    n = '<span class="num">%02d</span>' % num if num else ""
+    return ('<a class="svc rv" href="%s">%s%s<div class="svc-b"><h3>%s</h3><p>%s</p><span class="go">%s</span></div></a>'
+            % (u(slug), media, n, esc(label or s["name"]), esc(s["card"]), go))
 
 def rel_links(slugs, lang="tr"):
     out = []
@@ -59,18 +58,12 @@ def steps_html(steps):
 
 # =================================================================== ANA SAYFA (TR)
 def build_home():
-    hosp = ["otel-renovasyonu", "otel-ic-mimari", "otel-mobilyalari", "iroko-decking", "havuz-kenari-decking", "anahtar-teslim-otel-renovasyonu", "otel-cephe-renovasyonu", "restoran-renovasyonu"]
+    hosp = ["otel-renovasyonu", "otel-ic-mimari", "otel-mobilyalari", "iroko-decking", "ahsap-pergola", "anahtar-teslim-otel-renovasyonu", "otel-cephe-renovasyonu", "restoran-renovasyonu"]
     # Brif: 8 hizmet kartı
     labels = {"otel-renovasyonu": "Otel Renovasyonu", "otel-ic-mimari": "Mimari ve İç Mimari", "otel-mobilyalari": "Otel Mobilyaları",
-              "iroko-decking": "Ahşap ve Iroko Uygulamaları", "havuz-kenari-decking": "Decking ve Pergola", "anahtar-teslim-otel-renovasyonu": "Anahtar Teslim Projeler",
+              "iroko-decking": "Ahşap ve Iroko Uygulamaları", "ahsap-pergola": "Decking ve Pergola", "anahtar-teslim-otel-renovasyonu": "Anahtar Teslim Projeler",
               "otel-cephe-renovasyonu": "Cephe Renovasyonu", "restoran-renovasyonu": "Restoran ve Ticari Mekânlar"}
-    cards = ""
-    for sl in hosp:
-        s = SERVICES[sl]
-        media = ('<div class="svc-img">%s</div>' % img(s["img"], "tr", "(max-width: 560px) 100vw, (max-width: 1060px) 50vw, 25vw")) if s.get("img") else \
-                '<div class="svc-img svc-noimg%s"%s</div>' % (" wood" if s.get("woodcard") else "", lab(s["group"], "tr"))
-        cards += ('<a class="svc rv" href="%s">%s<div class="svc-b"><h3>%s</h3><p>%s</p><span class="go">İncele →</span></div></a>'
-                  % (u(sl), media, esc(labels[sl]), esc(s["card"])))
+    cards = "".join(svc_card(sl, label=labels[sl], num=i + 1) for i, sl in enumerate(hosp))
     why = [("Tek noktadan yönetim", "Mimari tasarım, üretim, tedarik ve uygulama aynı proje yönetimi altında; tek muhatap, tek sorumluluk."),
            ("Özel üretim kabiliyeti", "Sabit ve hareketli mobilya, ahşap ve iroko uygulamaları projeye göre atölyede üretilir ve numuneyle onaylanır."),
            ("Global tedarik yaklaşımı", "Şartnameye uygun ürünleri farklı kaynaklardan karşılaştırarak tedarik eden, gelişen bir tedarik ağı."),
@@ -102,7 +95,20 @@ def build_home():
   <div class="wrap">
     <div class="sec-head rv"><div><p class="label">Hizmetler</p><h2 id="h-svc">Oteller ve ticari yapılar için uçtan uca yetkinlik</h2></div>
     <p>Her hizmet ayrı ayrı veya tek bir anahtar teslim sözleşme altında sunulabilir. Tüm hizmetler için <a class="link-arrow" href="/hizmetler/">hizmetler sayfasına →</a></p></div>
-    <div class="svc-grid">%(cards)s</div>
+    <div class="svc-grid v2">%(cards)s</div>
+  </div>
+</section>
+
+<section class="sec-tight" style="padding-top:0">
+  <div class="wrap">
+    <div class="mosaic rv">
+      <figure><a href="/otel-lobi-tasarimi/">%(m1)s<figcaption><small>Ortak alanlar</small>Lobi ve resepsiyon</figcaption></a></figure>
+      <figure><a href="/otel-oda-renovasyonu/">%(m2)s<figcaption><small>Gelir alanları</small>Oda ve suitler</figcaption></a></figure>
+      <figure><a href="/otel-banyo-renovasyonu/">%(m3)s<figcaption><small>Islak hacim</small>Banyolar</figcaption></a></figure>
+      <figure><a href="/ahsap-pergola/">%(m4)s<figcaption><small>Dış mekân</small>Teras ve pergola</figcaption></a></figure>
+      <figure><a href="/otel-mobilyalari/">%(m5)s<figcaption><small>Özel üretim</small>Otel mobilyası</figcaption></a></figure>
+    </div>
+    <p class="muted rv" style="font-size:13px;margin-top:12px">Görseller konsept görselleştirmedir; tamamlanmış KADRAN projesi değildir.</p>
   </div>
 </section>
 
@@ -130,6 +136,12 @@ def build_home():
       <ul class="ticks"><li><a href="/iroko-decking/">Iroko decking</a></li><li><a href="/havuz-kenari-decking/">Havuz kenarı decking</a></li><li><a href="/ahsap-pergola/">Ahşap pergola ve veranda</a></li><li><a href="/marina-decking/">Marina ve iskele decking</a></li></ul>
       <a class="btn btn-ink" href="/araclar/iroko-decking-hesaplayici/">Iroko miktarını hesaplayın <span class="arr">→</span></a></div>
   </div>
+</section>
+
+<section class="band on-dark" aria-labelledby="h-gcc">%(gccimg)s
+  <div class="wrap"><p class="label" lang="en">International · GCC</p><h2 id="h-gcc">Dubai, Suudi Arabistan ve Katar'daki otel projelerine Türkiye'den tedarik</h2>
+  <p>Otel mobilyası (FF&amp;E), sabit mobilya ve iroko ahşap paketlerini Türkiye'de üretip Körfez'deki projelere gönderiyoruz; montajı gereken yerlerde lisanslı yerel ortaklarla.</p>
+  <div class="hero-btns"><a class="btn btn-wood" href="/en/gcc/" lang="en">GCC projects →</a><a class="btn btn-line" href="/en/dubai/hotel-furniture-supply/">Dubai</a><a class="btn btn-line" href="/en/saudi-arabia/hotel-fit-out/">Saudi Arabia</a></div></div>
 </section>
 
 <section class="sec" aria-labelledby="h-reg">
@@ -168,8 +180,10 @@ def build_home():
     <div class="rv">%(qform)s</div>
   </div>
 </section>
-""" % dict(hero=img("villa-dusk", "tr", "100vw", eager=True), tag=concept_tag("tr"), cards=cards, why=why_html, steps=steps_html(STEPS_TR),
-           img2=img("villa", "tr"), r1=r1, r2=r2, posts=posts, qform=quick_form("tr", "anasayfa"))
+""" % dict(hero=img("resort", "tr", "100vw", eager=True), tag=concept_tag("tr"), cards=cards, why=why_html, steps=steps_html(STEPS_TR),
+           img2=img("pooldeck", "tr"), r1=r1, m1=img("lobby", "tr", "(max-width: 860px) 100vw, 45vw"), m2=img("room", "tr", "(max-width: 860px) 50vw, 25vw"),
+           m3=img("bath", "tr", "(max-width: 860px) 50vw, 25vw"), m4=img("pergola", "tr", "(max-width: 860px) 50vw, 25vw"), m5=img("workshop", "tr", "(max-width: 860px) 50vw, 25vw"),
+           gccimg=img("dubai", "tr", "100vw"), r2=r2, posts=posts, qform=quick_form("tr", "anasayfa"))
     render("/", "KADRAN | Otel Renovasyonu, Otel Mobilyası ve Iroko Uygulamaları",
            "Oteller ve ticari yapılar için mimari tasarım, otel renovasyonu, özel üretim otel mobilyası, iroko decking ve anahtar teslim uygulama. Teklif ve keşif için başvurun.",
            body, alternates={"tr": "/", "en": "/en/"}, schema=[website_schema()], current="")
@@ -245,7 +259,7 @@ def build_en_home():
     cards = ""
     for sl in ["en/hotel-renovation", "en/hotel-fit-out", "en/hotel-furniture", "en/iroko-decking"]:
         e = EN_PAGES[sl]
-        media = ('<div class="svc-img">%s</div>' % img(e["img"], "en", "(max-width: 560px) 100vw, 25vw")) if e.get("img") else '<div class="svc-img svc-noimg wood">KADRAN</div>'
+        media = '<div class="svc-img">%s</div>' % img(e["img"], "en", "(max-width: 560px) 100vw, 25vw")
         cards += '<a class="svc rv" href="%s">%s<div class="svc-b"><h3>%s</h3><p>%s</p><span class="go">Explore →</span></div></a>' % (u(sl), media, esc(e["name"]), esc(e["lead"][:120] + "…"))
     steps = [("Briefing", "Objectives, scope, budget frame and opening date."), ("Site survey", "Measured survey, photos, services and condition."),
              ("Concept", "Design direction, materials and samples."), ("Technical design", "Drawings, details and quantities."),
@@ -257,17 +271,57 @@ def build_en_home():
 <p class="lead">Integrated hotel renovation, hospitality interiors, bespoke FF&amp;E manufacturing and iroko timber works — designed, produced and delivered from Türkiye by one project team.</p>
 <div class="hero-btns"><a class="btn btn-wood" href="/en/request-a-quote/">Request a Quote <span class="arr">→</span></a><a class="btn btn-line" href="#services">Our services</a></div></div>%(tag)s</section>
 <section class="sec" id="services"><div class="wrap"><div class="sec-head rv"><div><p class="label">Services</p><h2>One team from concept to handover</h2></div>
-<p>Each service can be contracted separately or as a single turnkey package.</p></div><div class="svc-grid">%(cards)s</div></div></section>
+<p>Each service can be contracted separately or as a single turnkey package.</p></div><div class="svc-grid v2">%(cards)s</div></div></section>
+<section class="band on-dark">%(gccimg)s<div class="wrap"><p class="label">GCC markets</p><h2>Supplying hotel projects across the Gulf</h2>
+<p>Bespoke FF&amp;E, joinery and iroko timber packages manufactured in Türkiye for hotels in the UAE, Saudi Arabia, Qatar, Oman, Kuwait and Bahrain.</p>
+<div class="markets" style="margin-top:28px">%(mk)s</div></div></section>
 <section class="sec sec-dark on-dark"><div class="wrap"><div class="sec-head rv"><div><p class="label">Process</p><h2>Eight steps, every output in writing</h2></div><p>The next step starts only with your approval.</p></div>
 <ol class="steps" style="--c:#fff">%(steps)s</ol></div></section>
 <section class="sec"><div class="wrap split top"><div class="rv"><p class="label">International projects</p><h2 style="margin:14px 0 18px">Supplying hotel projects in the GCC from Türkiye</h2>
 <p class="lead">We can design, manufacture and supply FF&amp;E, joinery and iroko timber for hotel projects in Saudi Arabia, the UAE, Qatar, Oman, Kuwait and Bahrain.</p>%(intl)s</div>
 <div class="rv">%(form)s</div></div></section>
-""" % dict(hero=img("villa-dusk", "en", "100vw", eager=True), tag=concept_tag("en"), cards=cards,
+""" % dict(hero=img("resort", "en", "100vw", eager=True), tag=concept_tag("en"), cards=cards, gccimg=img("dubai", "en", "100vw"),
+           mk="".join('<a href="%s"><b>%s</b><span>%s</span></a>' % (u(g["slug"]), esc(g["place"].replace("the UAE", "UAE")), esc(g["name"])) for g in GCC.values()),
            steps="".join('<li class="rv"><h3>%s</h3><p style="color:#BDB9B2">%s</p></li>' % (esc(a), esc(b)) for a, b in steps), intl=INTL_NOTE, form=quick_form("en", "en-home")) + cta_band("en")
     render("/en/", "KADRAN | Hotel Renovation, Fit-Out & FF&E Manufacturing in Türkiye",
            "Integrated hotel renovation, hospitality interior fit-out, bespoke hotel furniture (FF&E) and iroko decking — designed, manufactured and delivered from Türkiye.",
            body, lang="en", group="en", alternates={"tr": "/", "en": "/en/"}, schema=[website_schema()])
+
+def gcc_cards(exclude=None):
+    return "".join('<a href="%s"><b>%s</b><span>%s</span></a>' % (u(o["slug"]), esc(o["place"].replace("the UAE", "UAE")), esc(o["name"])) for o in GCC.values() if o["slug"] != exclude)
+
+GCC_CTA = ("Planning a hotel project in the Gulf?", "Send your FF&E schedule or drawings; we will reply with a manufacturing and supply proposal from Türkiye.")
+
+def build_gcc():
+    for g in GCC.values():
+        path = u(g["slug"])
+        bc = [("Home", "/en/"), ("GCC", "/en/gcc/"), (g["place"].replace("the UAE", "UAE"), path)]
+        secs = "".join('<h2>%s</h2>%s' % (esc(h), b) for h, b in g["sections"])
+        body = page_hero(bc, "GCC · " + g["country"], esc(g["h1"]), esc(g["lead"]), g.get("img", "dubai"), "en") + """
+<section class="sec"><div class="wrap layout">
+  <article class="prose">
+    <h2 id="scope" style="margin-top:0">Overview</h2>%(secs)s%(model)s%(intl)s
+    <h2>Frequently asked questions</h2>%(faq)s
+  </article>
+  <aside class="aside">%(form)s</aside>
+</div></section>
+<section class="sec-tight sec-dark on-dark"><div class="wrap"><p class="label">Other GCC markets</p><h2 style="margin:14px 0 24px;font-size:clamp(24px,2.6vw,32px)">Where we supply</h2><div class="markets">%(others)s</div></div></section>
+""" % dict(secs=secs, model=MODEL, intl=INTL_NOTE, faq=faq_block(g["faq"], "en"), form=quick_form("en", g["slug"].replace("en/", "").replace("/", "-")), others=gcc_cards(g["slug"])) + cta_band("en", *GCC_CTA)
+        area = {"@type": "Country", "name": g["country"]} if g["place"] in (g["country"], "the UAE") else {"@type": "City", "name": g["place"]}
+        sch = [breadcrumb_schema(bc), service_schema(g["name"], g["desc"], path, area=area, lang="en"), faq_schema(g["faq"])]
+        render(path, g["title"], g["desc"], body, lang="en", group="en", schema=sch)
+    path = "/en/gcc/"
+    bc = [("Home", "/en/"), ("GCC", path)]
+    body = page_hero(bc, "GCC markets", "Hotel Fit-Out &amp; FF&amp;E Supply for the GCC", "We design, manufacture and supply hotel furniture, joinery and iroko timber works from Türkiye for hotel and resort projects in the UAE, Saudi Arabia, Qatar, Oman, Kuwait and Bahrain.", "dubai", "en") + """
+<section class="sec"><div class="wrap layout"><article class="prose">
+<h2 style="margin-top:0" id="scope">What we offer Gulf projects</h2>
+<ul class="ticks cols-2"><li>Bespoke guestroom casegoods</li><li>Fixed joinery and wall panelling</li><li>Lobby, restaurant and bar furniture</li><li>Upholstered seating</li><li>Iroko decking for pools, beach clubs and marinas</li><li>Timber pergolas and outdoor furniture</li><li>Shop drawings, samples and mock-up rooms</li><li>Export packing, documentation and installation supervision</li></ul>
+%(model)s%(intl)s
+</article><aside class="aside">%(form)s</aside></div></section>
+<section class="sec-tight sec-dark on-dark"><div class="wrap"><p class="label">Markets</p><h2 style="margin:14px 0 24px;font-size:clamp(24px,2.6vw,32px)">Country and city pages</h2><div class="markets">%(cards)s</div></div></section>""" % dict(model=MODEL, intl=INTL_NOTE, form=quick_form("en", "gcc"), cards=gcc_cards()) + cta_band("en", *GCC_CTA)
+    render(path, "Hotel FF&E, Fit-Out & Iroko Supply for the GCC | KADRAN",
+           "Hotel furniture, joinery and iroko timber manufactured in Türkiye for hotel projects in Dubai, Abu Dhabi, Saudi Arabia, Qatar, Oman, Kuwait and Bahrain.",
+           body, lang="en", group="en", schema=[breadcrumb_schema(bc)])
 
 # =================================================================== ANA TEKLİF FORMU
 BUDGETS_TR = [("", "Seçiniz"), ("0-1m", "1 milyon TL'ye kadar"), ("1-5m", "1 – 5 milyon TL"), ("5-15m", "5 – 15 milyon TL"), ("15-50m", "15 – 50 milyon TL"), ("50m+", "50 milyon TL üzeri"), ("belirsiz", "Henüz belirlenmedi")]
@@ -453,7 +507,7 @@ def build_hubs():
     groups = ""
     for g in GROUP_ORDER:
         slugs = [s for s, v in SERVICES.items() if v["group"] == g]
-        groups += '<section class="sec-tight"><div class="wrap"><p class="label"%s</p><h2 style="margin:12px 0 28px">%s</h2><div class="svc-grid">%s</div></div></section>' % (lab(g, "tr"), esc(g), "".join(svc_card(s) for s in slugs))
+        groups += '<section class="sec-tight"><div class="wrap"><p class="label"%s</p><h2 style="margin:12px 0 28px">%s</h2><div class="svc-grid v2">%s</div></div></section>' % (lab(g, "tr"), esc(g), "".join(svc_card(s) for s in slugs))
     body = page_hero(bc, "Hizmetler", "Hizmetlerimiz", "Otel renovasyonundan özel üretim mobilyaya, iroko ve ahşap uygulamalarından ticari mekân tasarımına; tüm hizmetler ayrı ayrı veya tek anahtar teslim sözleşmeyle.", None, "tr", ctas=False) + groups + cta_band("tr")
     render("/hizmetler/", "Hizmetler | Otel Renovasyonu, Mobilya, Ahşap ve Mimari — KADRAN",
            "Otel renovasyonu ve restorasyonu, otel iç mimarisi, otel mobilyaları, iroko decking, pergola, ahşap cephe, mimari proje ve anahtar teslim ticari projeler.",
@@ -660,6 +714,7 @@ def main():
     for l in LOCATIONS.values(): build_location(l)
     build_en_home()
     for e in EN_PAGES.values(): build_en_service(e)
+    build_gcc()
     build_quote(); build_thanks(); build_tools(); build_hubs(); build_portfolio(); build_corporate(); build_catalog(); build_legal(); build_404()
     build_seo()
     print("OK: %d indekslenebilir sayfa → %s" % (len(PAGES), DIST))

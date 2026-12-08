@@ -135,3 +135,11 @@ Ayrıca `www.kadranmimarlik.com` → `kadranmimarlik.com` (301).
 4. Faz 2 hizmet sayfaları ve alt-bölge sayfaları (bölüm 4)
 5. Görselleri Higgsfield CDN'inden repoya taşımak (bağımlılığı azaltır)
 6. Yönetim paneli: Decap CMS yerine, ihtiyaç netleşince Netlify DB + basit admin; RFQ/ihale takibi bu panelde ayrı modül olarak
+
+## Güncelleme — 8 Aralık 2026 (v2)
+
+- **Telefon / WhatsApp:** +90 553 543 53 42 header, footer, mobil alt bar, yüzen WhatsApp butonu ve Organization şemasında.
+- **Tasarım v2:** Tüm hizmet, bölge ve EN sayfalarında tam genişlik fotoğraflı başlık; fotoğraf üzerine başlıklı hizmet kartları; ana sayfada lobi/oda/banyo/teras/atölye mozaiği ve Körfez bandı. Görselsiz koyu kutular kaldırıldı.
+- **Yeni konsept görseller (10):** resort, lobi, oda, havuz decking, pergola, banyo, marina, atölye, Körfez oteli, Kapadokya — Canva ile üretildi, kalıcı CDN'e taşındı; hepsi "konsept görselleştirme" etiketli.
+- **GCC sayfaları (9):** /en/gcc/ · /en/dubai/hotel-furniture-supply/ · /en/abu-dhabi/hotel-fit-out/ · /en/saudi-arabia/hotel-fit-out/ · /en/qatar/hotel-renovation/ · /en/oman/hotel-renovation/ · /en/kuwait/hotel-furniture-supply/ · /en/bahrain/hotel-furniture-supply/ · /en/uae/iroko-decking-supply/. Her sayfa yurt dışında ofis olmadığını ve montajın lisanslı yerel ortaklarla yapıldığını açıkça belirtir; yerel onay kurumları (Civil Defence, SASO/SABER, QCDD vb.) genel çerçevede anılır.
+- Toplam indekslenebilir sayfa: 67.

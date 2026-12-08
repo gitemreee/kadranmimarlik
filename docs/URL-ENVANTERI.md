@@ -22,13 +22,22 @@
 | /cerez-politikasi/ | tr | pages | - |
 | /cesme/otel-renovasyonu/ | tr | locations | - |
 | /en/ | en | en | en:/en/, tr:/ |
+| /en/abu-dhabi/hotel-fit-out/ | en | en | - |
+| /en/bahrain/hotel-furniture-supply/ | en | en | - |
 | /en/catalogue/ | en | en | en:/en/catalogue/, tr:/katalog/ |
+| /en/dubai/hotel-furniture-supply/ | en | en | - |
+| /en/gcc/ | en | en | - |
 | /en/hotel-fit-out/ | en | en | en:/en/hotel-fit-out/, tr:/otel-ic-mimari/ |
 | /en/hotel-furniture/ | en | en | en:/en/hotel-furniture/, tr:/otel-mobilyalari/ |
 | /en/hotel-renovation/ | en | en | en:/en/hotel-renovation/, tr:/otel-renovasyonu/ |
 | /en/iroko-decking/ | en | en | en:/en/iroko-decking/, tr:/iroko-decking/ |
+| /en/kuwait/hotel-furniture-supply/ | en | en | - |
+| /en/oman/hotel-renovation/ | en | en | - |
 | /en/privacy/ | en | en | - |
+| /en/qatar/hotel-renovation/ | en | en | - |
 | /en/request-a-quote/ | en | en | en:/en/request-a-quote/, tr:/teklif-al/ |
+| /en/saudi-arabia/hotel-fit-out/ | en | en | - |
+| /en/uae/iroko-decking-supply/ | en | en | - |
 | /gocek/marina-decking/ | tr | locations | - |
 | /hakkimizda/ | tr | pages | - |
 | /havuz-kenari-decking/ | tr | services | - |

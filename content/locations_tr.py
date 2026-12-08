@@ -8,7 +8,7 @@ OFFICE_NOTE = ("<div class=\"note\"><strong>Not:</strong> KADRAN'ın bu bölgede
 L = []
 def add(**k): L.append(k)
 
-add(slug="antalya/otel-renovasyonu", city="Antalya", service="otel-renovasyonu", name="Antalya Otel Renovasyonu", img="villa-dusk",
+add(slug="antalya/otel-renovasyonu", city="Antalya", service="otel-renovasyonu", name="Antalya Otel Renovasyonu", img="resort",
     title="Antalya Otel Renovasyonu | Lara, Kundu, Belek, Side, Kemer — KADRAN",
     desc="Antalya, Lara, Kundu, Belek, Side, Manavgat, Alanya ve Kemer'deki oteller ve resortlar için sezon öncesi renovasyon, otel mobilyası ve iroko decking uygulamaları.",
     h1="Antalya Otel Renovasyonu",
@@ -30,7 +30,7 @@ add(slug="antalya/otel-renovasyonu", city="Antalya", service="otel-renovasyonu",
          ("Kış aylarında hangi işler öncelikli olmalı?", "Kapanış gerektiren oda bloğu, ıslak hacim ve ana restoran işleri kapalı dönemde; dış mekân yağlama ve son kat işleri ise havanın ısındığı ilkbaharda planlanmalıdır."),
          ("Büyük otellerde etaplı çalışabilir misiniz?", "Evet; blok ve kat bazlı etaplama ile tesisin açık kalan bölümlerinde operasyonu sürdürmesine imkân veren planlama yapıyoruz.")])
 
-add(slug="bodrum/otel-renovasyonu", city="Bodrum", service="otel-renovasyonu", name="Bodrum Otel Renovasyonu", img="villa",
+add(slug="bodrum/otel-renovasyonu", city="Bodrum", service="otel-renovasyonu", name="Bodrum Otel Renovasyonu", img="pergola",
     title="Bodrum Otel Renovasyonu | Yalıkavak, Türkbükü, Gündoğan — KADRAN",
     desc="Bodrum, Yalıkavak, Türkbükü ve Gündoğan'daki butik oteller, beach club'lar ve resortlar için renovasyon, ahşap pergola, decking ve özel mobilya.",
     h1="Bodrum Otel Renovasyonu",
@@ -52,7 +52,7 @@ add(slug="bodrum/otel-renovasyonu", city="Bodrum", service="otel-renovasyonu", n
          ("Bodrum'da ahşap pergola için rüzgâr önemli mi?", "Çok önemlidir; pergola ve örtü sistemleri bölgedeki rüzgâr yükleri dikkate alınarak yetkili mühendisçe hesaplanmalıdır."),
          ("Villa projelerinde de çalışıyor musunuz?", "Evet; bkz. <a href=\"/villa-renovasyonu/\">villa renovasyonu</a>.")])
 
-add(slug="cesme/otel-renovasyonu", city="Çeşme", service="otel-renovasyonu", name="Çeşme ve Alaçatı Otel Renovasyonu", img=None,
+add(slug="cesme/otel-renovasyonu", city="Çeşme", service="otel-renovasyonu", name="Çeşme ve Alaçatı Otel Renovasyonu", img="room",
     title="Çeşme ve Alaçatı Otel Renovasyonu | Butik Otel Yenileme — KADRAN",
     desc="Çeşme ve Alaçatı'daki butik oteller ve taş evlerden dönüştürülmüş konaklama tesisleri için renovasyon, özel mobilya, avlu ve teras düzenlemeleri.",
     h1="Çeşme ve Alaçatı Otel Renovasyonu",
@@ -72,7 +72,7 @@ add(slug="cesme/otel-renovasyonu", city="Çeşme", service="otel-renovasyonu", n
          ("Alaçatı'da cephe değişikliği yapılabilir mi?", "Koruma alanındaki yapılarda cephe değişiklikleri kurul kararlarına tabidir; uygulama öncesi izin süreci netleştirilmelidir."),
          ("Butik otel mobilyalarını siz mi üretiyorsunuz?", "Evet; özel ölçü ve masif ahşap mobilyaları projeye göre üretiyoruz.")])
 
-add(slug="istanbul/otel-ic-mimari", city="İstanbul", service="otel-ic-mimari", name="İstanbul Otel İç Mimarisi", img="ofis",
+add(slug="istanbul/otel-ic-mimari", city="İstanbul", service="otel-ic-mimari", name="İstanbul Otel İç Mimarisi", img="lobby",
     title="İstanbul Otel İç Mimarisi | Şehir ve Butik Oteller — KADRAN",
     desc="İstanbul'daki şehir otelleri, butik oteller ve iş otelleri için iç mimari tasarım ve renovasyon: oda, lobi, restoran, toplantı alanları ve sabit mobilya.",
     h1="İstanbul Otel İç Mimarisi",
@@ -92,7 +92,7 @@ add(slug="istanbul/otel-ic-mimari", city="İstanbul", service="otel-ic-mimari", 
          ("Toplantı salonu yenilemesi yapıyor musunuz?", "Evet; akustik, aydınlatma ve teknik altyapıyı birlikte ele alan yenilemeler yapıyoruz."),
          ("İstanbul'da ofisiniz var mı?", "KADRAN İstanbul merkezli bir ekiptir. Toplantılar proje sahasında veya talep edilen yerde planlanır.")])
 
-add(slug="gocek/marina-decking", city="Göcek", service="marina-decking", name="Göcek Marina Decking", img=None,
+add(slug="gocek/marina-decking", city="Göcek", service="marina-decking", name="Göcek Marina Decking", img="marina",
     title="Göcek Marina ve İskele Decking | Iroko Uygulama — KADRAN",
     desc="Göcek ve Fethiye körfezindeki marinalar, iskeleler, koy restoranları ve oteller için iroko decking, bakım ve yenileme uygulamaları.",
     h1="Göcek Marina ve İskele Decking",
@@ -112,7 +112,7 @@ add(slug="gocek/marina-decking", city="Göcek", service="marina-decking", name="
          ("Iroko deniz kenarında ne kadar dayanır?", "Dayanım; detay, havalandırma ve bakım düzenine bağlıdır. Doğru detay ve paslanmaz bağlantılarla deniz kenarında yaygın olarak kullanılır."),
          ("Fethiye ve Dalaman'da da çalışıyor musunuz?", "Evet; Fethiye, Dalaman ve çevresindeki projeleri de değerlendiriyoruz.")])
 
-add(slug="kapadokya/otel-restorasyonu", city="Kapadokya", service="otel-restorasyonu", name="Kapadokya Otel Restorasyonu", img=None,
+add(slug="kapadokya/otel-restorasyonu", city="Kapadokya", service="otel-restorasyonu", name="Kapadokya Otel Restorasyonu", img="cave",
     title="Kapadokya Mağara Otel Restorasyonu ve Renovasyonu — KADRAN",
     desc="Kapadokya'daki kaya oyma ve taş yapılardan dönüştürülmüş mağara otelleri için restorasyon ve renovasyon: koruma kurulu süreci, nem, ısı ve tesisat çözümleri.",
     h1="Kapadokya Otel Restorasyonu",

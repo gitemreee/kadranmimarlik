@@ -9,7 +9,7 @@ INTL_NOTE = ("<div class=\"note\"><strong>Working outside Türkiye.</strong> KAD
 EN = []
 def add(**k): EN.append(k)
 
-add(slug="en/hotel-renovation", tr="otel-renovasyonu", name="Hotel Renovation", img="villa-dusk",
+add(slug="en/hotel-renovation", tr="otel-renovasyonu", name="Hotel Renovation", img="resort",
     title="Hotel Renovation Company in Türkiye | Design to Handover — KADRAN",
     desc="Integrated hotel renovation and refurbishment: architecture, interior design, custom joinery, procurement and turnkey delivery for hotels and resorts in Türkiye.",
     h1="Hotel Renovation & Refurbishment",
@@ -30,7 +30,7 @@ add(slug="en/hotel-renovation", tr="otel-renovasyonu", name="Hotel Renovation", 
          ("Do you work outside Türkiye?", "We supply design, FF&E and timber products for projects abroad. Installation is delivered with licensed local partners where required.")],
     related=["en/hotel-fit-out", "en/hotel-furniture", "en/iroko-decking"])
 
-add(slug="en/hotel-fit-out", tr="otel-ic-mimari", name="Hotel Fit-Out", img="ofis",
+add(slug="en/hotel-fit-out", tr="otel-ic-mimari", name="Hotel Fit-Out", img="lobby",
     title="Hotel Fit-Out & Hospitality Interior Design | Türkiye — KADRAN",
     desc="Hotel fit-out and hospitality interior design: concept, FF&E specification, bespoke joinery, mock-up rooms and installation for hotels, resorts and restaurants.",
     h1="Hotel Fit-Out & Hospitality Interiors",
@@ -48,7 +48,7 @@ add(slug="en/hotel-fit-out", tr="otel-ic-mimari", name="Hotel Fit-Out", img="ofi
          ("Can you deliver only the joinery package?", "Yes. Fixed joinery and loose furniture can be contracted as a separate package.")],
     related=["en/hotel-renovation", "en/hotel-furniture", "en/iroko-decking"])
 
-add(slug="en/hotel-furniture", tr="otel-mobilyalari", name="Hotel Furniture & FF&E", img=None,
+add(slug="en/hotel-furniture", tr="otel-mobilyalari", name="Hotel Furniture & FF&E", img="workshop",
     title="Hotel Furniture Manufacturer in Türkiye | Bespoke FF&E — KADRAN",
     desc="Bespoke hotel furniture manufactured in Türkiye: guestroom, lobby, restaurant and outdoor FF&E, prototypes, quality control, export packing and installation.",
     h1="Hotel Furniture & FF&E Manufacturing",
@@ -67,7 +67,7 @@ add(slug="en/hotel-furniture", tr="otel-mobilyalari", name="Hotel Furniture & FF
          ("Do you provide samples?", "Yes. Prototype cost and whether it is credited against the order are agreed at quotation stage.")],
     related=["en/hotel-fit-out", "en/hotel-renovation", "en/iroko-decking"])
 
-add(slug="en/iroko-decking", tr="iroko-decking", name="Iroko Decking", img=None,
+add(slug="en/iroko-decking", tr="iroko-decking", name="Iroko Decking", img="pooldeck",
     title="Iroko Decking Supply & Installation | Hotels, Pools, Marinas — KADRAN",
     desc="Iroko hardwood decking for hotel pools, terraces and marinas: timber supply, substructure, hidden or screwed fixing, oiling and maintenance programmes.",
     h1="Iroko Decking Supply & Installation",

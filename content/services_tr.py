@@ -6,7 +6,7 @@ S = []
 def add(**k): S.append(k)
 
 # ======================================================================= HOSPITALITY
-add(slug="otel-renovasyonu", group="Hospitality", name="Otel Renovasyonu", img="villa-dusk", en="en/hotel-renovation",
+add(slug="otel-renovasyonu", group="Hospitality", name="Otel Renovasyonu", img="resort", en="en/hotel-renovation",
     title="Otel Renovasyonu | Tasarımdan Teslimata Bütünleşik Çözüm — KADRAN",
     desc="Oteller ve resortlar için mimari tasarım, özel üretim, malzeme tedariki ve uygulamayı tek elden yöneten otel renovasyonu hizmeti. Keşif ve teklif için başvurun.",
     h1="Otel Renovasyonu", card="Oda, banyo, lobi, restoran ve dış mekânlar için tasarım ve uygulamayı tek sözleşmede toplayan renovasyon.",
@@ -35,7 +35,7 @@ add(slug="otel-renovasyonu", group="Hospitality", name="Otel Renovasyonu", img="
          ("Renovasyon sonrası turizm belgesinde değişiklik gerekir mi?", "Oda sayısı, yatak kapasitesi veya tesis niteliğini etkileyen değişiklikler, Kültür ve Turizm Bakanlığı belgelerinin ve yapı ruhsatı süreçlerinin güncellenmesini gerektirebilir. Proje başında mevzuat etkisini sizin ve danışmanlarınızla birlikte kontrol ediyoruz.")],
     related=["anahtar-teslim-otel-renovasyonu", "otel-oda-renovasyonu", "otel-mobilyalari", "havuz-kenari-decking", "otel-ic-mimari", "proje-yonetimi"])
 
-add(slug="anahtar-teslim-otel-renovasyonu", group="Hospitality", name="Anahtar Teslim Otel Renovasyonu", img="villa", en=None,
+add(slug="anahtar-teslim-otel-renovasyonu", group="Hospitality", name="Anahtar Teslim Otel Renovasyonu", img="room", en=None,
     title="Anahtar Teslim Otel Renovasyonu | Tek Sözleşme, Tek Sorumlu — KADRAN",
     desc="Tasarım, üretim, tedarik ve uygulamayı tek sözleşmede toplayan anahtar teslim otel renovasyonu. Kapsam, bütçe ve takvim tek proje ekibinin sorumluluğunda.",
     h1="Anahtar Teslim Otel Renovasyonu", card="Tek sözleşme, tek sorumlu: kapsam, bütçe ve takvimi tek ekipte toplayan teslim modeli.",
@@ -62,7 +62,7 @@ add(slug="anahtar-teslim-otel-renovasyonu", group="Hospitality", name="Anahtar T
          ("Teslimde neler verilir?", "Eksik listesi kapatılmış alanlar, as-built çizimler, malzeme ve ürün föyleri, garanti belgeleri ile ahşap ve mobilya bakım talimatları teslim dosyasında yer alır.")],
     related=["otel-renovasyonu", "proje-yonetimi", "malzeme-tedariki", "otel-sabit-mobilyalari", "anahtar-teslim-projeler", "otel-oda-renovasyonu"])
 
-add(slug="otel-restorasyonu", group="Hospitality", name="Otel Restorasyonu", img=None, en=None,
+add(slug="otel-restorasyonu", group="Hospitality", name="Otel Restorasyonu", img="cave", en=None,
     title="Otel Restorasyonu | Tarihi ve Tescilli Yapılarda Otel Projeleri — KADRAN",
     desc="Tarihi ve tescilli yapıların otel olarak yeniden kullanımı: rölöve, restitüsyon ve restorasyon projeleri, koruma kurulu süreci ve uzman ekiplerle uygulama.",
     h1="Otel Restorasyonu", card="Tescilli ve tarihi yapılarda koruma kurulu süreciyle yürüyen otel restorasyonu ve yeniden kullanım.",
@@ -89,7 +89,7 @@ add(slug="otel-restorasyonu", group="Hospitality", name="Otel Restorasyonu", img
          ("Kapadokya'daki kaya oyma otellerde de çalışıyor musunuz?", "Evet; bu yapılar özel koruma kuralları ve malzeme hassasiyeti gerektirir. Bölgeye özgü notlarımızı <a href=\"/kapadokya/otel-restorasyonu/\">Kapadokya otel restorasyonu</a> sayfasında bulabilirsiniz.")],
     related=["otel-renovasyonu", "otel-ic-mimari", "mimari-proje", "ozel-olcu-mobilya", "proje-yonetimi", "otel-cephe-renovasyonu"])
 
-add(slug="otel-ic-mimari", group="Hospitality", name="Otel İç Mimarisi", img="ofis", en="en/hotel-fit-out",
+add(slug="otel-ic-mimari", group="Hospitality", name="Otel İç Mimarisi", img="lobby", en="en/hotel-fit-out",
     title="Otel İç Mimarisi | Konseptten Uygulama Detayına — KADRAN",
     desc="Otel odaları, lobi, restoran ve ortak alanlar için iç mimari tasarım: konsept, malzeme ve FF&E seçimi, uygulama projeleri ve üretim detayları.",
     h1="Otel İç Mimarisi", card="Marka kimliğine uygun konsept, dayanıklı malzeme seçimi ve üretime hazır detaylar.",
@@ -113,7 +113,7 @@ add(slug="otel-ic-mimari", group="Hospitality", name="Otel İç Mimarisi", img="
          ("Numune oda neden önemli?", "Seri üretimden önce tüm malzeme, ölçü, aydınlatma ve montaj detaylarının gerçek koşulda onaylanmasını sağlar; çok odalı projelerde hatanın çoğalmasını önler.")],
     related=["otel-oda-renovasyonu", "otel-lobi-tasarimi", "otel-mobilyalari", "ic-mimarlik", "otel-banyo-renovasyonu", "otel-renovasyonu"])
 
-add(slug="otel-oda-renovasyonu", group="Hospitality", name="Otel Oda Renovasyonu", img=None, en=None,
+add(slug="otel-oda-renovasyonu", group="Hospitality", name="Otel Oda Renovasyonu", img="room", en=None,
     title="Otel Oda Renovasyonu | Etaplı Oda Yenileme ve Sabit Mobilya — KADRAN",
     desc="Otel odası ve suitlerin etaplı renovasyonu: numune oda, sabit mobilya, zemin, aydınlatma, ıslak hacim ve kat bazlı iş programı.",
     h1="Otel Oda Renovasyonu", card="Numune odayla başlayan, kat bazlı etaplanan ve oda satışını en az etkileyen yenileme.",
@@ -138,7 +138,7 @@ add(slug="otel-oda-renovasyonu", group="Hospitality", name="Otel Oda Renovasyonu
          ("Kaç oda için çalışıyorsunuz?", "Butik otellerin az sayıdaki odasından büyük resortların çok bloklu oda stoklarına kadar; kapasite planlaması proje bazında yapılır.")],
     related=["otel-sabit-mobilyalari", "otel-banyo-renovasyonu", "otel-ic-mimari", "otel-mobilyalari", "otel-renovasyonu", "anahtar-teslim-otel-renovasyonu"])
 
-add(slug="otel-banyo-renovasyonu", group="Hospitality", name="Otel Banyo Renovasyonu", img=None, en=None,
+add(slug="otel-banyo-renovasyonu", group="Hospitality", name="Otel Banyo Renovasyonu", img="bath", en=None,
     title="Otel Banyo Renovasyonu | Islak Hacim Yenileme ve Su Yalıtımı — KADRAN",
     desc="Otel banyolarının yenilenmesi: su yalıtımı, tesisat, seramik ve doğal taş, duş sistemleri, özel ölçü banyo mobilyası ve etaplı uygulama.",
     h1="Otel Banyo Renovasyonu", card="Su yalıtımından armatüre, özel ölçü tezgâhtan duş sistemine ıslak hacim yenileme.",
@@ -160,7 +160,7 @@ add(slug="otel-banyo-renovasyonu", group="Hospitality", name="Otel Banyo Renovas
          ("Doğal taş otel banyosunda uygun mu?", "Uygun taş türü, doğru yüzey işlemi ve düzenli bakımla uygundur. Lekelenme ve kayma riskine karşı yüzey işlemi ve koruyucu uygulama şarttır.")],
     related=["otel-oda-renovasyonu", "ozel-olcu-mobilya", "otel-ic-mimari", "otel-renovasyonu", "malzeme-tedariki", "anahtar-teslim-otel-renovasyonu"])
 
-add(slug="otel-lobi-tasarimi", group="Hospitality", name="Otel Lobi ve Resepsiyon Tasarımı", img=None, en=None,
+add(slug="otel-lobi-tasarimi", group="Hospitality", name="Otel Lobi ve Resepsiyon Tasarımı", img="lobby", en=None,
     title="Otel Lobi ve Resepsiyon Tasarımı | İlk İzlenim Alanları — KADRAN",
     desc="Otel lobisi ve resepsiyon alanı için tasarım ve uygulama: karşılama akışı, özel üretim resepsiyon bankosu, oturma grupları, akustik ve aydınlatma.",
     h1="Otel Lobi ve Resepsiyon Tasarımı", card="Karşılama akışını, özel üretim resepsiyon bankosunu ve oturma alanlarını birlikte ele alan tasarım.",
@@ -180,7 +180,7 @@ add(slug="otel-lobi-tasarimi", group="Hospitality", name="Otel Lobi ve Resepsiyo
          ("Mevcut zemin korunarak yenileme yapılabilir mi?", "Zemin sağlamsa korunabilir; doğal taş zeminlerde silim ve kristalizasyon ile yenileme seçeneği de değerlendirilir.")],
     related=["otel-ic-mimari", "ozel-olcu-mobilya", "otel-mobilyalari", "otel-renovasyonu", "restoran-renovasyonu", "otel-sabit-mobilyalari"])
 
-add(slug="otel-cephe-renovasyonu", group="Hospitality", name="Otel Cephe Renovasyonu", img="cephe", en=None,
+add(slug="otel-cephe-renovasyonu", group="Hospitality", name="Otel Cephe Renovasyonu", img="dubai", en=None,
     title="Otel Cephe Renovasyonu | Kaplama, Doğrama ve Ahşap Cephe — KADRAN",
     desc="Otel cephelerinin yenilenmesi: cephe kaplamaları, doğrama değişimi, ahşap ve kompozit kaplamalar, aydınlatma, balkon ve korkuluk detayları.",
     h1="Otel Cephe Renovasyonu", card="Kaplama, doğrama, balkon ve cephe aydınlatmasıyla otelin dış kimliğini yenileme.",
@@ -200,7 +200,7 @@ add(slug="otel-cephe-renovasyonu", group="Hospitality", name="Otel Cephe Renovas
          ("Cephe işi hangi mevsimde yapılmalı?", "Sezon dışı ve yağışın görece az olduğu dönemler idealdir; ıslak işler ve yüzey uygulamaları sıcaklık ve nem koşullarına bağlıdır.")],
     related=["ahsap-cephe-kaplama", "otel-renovasyonu", "mimari-proje", "otel-dis-mekan-tasarimi", "malzeme-tedariki", "otel-restorasyonu"])
 
-add(slug="otel-dis-mekan-tasarimi", group="Hospitality", name="Otel Dış Mekân Tasarımı", img=None, en=None,
+add(slug="otel-dis-mekan-tasarimi", group="Hospitality", name="Otel Dış Mekân Tasarımı", img="pergola", en=None,
     title="Otel Dış Mekân Tasarımı | Havuz, Teras, Pergola ve Peyzaj — KADRAN",
     desc="Resort ve oteller için dış mekân tasarımı ve uygulaması: havuz çevresi, ahşap decking, pergola ve gölgelendirme, plaj ve teras alanları, dış mekân mobilyası.",
     h1="Otel Dış Mekân Tasarımı", card="Havuz çevresi, teras, pergola ve gölgelendirme alanlarını bütün olarak tasarlama.",
@@ -223,7 +223,7 @@ add(slug="otel-dis-mekan-tasarimi", group="Hospitality", name="Otel Dış Mekân
     related=["havuz-kenari-decking", "ahsap-pergola", "iroko-decking", "marina-decking", "otel-renovasyonu", "ahsap-bakim-ve-yenileme"])
 
 # ======================================================================= MOBİLYA
-add(slug="otel-mobilyalari", group="Mobilya & Üretim", name="Otel Mobilyaları", img=None, en="en/hotel-furniture",
+add(slug="otel-mobilyalari", group="Mobilya & Üretim", name="Otel Mobilyaları", img="workshop", en="en/hotel-furniture",
     title="Otel Mobilyaları | Özel Üretim Otel Mobilyası ve FF&E — KADRAN",
     desc="Oteller için özel üretim mobilya: oda, lobi, restoran ve dış mekân mobilyaları, numune üretim, kalite kontrol, sevkiyat ve montaj. FF&E listesine göre teklif.",
     h1="Otel Mobilyaları ve Özel Üretim", card="Projeye özel ölçü, numune onayı ve seri üretimle otel mobilyası (FF&E).",
@@ -246,7 +246,7 @@ add(slug="otel-mobilyalari", group="Mobilya & Üretim", name="Otel Mobilyaları"
          ("Teslim süresi ne kadar?", "Adet, model sayısı, malzeme tedarik süresi ve numune onay tarihine göre değişir; iş programında üretim, sevkiyat ve montaj ayrı kalemler olarak gösterilir.")],
     related=["otel-sabit-mobilyalari", "ozel-olcu-mobilya", "otel-oda-renovasyonu", "otel-ic-mimari", "malzeme-tedariki", "restoran-renovasyonu"])
 
-add(slug="otel-sabit-mobilyalari", group="Mobilya & Üretim", name="Otel Sabit Mobilyaları", img=None, en=None,
+add(slug="otel-sabit-mobilyalari", group="Mobilya & Üretim", name="Otel Sabit Mobilyaları", img="room", en=None,
     title="Otel Sabit Mobilyaları | Yatak Başlığı, Gardırop, Duvar Panelleri — KADRAN",
     desc="Otel odası ve ortak alanlar için sabit mobilya üretimi ve montajı: yatak başlığı duvarı, gardırop, TV ünitesi, ahşap duvar panelleri ve resepsiyon bankosu.",
     h1="Otel Sabit Mobilyaları", card="Yatak başlığı duvarından gardıroba, duvar panelinden bankoya yerinde ölçülü sabit üretim.",
@@ -266,7 +266,7 @@ add(slug="otel-sabit-mobilyalari", group="Mobilya & Üretim", name="Otel Sabit M
          ("Mevcut sabit mobilyaların yüzeyi yenilenebilir mi?", "Gövdesi sağlam ünitelerde kapak ve kaplama değişimi ekonomik bir seçenek olabilir.")],
     related=["otel-mobilyalari", "ozel-olcu-mobilya", "otel-oda-renovasyonu", "otel-lobi-tasarimi", "otel-ic-mimari", "anahtar-teslim-otel-renovasyonu"])
 
-add(slug="ozel-olcu-mobilya", group="Mobilya & Üretim", name="Özel Ölçü Mobilya", img=None, en=None,
+add(slug="ozel-olcu-mobilya", group="Mobilya & Üretim", name="Özel Ölçü Mobilya", img="workshop", en=None,
     title="Özel Ölçü Mobilya ve Ahşap Mobilya Üretimi | Ticari Projeler — KADRAN",
     desc="Otel, restoran, ofis ve villa projeleri için özel ölçü ve masif ahşap mobilya üretimi: tasarım, üretim çizimi, numune ve montaj.",
     h1="Özel Ölçü Mobilya ve Ahşap Üretimi", card="Projeye özel tasarlanan, ölçüsünde üretilen masif ve kaplamalı ahşap mobilya.",
@@ -284,7 +284,7 @@ add(slug="ozel-olcu-mobilya", group="Mobilya & Üretim", name="Özel Ölçü Mob
          ("Dış mekân masası için hangi ahşap uygun?", "Doğal dayanımı yüksek sert ağaçlar (ör. iroko, tik) ve dış mekân sınıfı yüzey koruması önerilir.")],
     related=["otel-mobilyalari", "otel-sabit-mobilyalari", "restoran-renovasyonu", "iroko-decking", "villa-renovasyonu", "ticari-mekan-tasarimi"])
 
-add(slug="malzeme-tedariki", group="Mobilya & Üretim", name="Malzeme Tedariki", img=None, en=None,
+add(slug="malzeme-tedariki", group="Mobilya & Üretim", name="Malzeme Tedariki", img="workshop", en=None,
     title="Proje Malzeme Tedariki | Otel ve Ticari Projeler İçin — KADRAN",
     desc="Otel ve ticari projeler için malzeme tedariki: şartnameye uygun ürün seçimi, eşdeğer analizi, numune onayı, lojistik ve sahaya teslim planlaması.",
     h1="Proje Malzeme Tedariki", card="Şartnameye uygun ürün, eşdeğer analizi ve sahaya zamanında teslim için tedarik yönetimi.",
@@ -305,7 +305,7 @@ add(slug="malzeme-tedariki", group="Mobilya & Üretim", name="Malzeme Tedariki",
     related=["anahtar-teslim-otel-renovasyonu", "proje-yonetimi", "iroko-decking", "otel-mobilyalari", "otel-renovasyonu", "anahtar-teslim-projeler"])
 
 # ======================================================================= AHŞAP
-add(slug="iroko-decking", group="Ahşap Uygulamaları", name="Iroko Decking", img=None, en="en/iroko-decking", woodcard=True,
+add(slug="iroko-decking", group="Ahşap Uygulamaları", name="Iroko Decking", img="pooldeck", en="en/iroko-decking", woodcard=True,
     title="Iroko Decking | Tedarik, Alt Konstrüksiyon ve Montaj — KADRAN",
     desc="Otel, villa ve marina projeleri için iroko decking: kereste seçimi, alt konstrüksiyon, gizli veya vidalı montaj, yağlama ve bakım. Miktar hesaplayıcı ile teklif alın.",
     h1="Iroko Decking Uygulaması", card="Sert ağaç iroko ile dış mekân zemini: tedarik, alt konstrüksiyon, montaj ve bakım.",
@@ -335,7 +335,7 @@ add(slug="iroko-decking", group="Ahşap Uygulamaları", name="Iroko Decking", im
          ("Iroko kesimi sağlık açısından dikkat gerektirir mi?", "Iroko tozu bazı kişilerde hassasiyet yapabilir; atölye ve sahada kesim sırasında toz emme ve kişisel koruyucu ekipman kullanılmalıdır.")],
     related=["havuz-kenari-decking", "marina-decking", "ahsap-pergola", "ahsap-bakim-ve-yenileme", "ahsap-cephe-kaplama", "otel-dis-mekan-tasarimi"])
 
-add(slug="havuz-kenari-decking", group="Ahşap Uygulamaları", name="Havuz Kenarı Decking", img=None, en=None, woodcard=True,
+add(slug="havuz-kenari-decking", group="Ahşap Uygulamaları", name="Havuz Kenarı Decking", img="pooldeck", en=None, woodcard=True,
     title="Havuz Kenarı ve Otel Havuz Decking | Iroko Uygulama — KADRAN",
     desc="Otel ve villa havuzları için ahşap decking: kaymazlık, klor ve tuzlu suya dayanım, havuz taşı birleşimi, drenaj ve çıplak ayakla kullanıma uygun detaylar.",
     h1="Havuz Kenarı Decking", card="Klorlu ve tuzlu suya, yoğun güneşe ve çıplak ayak kullanımına uygun havuz çevresi.",
@@ -356,7 +356,7 @@ add(slug="havuz-kenari-decking", group="Ahşap Uygulamaları", name="Havuz Kenar
          ("Kompozit decking daha mı iyi?", "Kompozitler bakım ihtiyacını azaltır ancak güneşte ısınma, görünüm ve tamir edilebilirlik açısından farklıdır. Seçimi kullanım ve beklentiye göre birlikte yaparız.")],
     related=["iroko-decking", "otel-dis-mekan-tasarimi", "ahsap-bakim-ve-yenileme", "ahsap-pergola", "villa-renovasyonu", "otel-renovasyonu"])
 
-add(slug="ahsap-pergola", group="Ahşap Uygulamaları", name="Ahşap Pergola ve Veranda", img=None, en=None, woodcard=True,
+add(slug="ahsap-pergola", group="Ahşap Uygulamaları", name="Ahşap Pergola ve Veranda", img="pergola", en=None, woodcard=True,
     title="Ahşap Pergola ve Veranda | Otel ve Restoran Terasları — KADRAN",
     desc="Otel, restoran ve villa terasları için ahşap pergola ve veranda: statik tasarım, rüzgâr yükü, masif ahşap konstrüksiyon, gölgelendirme ve montaj.",
     h1="Ahşap Pergola ve Veranda", card="Rüzgâr ve güneşe göre tasarlanan, statik hesabı yapılmış masif ahşap gölgelendirme.",
@@ -396,7 +396,7 @@ add(slug="ahsap-cephe-kaplama", group="Ahşap Uygulamaları", name="Ahşap Cephe
          ("Ahşap mı, ahşap görünümlü kompozit mi?", "Kompozit ve alüminyum ahşap görünümlü ürünler bakım ihtiyacını azaltır; doğal ahşap ise doku ve karakter açısından farklıdır. Karar, bakım kapasitesi ve yangın gereklerine göre verilmelidir.")],
     related=["otel-cephe-renovasyonu", "ahsap-pergola", "iroko-decking", "ahsap-bakim-ve-yenileme", "villa-renovasyonu", "mimari-proje"])
 
-add(slug="marina-decking", group="Ahşap Uygulamaları", name="Marina Decking", img=None, en=None, woodcard=True,
+add(slug="marina-decking", group="Ahşap Uygulamaları", name="Marina Decking", img="marina", en=None, woodcard=True,
     title="Marina Decking ve İskele Ahşap Kaplama | Iroko — KADRAN",
     desc="Marina, iskele ve yüzer platformlar için ahşap decking: deniz ortamına uygun tür ve bağlantılar, yüksek trafik, bakım ve yenileme uygulamaları.",
     h1="Marina ve İskele Decking", card="Deniz suyu, yoğun yürüyüş trafiği ve tuzlu hava için tasarlanan iskele zemini.",
@@ -414,7 +414,7 @@ add(slug="marina-decking", group="Ahşap Uygulamaları", name="Marina Decking", 
          ("Göcek'te çalışıyor musunuz?", "Evet; bölgeye özgü notlar için <a href=\"/gocek/marina-decking/\">Göcek marina decking</a> sayfasına bakabilirsiniz.")],
     related=["iroko-decking", "havuz-kenari-decking", "ahsap-bakim-ve-yenileme", "otel-dis-mekan-tasarimi", "malzeme-tedariki", "proje-yonetimi"])
 
-add(slug="ahsap-bakim-ve-yenileme", group="Ahşap Uygulamaları", name="Ahşap Bakım ve Yenileme", img=None, en=None, woodcard=True,
+add(slug="ahsap-bakim-ve-yenileme", group="Ahşap Uygulamaları", name="Ahşap Bakım ve Yenileme", img="pooldeck", en=None, woodcard=True,
     title="Ahşap Decking ve Pergola Bakımı, Yenileme | Oteller İçin — KADRAN",
     desc="Otel ve resortlarda ahşap decking, pergola ve cephe bakımı: temizlik, zımpara, yağlama, hasarlı tahta değişimi ve sezon öncesi bakım planı.",
     h1="Ahşap Bakım ve Yenileme", card="Sezon öncesi temizlik, zımpara, yağlama ve hasarlı tahta değişimi.",
@@ -470,7 +470,7 @@ add(slug="ic-mimarlik", group="Mimari & Ticari", name="İç Mimarlık", img="ofi
          ("Mevcut mobilyaları projeye dahil edebilir miyiz?", "Evet; korunacak kalemler envanterlenip tasarıma dahil edilir.")],
     related=["otel-ic-mimari", "ticari-mekan-tasarimi", "restoran-renovasyonu", "villa-renovasyonu", "ozel-olcu-mobilya", "mimari-proje"])
 
-add(slug="anahtar-teslim-projeler", group="Mimari & Ticari", name="Anahtar Teslim Projeler", img=None, en=None,
+add(slug="anahtar-teslim-projeler", group="Mimari & Ticari", name="Anahtar Teslim Projeler", img="villa-dusk", en=None,
     title="Anahtar Teslim Ticari Projeler | Tasarım ve Uygulama — KADRAN",
     desc="Restoran, ofis, mağaza, villa ve otel projelerinde anahtar teslim hizmet: tasarım, tedarik, özel üretim, uygulama ve teslimin tek sözleşmede yönetimi.",
     h1="Anahtar Teslim Projeler", card="Ticari mekân ve villa projelerinde tasarımdan teslime tek sorumlu.",
@@ -542,7 +542,7 @@ add(slug="villa-renovasyonu", group="Mimari & Ticari", name="Villa Renovasyonu",
          ("Bireysel küçük tadilatlar da yapıyor musunuz?", "Odağımız kapsamlı ve yüksek nitelikli projelerdir; küçük ölçekli tadilat talepleri kapasiteye göre değerlendirilir.")],
     related=["iroko-decking", "havuz-kenari-decking", "ahsap-pergola", "ozel-olcu-mobilya", "ic-mimarlik", "anahtar-teslim-projeler"])
 
-add(slug="proje-yonetimi", group="Mimari & Ticari", name="Proje Yönetimi", img=None, en=None,
+add(slug="proje-yonetimi", group="Mimari & Ticari", name="Proje Yönetimi", img="workshop", en=None,
     title="Proje Yönetimi | Renovasyonda Maliyet ve Takvim Kontrolü — KADRAN",
     desc="Otel ve ticari projelerde proje yönetimi: iş programı, maliyet kontrolü, tedarik planı, taşeron koordinasyonu, kalite ve İSG yönetimi, raporlama.",
     h1="Proje Yönetimi", card="İş programı, maliyet, tedarik, kalite ve raporlamanın tek elde yönetimi.",

@@ -7,6 +7,9 @@ TODAY = datetime.date.today().isoformat()
 BRAND = "KADRAN Yapı & Mimarlık"
 EMAIL = "info@kadranmimarlik.com"
 INSTAGRAM = "https://www.instagram.com/kadranmimarlik/"
+PHONE = "+90 553 543 53 42"
+PHONE_TEL = "+905535435342"
+WHATSAPP = "905535435342"
 ASSET_V = "20261208"
 
 def esc(s):
@@ -38,6 +41,21 @@ IMAGES = {
                "Karlı ormanda siyah ahşap kaplamalı dağ evi — konsept görselleştirme",
                "Timber-clad mountain cabin in snowy forest — concept visualisation"),
 }
+
+CDN2 = "https://d2ol7oe51mr4n9.cloudfront.net/user_3A2ZHIybrDGO1KuyX7FQFS5OPNc/"
+def _c(i, tr, en): return (CDN2 + i + ".png", 2400, 1350, tr + " — konsept görselleştirme", en + " — concept visualisation")
+IMAGES.update({
+    "resort": _c("3917ad82-0802-41e4-9797-6b8b9b468dee", "Gün batımında iroko deck çevrili sonsuzluk havuzlu Akdeniz resort oteli", "Mediterranean resort with infinity pool and iroko decking at sunset"),
+    "lobby": _c("3dced52e-b574-4d73-bc5a-e0ded57c1d99", "Ahşap panelli, traverten zeminli otel lobisi ve resepsiyon", "Hotel lobby with timber panelling and travertine floor"),
+    "room": _c("a94e5999-379a-4adc-9f1a-210b2d749dfb", "Ahşap yatak başlığı duvarı ve deniz manzaralı otel odası", "Hotel guestroom with timber headboard wall and sea view"),
+    "pooldeck": _c("5d314f5d-4a07-4ec5-bd69-2fe735f7d8cc", "Havuz kenarında iroko decking uygulaması", "Iroko decking at a hotel pool edge"),
+    "pergola": _c("f3742809-4828-4573-9fbc-9d6d1311843f", "Ahşap pergolalı otel restoran terası, gün batımı", "Hotel restaurant terrace under a timber pergola at sunset"),
+    "bath": _c("47ffb2e5-5b8b-4ba8-9bd0-746a1f4b4b96", "Doğal taş ve ahşap lavabo dolaplı otel banyosu", "Hotel bathroom with natural stone and timber vanity"),
+    "marina": _c("7018b936-e136-451f-a734-1b18875fe4c3", "Göcek koyunda ahşap marina iskelesi", "Timber marina pier in Göcek bay"),
+    "workshop": _c("d64a20f9-ba94-49af-b1b6-dcf07a825373", "Otel mobilyası üretilen ahşap atölyesi", "Joinery workshop producing hotel furniture"),
+    "dubai": _c("fee5a37a-a91e-493d-bebc-73fb1d034c7c", "Ahşap panjur cepheli, havuzlu Körfez oteli, akşam", "Gulf hotel with timber louvres and pool at dusk"),
+    "cave": _c("3c358f35-47fc-48da-9a17-30839e73609a", "Restore edilmiş Kapadokya mağara otel süiti", "Restored Cappadocia cave hotel suite"),
+})
 
 def img_url(key, w):
     src = IMAGES[key][0]
@@ -76,7 +94,7 @@ NAV_EN = [
     ("Hospitality", [("en/hotel-renovation", "Hotel Renovation"), ("en/hotel-fit-out", "Hotel Fit-Out")]),
     ("Manufacturing", [("en/hotel-furniture", "Hotel Furniture & FF&E")]),
     ("Timber", [("en/iroko-decking", "Iroko Decking")]),
-    ("Company", [("en/request-a-quote", "Request a Quote"), ("", "Türkçe site")]),
+    ("GCC markets", [("en/gcc", "Supplying the GCC"), ("en/dubai/hotel-furniture-supply", "Dubai"), ("en/abu-dhabi/hotel-fit-out", "Abu Dhabi"), ("en/saudi-arabia/hotel-fit-out", "Saudi Arabia"), ("en/qatar/hotel-renovation", "Qatar"), ("en/oman/hotel-renovation", "Oman"), ("en/kuwait/hotel-furniture-supply", "Kuwait"), ("en/bahrain/hotel-furniture-supply", "Bahrain")]),
 ]
 
 CHEV = '<svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'
@@ -88,7 +106,7 @@ def u(slug):
 def header(lang, alt_url, current):
     if lang == "en":
         groups, home, quote, qlabel = NAV_EN, "/en/", "/en/request-a-quote/", "Request a Quote"
-        items = [("en/hotel-renovation", "Hotel Renovation"), ("en/hotel-furniture", "FF&E"), ("en/iroko-decking", "Iroko Decking")]
+        items = [("en/gcc", "GCC Projects"), ("en/hotel-furniture", "FF&E"), ("en/iroko-decking", "Iroko Decking"), ("en/catalogue", "Catalogue")]
         dd_label, lang_lbl, lang_title = "Services", "TR", "Türkçe"
         burger_lbl = "Menu"
     else:
@@ -105,11 +123,11 @@ def header(lang, alt_url, current):
         '<li class="dd" data-open="false"><button class="dd-t" type="button" aria-expanded="false" aria-controls="mega">%s %s</button>'
         '<div class="mega" id="mega">%s</div></li>%s</ul>'
         '<a class="btn btn-wood m-cta" href="%s">%s</a></nav>'
-        '<div class="hdr-cta"><a class="lang" href="%s" hreflang="%s" lang="%s" title="%s">%s</a>'
+        '<div class="hdr-cta"><a class="hdr-tel" href="tel:%s" aria-label="Telefon %s"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.6a1 1 0 01-.25 1z"/></svg><span>%s</span></a><a class="lang" href="%s" hreflang="%s" lang="%s" title="%s">%s</a>'
         '<a class="btn btn-wood" href="%s">%s</a>'
         '<button class="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="%s">%s</button></div>'
         '</div></header>') % (home, esc(BRAND), "Main" if lang == "en" else "Ana menü", dd_label, CHEV, mega, li, quote, qlabel,
-                              alt_url, "tr" if lang == "en" else "en", "tr" if lang == "en" else "en", lang_title, lang_lbl, quote, qlabel, burger_lbl, BURGER)
+                              PHONE_TEL, PHONE, PHONE, alt_url, "tr" if lang == "en" else "en", "tr" if lang == "en" else "en", lang_title, lang_lbl, quote, qlabel, burger_lbl, BURGER)
 
 def footer(lang):
     if lang == "en":
@@ -126,13 +144,14 @@ def footer(lang):
         tag, rights, cookie = "Mimari Vizyon. Güçlü Uygulama. Kalıcı Değer.", "Tüm hakları saklıdır.", "Çerez tercihleri"
         quote, ql, mob_contact = "/teklif-al/", "Teklif Alın", "Ara"
     colh = "".join('<div><h4%s</h4><ul>%s</ul></div>' % (lab(h, lang), "".join('<li><a href="%s">%s</a></li>' % (u(s), esc(t)) for s, t in links)) for h, links in cols)
-    contact = ('<p style="margin:0 0 6px"><a href="mailto:%s">%s</a></p><p style="margin:0 0 6px"><a data-phone data-show href="#">tel</a></p>'
-               '<p style="margin:0"><a href="%s" rel="noopener" target="_blank">Instagram · @kadranmimarlik</a></p>') % (EMAIL, EMAIL, INSTAGRAM)
+    contact = ('<p style="margin:0 0 6px"><a href="mailto:%s">%s</a></p><p style="margin:0 0 6px"><a href="tel:%s">%s</a></p>'
+               '<p style="margin:0"><a href="%s" rel="noopener" target="_blank">Instagram · @kadranmimarlik</a></p>') % (EMAIL, EMAIL, PHONE_TEL, PHONE, INSTAGRAM)
     return ('<footer class="ftr"><div class="wrap ftr-top"><div><img src="/logo.png" alt="KADRAN Yapı &amp; Mimarlık" width="860" height="370" loading="lazy">'
             '<p class="slogan">Design. Build. Transform.</p><p style="max-width:34ch">%s</p>%s</div>%s</div>'
             '<div class="wrap ftr-bot"><span>© %d KADRAN Yapı &amp; Mimarlık. %s</span><a href="#" data-open-consent>%s</a></div></footer>'
-            '<div class="mbar" aria-label="%s"><a class="btn btn-line" style="color:#fff" data-phone href="#">%s</a>'
-            '<a class="btn btn-line" style="color:#fff" data-wa href="#" rel="noopener">WhatsApp</a><a class="btn btn-wood" href="%s">%s</a></div>'
+            '<div class="mbar" aria-label="%s"><a class="btn btn-line" style="color:#fff" href="tel:+905535435342">%s</a>'
+            '<a class="btn btn-line" style="color:#fff" data-wa href="https://wa.me/905535435342" rel="noopener">WhatsApp</a><a class="btn btn-wood" href="%s">%s</a></div>'
+            '<a class="wa-float" data-wa href="https://wa.me/905535435342" rel="noopener" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 00-11.2 19.6L3 29l6.6-1.7A13 13 0 1016 3zm0 23.6a10.6 10.6 0 01-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1116 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 01-4.3-3.8c-.3-.6.3-.5.9-1.7a.6.6 0 000-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.6 3.6 0 00-1.1 2.7 6.3 6.3 0 001.3 3.3 14.4 14.4 0 005.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 002.1-1.5 2.6 2.6 0 00.2-1.5c-.1-.1-.3-.2-.6-.3z"/></svg></a>'
             ) % (esc(tag), contact, colh, datetime.date.today().year, rights, cookie,
                  "Quick contact" if lang == "en" else "Hızlı iletişim", mob_contact, quote, ql)
 
@@ -226,7 +245,7 @@ def layout(p):
 ORG_ID = BASE + "/#organization"
 def org_schema():
     return {"@context": "https://schema.org", "@type": "Organization", "@id": ORG_ID, "name": BRAND, "alternateName": "KADRAN",
-            "url": BASE + "/", "logo": BASE + "/icon-512.png", "email": EMAIL, "sameAs": [INSTAGRAM],
+            "url": BASE + "/", "logo": BASE + "/icon-512.png", "email": EMAIL, "telephone": PHONE_TEL, "sameAs": [INSTAGRAM],
             "slogan": "Design. Build. Transform.",
             "knowsAbout": ["Otel renovasyonu", "Otel iç mimarisi", "Otel mobilyası üretimi", "Iroko decking", "Ahşap pergola", "Anahtar teslim ticari projeler"]}
 
@@ -282,11 +301,11 @@ def page_hero(crumb_items, label, h1, lead, img_key=None, lang="tr", ctas=True, 
             btns = '<div class="hero-btns"><a class="btn btn-wood" href="%s">Request a Quote <span class="arr">→</span></a><a class="btn btn-line" style="color:#fff" href="#scope">Scope of work</a></div>' % q
         else:
             btns = '<div class="hero-btns"><a class="btn btn-wood" href="%s">Projeniz İçin Teklif Alın <span class="arr">→</span></a><a class="btn btn-line" style="color:#fff" href="#kapsam">Hizmet kapsamı</a></div>' % q
-    media = ""
     if img_key:
-        media = '<div class="phero-media corner">%s%s</div>' % (img(img_key, lang, "(max-width: 900px) 100vw, 40vw", eager=True), concept_tag(lang))
-    return ('<section class="phero%s on-dark"><div class="wrap phero-in"><div>%s<p class="label" style="margin-top:22px"%s</p><h1>%s</h1>'
-            '<p class="lead">%s</p>%s</div>%s</div></section>') % ("" if img_key else " noimg", crumbs(crumb_items, lang), lab(label, lang), h1, lead, btns, media)
+        return ('<section class="phero photo on-dark"><div class="ph-bg">%s</div><div class="wrap phero-in"><div>%s<p class="label" style="margin-top:22px"%s</p><h1>%s</h1>'
+                '<p class="lead">%s</p>%s</div></div>%s</section>') % (img(img_key, lang, "100vw", eager=True), crumbs(crumb_items, lang), lab(label, lang), h1, lead, btns, concept_tag(lang))
+    return ('<section class="phero noimg on-dark"><div class="wrap phero-in"><div>%s<p class="label" style="margin-top:22px"%s</p><h1>%s</h1>'
+            '<p class="lead">%s</p>%s</div></div></section>') % (crumbs(crumb_items, lang), lab(label, lang), h1, lead, btns)
 
 def faq_block(faq, lang="tr"):
     items = "".join('<details><summary>%s</summary><div class="ans">%s</div></details>' % (esc(q), a) for q, a in faq)

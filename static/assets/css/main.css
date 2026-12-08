@@ -408,3 +408,67 @@ table.tbl{width:100%;border-collapse:collapse;font-size:15px;margin:0 0 1.2em}
   .print-page{break-after:page}
   a{text-decoration:none}
 }
+
+/* =====================================================================
+   v2 — görsel ağırlıklı düzen
+   ===================================================================== */
+/* header telefon */
+.hdr-tel{font-family:var(--mono);font-size:13px;color:#D9D6D0;text-decoration:none;letter-spacing:.04em;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.hdr-tel:hover{color:#fff}
+.hdr-tel svg{color:var(--wood-2)}
+@media(max-width:1280px){.hdr-tel span{display:none}}
+
+/* iç sayfa hero: tam genişlik fotoğraf */
+.phero.photo{min-height:min(74vh,720px);display:flex;align-items:flex-end;background:var(--ink)}
+.phero.photo .ph-bg{position:absolute;inset:0}
+.phero.photo .ph-bg img{width:100%;height:100%;object-fit:cover;animation:heroIn 2.4s var(--ease) forwards;transform:scale(1.04)}
+.phero.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,19,21,.86) 0%,rgba(18,19,21,.55) 45%,rgba(18,19,21,.15) 100%),linear-gradient(0deg,rgba(18,19,21,.7) 0%,transparent 45%)}
+.phero.photo .phero-in{position:relative;z-index:2;grid-template-columns:minmax(0,760px);width:100%;padding-top:110px}
+.phero.photo .concept-tag{z-index:3}
+@media(max-width:700px){.phero.photo::after{background:linear-gradient(0deg,rgba(18,19,21,.92) 10%,rgba(18,19,21,.5) 70%,rgba(18,19,21,.35) 100%)}}
+
+/* hizmet kartları: fotoğraf üstüne başlık */
+.svc-grid.v2{gap:18px;background:none;border:0}
+.svc-grid.v2 .svc{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--ink);color:#fff;border:0}
+.svc-grid.v2 .svc-img{position:absolute;inset:0;aspect-ratio:auto}
+.svc-grid.v2 .svc-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,19,21,0) 35%,rgba(18,19,21,.9) 100%);transition:background .4s}
+.svc-grid.v2 .svc:hover .svc-img::after{background:linear-gradient(180deg,rgba(18,19,21,.15) 0%,rgba(18,19,21,.94) 100%)}
+.svc-grid.v2 .svc-b{position:absolute;left:0;right:0;bottom:0;padding:24px;z-index:2;flex:none}
+.svc-grid.v2 .svc-b h3{font-size:21px;color:#fff}
+.svc-grid.v2 .svc-b p{color:#D6D2CB;max-height:0;opacity:0;overflow:hidden;transition:max-height .45s var(--ease),opacity .35s}
+.svc-grid.v2 .svc:hover .svc-b p,.svc-grid.v2 .svc:focus-visible .svc-b p{max-height:120px;opacity:1}
+.svc-grid.v2 .svc-b .go{color:var(--wood-2);padding-top:6px}
+.svc-grid.v2 .num{position:absolute;top:18px;left:20px;z-index:2;font-family:var(--mono);font-size:12px;color:#fff;letter-spacing:.1em;opacity:.85}
+@media(hover:none){.svc-grid.v2 .svc-b p{max-height:none;opacity:1}}
+@media(max-width:560px){.svc-grid.v2 .svc{aspect-ratio:4/3}}
+
+/* mozaik */
+.mosaic{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:300px 300px;gap:18px}
+.mosaic figure{margin:0;position:relative;overflow:hidden;background:var(--ink)}
+.mosaic figure:first-child{grid-row:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.mosaic figure:hover img{transform:scale(1.04)}
+.mosaic figcaption{position:absolute;left:0;right:0;bottom:0;padding:20px 22px;color:#fff;background:linear-gradient(0deg,rgba(18,19,21,.85),transparent);font-weight:600;font-size:17px}
+.mosaic figcaption small{display:block;font-family:var(--mono);font-weight:400;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--wood-2);margin-bottom:4px}
+@media(max-width:860px){.mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto}.mosaic figure{aspect-ratio:4/3}.mosaic figure:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/9}}
+
+/* büyük görsel bandı */
+.band{position:relative;min-height:520px;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--ink)}
+.band>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,19,21,.88) 0%,rgba(18,19,21,.4) 60%,rgba(18,19,21,.1) 100%)}
+.band .wrap{position:relative;z-index:2;width:100%}
+.band h2{max-width:18ch;margin:14px 0 18px}
+.band p{max-width:52ch;color:#DAD6CF}
+
+/* pazar kartları (GCC) */
+.markets{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--anth-line);border:1px solid var(--anth-line)}
+.markets a{background:var(--anth);padding:24px 22px;text-decoration:none;color:#fff;transition:background .25s}
+.markets a:hover{background:var(--anth-2)}
+.markets b{display:block;font-size:18px;margin-bottom:4px}
+.markets span{font-size:13.5px;color:#AFAAA2}
+@media(max-width:900px){.markets{grid-template-columns:1fr 1fr}}
+
+/* WhatsApp yüzen buton */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:95;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45);transition:transform .25s}
+.wa-float:hover{transform:scale(1.06)}
+@media(max-width:760px){.wa-float{display:none}}
