@@ -8,6 +8,9 @@ from content.locations_tr import LOCATIONS, OFFICE_NOTE, REGIONS_1, REGIONS_2, R
 from content.blog_tr import POSTS
 from content.en import EN_PAGES, INTL_NOTE
 from content.gcc import GCC, MODEL
+from site_gen import pseo
+from data.areas import AREAS, IL_PROFILE
+from data.geo import PROVINCES, BY_SLUG
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(ROOT, "dist")
@@ -24,7 +27,7 @@ def write(path, html_str, lang="tr", group="pages", alternates=None, index=True)
     if index:
         PAGES.append((path, lang, group, alternates or {}))
 
-def render(path, title, desc, body, lang="tr", group="pages", alternates=None, schema=None, noindex=False, current=None, extra_js=None, ogtype="website", og_image=None):
+def render(path, title, desc, body, lang="tr", group="pages", alternates=None, schema=None, noindex=False, current=None, extra_js=None, ogtype="website", og_image=None, noindex_follow=True):
     sch = [org_schema()] + (schema or [])
     h = layout(dict(path=path, lang=lang, title=title, desc=desc, body=body, alternates=alternates, schema=sch, noindex=noindex,
                     current=current, extra_js=extra_js or [], ogtype=ogtype, og_image=og_image))
@@ -57,6 +60,22 @@ def steps_html(steps):
     return '<ol class="steps">%s</ol>' % "".join('<li class="rv"><h3>%s</h3><p>%s</p></li>' % (esc(a), esc(b)) for a, b in steps)
 
 # =================================================================== ANA SAYFA (TR)
+# eski 6 lokasyon sayfası → yeni pSEO adresleri (içerikleri yeni sayfada ek bölüm olarak korunur)
+LEGACY_LOC = {"antalya/otel-renovasyonu": "/antalya/otel-renovasyonu/", "bodrum/otel-renovasyonu": "/mugla/bodrum/otel-renovasyonu/",
+              "cesme/otel-renovasyonu": "/izmir/cesme/otel-renovasyonu/", "istanbul/otel-ic-mimari": "/istanbul/otel-ic-mimari/",
+              "gocek/marina-decking": "/mugla/gocek/marina-decking/", "kapadokya/otel-restorasyonu": "/nevsehir/kapadokya/otel-restorasyonu/"}
+def region_url(name):
+    for a in AREAS.values():
+        if a["name"] == name or name in a["aliases"]:
+            return "/%s/%s/" % (a["il"], a["slug"])
+    for p in PROVINCES:
+        if p["name"] == name and any(a["il"] == p["slug"] for a in AREAS.values()):
+            return "/%s/" % p["slug"]
+    return None
+def region_chip(name):
+    url = region_url(name)
+    return ('<li><a href="%s">%s</a></li>' % (url, esc(name))) if url else '<li><span>%s</span></li>' % esc(name)
+
 def build_home():
     hosp = ["otel-renovasyonu", "otel-ic-mimari", "otel-mobilyalari", "iroko-decking", "ahsap-pergola", "anahtar-teslim-otel-renovasyonu", "otel-cephe-renovasyonu", "restoran-renovasyonu"]
     # Brif: 8 hizmet kartı
@@ -71,8 +90,8 @@ def build_home():
            ("Profesyonel proje yönetimi", "Entegre iş programı, haftalık ilerleme ve risk raporu, şeffaf hak ediş."),
            ("Operasyona uygun planlama", "Kat ve blok bazlı etaplama, gürültü ve toz yönetimi; sezon açılışından geriye doğru takvim.")]
     why_html = "".join('<div class="rv"><span class="ix">%02d</span><h3>%s</h3><p>%s</p></div>' % (i + 1, esc(a), esc(b)) for i, (a, b) in enumerate(why))
-    r1 = "".join(('<li><a href="%s">%s</a></li>' % (u(REGION_LINKS[r]), esc(r))) if r in REGION_LINKS else '<li><span>%s</span></li>' % esc(r) for r in REGIONS_1)
-    r2 = "".join('<li><span>%s</span></li>' % esc(r) for r in REGIONS_2)
+    r1 = "".join(region_chip(r) for r in REGIONS_1)
+    r2 = "".join(region_chip(r) for r in REGIONS_2)
     posts = "".join('<a class="post rv" href="/blog/%s/"><span class="label">Rehber</span><h3>%s</h3><p>%s</p><span class="go">Okuyun →</span></a>' % (p["slug"], esc(p["title"]), esc(p["desc"][:140] + "…")) for p in POSTS)
     body = """
 <section class="hero on-dark" aria-labelledby="h-hero">
@@ -141,7 +160,7 @@ def build_home():
 <section class="band on-dark" aria-labelledby="h-gcc">%(gccimg)s
   <div class="wrap"><p class="label" lang="en">International · GCC</p><h2 id="h-gcc">Dubai, Suudi Arabistan ve Katar'daki otel projelerine Türkiye'den tedarik</h2>
   <p>Otel mobilyası (FF&amp;E), sabit mobilya ve iroko ahşap paketlerini Türkiye'de üretip Körfez'deki projelere gönderiyoruz; montajı gereken yerlerde lisanslı yerel ortaklarla.</p>
-  <div class="hero-btns"><a class="btn btn-wood" href="/en/gcc/" lang="en">GCC projects →</a><a class="btn btn-line" href="/en/dubai/hotel-furniture-supply/">Dubai</a><a class="btn btn-line" href="/en/saudi-arabia/hotel-fit-out/">Saudi Arabia</a></div></div>
+  <div class="hero-btns"><a class="btn btn-wood" href="/en/gcc/" lang="en">GCC projects →</a><a class="btn btn-line" href="/en/uae/dubai/hotel-furniture-supply/">Dubai</a><a class="btn btn-line" href="/en/saudi-arabia/hotel-fit-out/">Saudi Arabia</a></div></div>
 </section>
 
 <section class="sec" aria-labelledby="h-reg">
@@ -208,30 +227,9 @@ def build_service(s):
 <section class="sec-tight sec-white"><div class="wrap"><p class="label">İlgili hizmetler</p><h2 style="margin:14px 0 28px;font-size:clamp(24px,2.6vw,32px)">Birlikte planlanan işler</h2>%(rel)s</div></section>
 """ % dict(scope=scope, secs=secs, faq=faq_block(s["faq"]), form=quick_form("tr", s["slug"]), rel=rel_links(s["related"])) + cta_band("tr", service=s["slug"])
     sch = [breadcrumb_schema(bc), service_schema(s["name"], s["desc"], path), faq_schema(s["faq"])]
-    render(path, s["title"], s["desc"], body, group="services", alternates=alts, schema=sch, current="hizmetler")
+    render(path, s["title"], s["desc"], body, group=SVC_SITEMAP[s["group"]], alternates=alts, schema=sch, current="hizmetler")
 
-# =================================================================== LOKASYON
-def build_location(l):
-    path = u(l["slug"])
-    bc = [("Ana sayfa", "/"), ("Bölgeler", "/bolgeler/"), (l["name"], path)]
-    secs = "".join('<h2>%s</h2>%s' % (esc(h), b) for h, b in l["sections"])
-    svc = "".join('<li><a href="%s">%s</a></li>' % (u(x), esc(SERVICES[x]["name"])) for x in l["services"])
-    body = page_hero(bc, "Hizmet bölgesi · " + l["city"], esc(l["h1"]), esc(l["lead"]), l.get("img"), "tr", cta_service=l["service"]) + """
-<section class="sec"><div class="wrap layout">
-  <article class="prose">
-    %(secs)s
-    <h2 id="kapsam">%(city)s'da sunduğumuz hizmetler</h2><ul class="ticks cols-2">%(svc)s</ul>
-    %(note)s
-    <h2>Sık sorulan sorular</h2>%(faq)s
-  </article>
-  <aside class="aside">%(form)s</aside>
-</div></section>
-<section class="sec-tight sec-white"><div class="wrap"><p class="label">Diğer bölgeler</p><h2 style="margin:14px 0 24px;font-size:clamp(24px,2.6vw,32px)">Bölge rehberleri</h2>%(others)s</div></section>
-""" % dict(secs=secs, city=l["city"], svc=svc, note=OFFICE_NOTE, faq=faq_block(l["faq"]), form=quick_form("tr", l["slug"].replace("/", "-")),
-           others='<ul class="chips">%s</ul>' % "".join('<li><a href="%s">%s</a></li>' % (u(o["slug"]), esc(o["name"])) for o in LOCATIONS.values() if o["slug"] != l["slug"])) + cta_band("tr", service=l["service"])
-    area = {"@type": "City", "name": l["city"]} if l["city"] not in ("Kapadokya",) else {"@type": "Place", "name": "Kapadokya"}
-    sch = [breadcrumb_schema(bc), service_schema(l["name"], l["desc"], path, area=area), faq_schema(l["faq"])]
-    render(path, l["title"], l["desc"], body, group="locations", schema=sch, current="bolgeler")
+SVC_SITEMAP = {"Hospitality": "hospitality", "Mobilya & Üretim": "furniture", "Ahşap Uygulamaları": "timber", "Mimari & Ticari": "architecture"}
 
 # =================================================================== EN SAYFALARI
 def build_en_service(e):
@@ -384,7 +382,7 @@ def main_form(lang):
     return ('<form class="ms" name="teklif" method="POST" action="%s" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" novalidate>'
             '<input type="hidden" name="form-name" value="teklif"><input type="hidden" name="hesaplayici_ozeti" value="">%s'
             '<p class="hp"><label>Bu alanı boş bırakın <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>'
-            '<ol class="ms-bar">%s</ol><div class="ms-body">%s</div></form>') % ("/en/thank-you/" if EN_ else "/tesekkurler/", hidden_fields(lang), bar, body)
+            '<ol class="ms-bar">%s</ol><div class="ms-body">%s</div></form>') % ("/en/thank-you/" if EN_ else "/tesekkurler/", '<input type="hidden" name="lokasyon" value="">' + hidden_fields(lang), bar, body)
 
 def build_quote():
     bc = [("Ana sayfa", "/"), ("Teklif al", "/teklif-al/")]
@@ -511,17 +509,7 @@ def build_hubs():
     body = page_hero(bc, "Hizmetler", "Hizmetlerimiz", "Otel renovasyonundan özel üretim mobilyaya, iroko ve ahşap uygulamalarından ticari mekân tasarımına; tüm hizmetler ayrı ayrı veya tek anahtar teslim sözleşmeyle.", None, "tr", ctas=False) + groups + cta_band("tr")
     render("/hizmetler/", "Hizmetler | Otel Renovasyonu, Mobilya, Ahşap ve Mimari — KADRAN",
            "Otel renovasyonu ve restorasyonu, otel iç mimarisi, otel mobilyaları, iroko decking, pergola, ahşap cephe, mimari proje ve anahtar teslim ticari projeler.",
-           body, schema=[breadcrumb_schema(bc)], current="hizmetler")
-
-    bc = [("Ana sayfa", "/"), ("Bölgeler", "/bolgeler/")]
-    cards = "".join('<a class="rv" href="%s"><b>%s</b><span>%s</span></a>' % (u(l["slug"]), esc(l["name"]), esc(l["desc"][:110] + "…")) for l in LOCATIONS.values())
-    r1 = "".join(('<li><a href="%s">%s</a></li>' % (u(REGION_LINKS[r]), esc(r))) if r in REGION_LINKS else '<li><span>%s</span></li>' % esc(r) for r in REGIONS_1)
-    r2 = "".join('<li><span>%s</span></li>' % esc(r) for r in REGIONS_2)
-    body = page_hero(bc, "Hizmet bölgeleri", "Hizmet Bölgeleri", "Türkiye'nin turizm ve yatırım bölgelerinde otel, resort ve ticari projeler. Bölge rehberlerinde iklim, mevzuat ve sezon planlamasına dair notlarımızı paylaşıyoruz.", None, "tr", ctas=False) + \
-        '<section class="sec"><div class="wrap"><h2 style="margin-bottom:24px">Bölge rehberleri</h2><div class="rel">%s</div>%s<div class="regions" style="margin-top:56px"><div><h3 style="margin-bottom:14px">Öncelikli bölgeler</h3><ul class="chips">%s</ul></div><div><h3 style="margin-bottom:14px">Diğer bölgeler</h3><ul class="chips">%s</ul></div></div></div></section>' % (cards, '<div class="prose">' + OFFICE_NOTE.replace("bu bölgede", "bu bölgelerde") + "</div>", r1, r2) + cta_band("tr")
-    render("/bolgeler/", "Hizmet Bölgeleri | Antalya, Bodrum, İstanbul, Kapadokya — KADRAN",
-           "Antalya, Bodrum, İstanbul, Çeşme, Göcek, Kapadokya ve Türkiye'nin diğer turizm bölgelerinde otel renovasyonu, ahşap uygulamaları ve otel mobilyası projeleri.",
-           body, schema=[breadcrumb_schema(bc)], current="bolgeler")
+           body, group="services", schema=[breadcrumb_schema(bc)], current="hizmetler")
 
     bc = [("Ana sayfa", "/"), ("Blog", "/blog/")]
     posts = "".join('<a class="post" href="/blog/%s/"><span class="label">Rehber</span><h3>%s</h3><p>%s</p><span class="go">Okuyun →</span></a>' % (p["slug"], esc(p["title"]), esc(p["desc"])) for p in POSTS)
@@ -538,6 +526,46 @@ def build_hubs():
             '<section class="sec"><div class="wrap layout"><article class="prose">%s%s<p class="muted" style="font-size:14px;margin-top:36px">Yayın tarihi: <time datetime="%s">%s</time> · KADRAN Yapı &amp; Mimarlık</p><h2>İlgili hizmetler</h2>%s</article><aside class="aside">%s</aside></div></section>' % (
                 toc_html, p["body"], p["date"], p["date"], rel_links(p["related"]), quick_form("tr", "blog-" + p["slug"])) + cta_band("tr")
         render(path, p["seo_title"], p["desc"], body, group="blog", ogtype="article", schema=[breadcrumb_schema(bc), article_schema(p["title"], p["desc"], path, p["date"])], current="blog")
+
+# =================================================================== HİZMET BÖLGELERİ (pSEO)
+def build_pseo():
+    legacy = {LEGACY_LOC[k]: [(h, b) for h, b in l["sections"]] for k, l in LOCATIONS.items()}
+    model = pseo.build_all(render, quick_form, cta_band, legacy, None)
+    rows = pseo.directory_data(model)
+    os.makedirs(os.path.join(DIST, "assets", "data"), exist_ok=True)
+    json.dump(rows, open(os.path.join(DIST, "assets", "data", "lokasyonlar.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    # merkezi hizmet bölgeleri sayfası
+    bc = [("Ana sayfa", "/"), ("Hizmet Bölgeleri", "/hizmet-bolgeleri/")]
+    idx = [q for q in model if q.index]
+    ils = [q for q in idx if q.kind == "il"]
+    pri = [q for q in model if q.kind == "area"]
+    by_il = {}
+    for q in pri:
+        by_il.setdefault(q.il, []).append(q)
+    blocks = "".join('<div class="rb"><h3><a href="/%s/">%s</a></h3><ul class="chips">%s</ul></div>' % (
+        il.il, esc(BY_SLUG[il.il]["name"]), "".join('<li><a href="%s">%s</a></li>' % (a.path, esc(a.area["name"])) for a in sorted(by_il.get(il.il, []), key=lambda x: -x.seo)))
+        for il in sorted(ils, key=lambda x: (-x.seo, BY_SLUG[x.il]["name"])))
+    svc_opts = "".join('<option value="%s">%s</option>' % (k, esc(v["label"])) for k, v in pseo.LOC_SERVICES.items())
+    svc_links = [{"u": q.path, "n": "%s %s" % (pseo.loc_name(q), pseo.LOC_SERVICES[q.svc]["label"]), "s": q.svc, "il": BY_SLUG[q.il]["name"]} for q in idx if q.svc]
+    json.dump(svc_links, open(os.path.join(DIST, "assets", "data", "bolge-hizmet.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    body = page_hero(bc, "Hizmet bölgeleri", "Hizmet Bölgeleri", "Türkiye'nin 81 ilinde ve tüm ilçelerinde otel renovasyonu, iç mimari, otel mobilyası ve ahşap uygulama talepleri için bölge rehberleri. İstanbul merkezli ekibimiz projeye özel saha organizasyonuyla çalışır; diğer illerde şubemiz yoktur.", "resort", "tr", ctas=False) + """
+<section class="sec"><div class="wrap">
+  <div class="loc-search card" role="search">
+    <label for="loc-q"><b>İl, ilçe veya bölge arayın</b></label>
+    <div class="loc-row"><input id="loc-q" type="search" placeholder="Örn. Bodrum, Belek, Kadıköy, Ürgüp…" autocomplete="off" aria-describedby="loc-help">
+    <select id="loc-svc" aria-label="Hizmete göre filtrele"><option value="">Tüm hizmetler</option>%(svc_opts)s</select></div>
+    <p id="loc-help" class="muted" style="font-size:14px;margin:8px 0 0">81 il ve %(ilce)d ilçe aranabilir. Ayrı sayfası olmayan lokasyonlar için sonuç, lokasyonu seçilmiş teklif formunu açar.</p>
+    <ul id="loc-res" class="loc-res" aria-live="polite"></ul>
+  </div>
+  <h2 style="margin:56px 0 24px">Öncelikli turizm ve ticaret bölgeleri</h2>
+  <div class="rgrid">%(blocks)s</div>
+  <div class="prose" style="margin-top:48px"><h2>Bölge sayfaları nasıl hazırlanıyor?</h2>
+  <p>Her bölge sayfası; o bölgenin tesis tipi, sezonu, iklimi ve mevzuat koşullarına göre hazırlanır. Bölgede ofisimiz olduğunu, orada tamamlanmış projelerimiz bulunduğunu veya sabit fiyat verdiğimizi ima etmeyiz; fiyat yalnızca keşif sonrasında verilir. İçeriği yeterince özgünleşmeyen bölge–hizmet sayfalarını arama motorlarına kapalı tutarız.</p></div>
+</div></section>""" % dict(svc_opts=svc_opts, ilce=sum(len(p["districts"]) for p in PROVINCES), blocks=blocks) + cta_band("tr")
+    render("/hizmet-bolgeleri/", "Hizmet Bölgeleri | 81 İl, Turizm Bölgeleri ve İlçeler — KADRAN",
+           "Antalya, Muğla, İstanbul, İzmir ve Türkiye'nin turizm bölgelerinde otel renovasyonu, iç mimari, otel mobilyası ve iroko decking hizmet bölgeleri. İl ve ilçe arayın.",
+           body, group="cities", schema=[breadcrumb_schema(bc)], current="hizmet-bolgeleri", extra_js=["/assets/js/bolgeler.js"])
+    return model
 
 # =================================================================== PORTFÖY
 CAT_TR = {"hospitality": "Hospitality", "architecture": "Mimari", "interior": "İç Mimari", "renovation": "Renovasyon", "timber": "Ahşap Uygulamaları",
@@ -667,19 +695,35 @@ REDIRECTS = [
     ("/otel-tadilati", "/otel-renovasyonu/"), ("/otel-resepsiyon-tasarimi", "/otel-lobi-tasarimi/"), ("/otel-havuz-decking", "/havuz-kenari-decking/"),
     ("/otel-pergola", "/ahsap-pergola/"), ("/ahsap-veranda", "/ahsap-pergola/"), ("/iroko-uygulama", "/iroko-decking/"), ("/ahsap-decking", "/iroko-decking/"),
     ("/otel-mobilyasi-uretimi", "/otel-mobilyalari/"), ("/otel-oda-mobilyalari", "/otel-sabit-mobilyalari/"), ("/ahsap-mobilya-uretimi", "/ozel-olcu-mobilya/"),
-    ("/kafe-tasarimi", "/restoran-renovasyonu/"), ("/otel-restoran-renovasyonu", "/restoran-renovasyonu/"), ("/ofis-renovasyonu", "/ticari-mekan-tasarimi/"),
-    ("/magaza-dekorasyonu", "/ticari-mekan-tasarimi/"), ("/otel-ic-mimarlik", "/otel-ic-mimari/"),
+    ("/kafe-tasarimi", "/restoran-renovasyonu/"), ("/otel-restoran-renovasyonu", "/restoran-renovasyonu/"), ("/magaza-dekorasyonu", "/ticari-mekan-tasarimi/"), ("/otel-ic-mimarlik", "/otel-ic-mimari/"),
     # eski tek sayfa sitenin bölüm adresleri / olası eski yollar
     ("/iletisim.html", "/iletisim/"), ("/hakkimizda.html", "/hakkimizda/"), ("/projeler.html", "/projeler/"),
     ("/en/contact", "/en/request-a-quote/"),
 ]
 
-def build_seo():
-    groups = {}
+SITEMAP_FILES = ["services", "hospitality", "furniture", "timber", "architecture", "cities", "districts", "location-services", "blog", "en", "pages"]
+# pSEO geçişi ve arama niyeti kümeleri (aynı niyet → tek kanonik sayfa)
+PSEO_REDIRECTS = [("/" + k, v) for k, v in LEGACY_LOC.items() if "/" + k + "/" != v] + [
+    ("/bolgeler", "/hizmet-bolgeleri/"), ("/hizmetler/*", "/:splat"),
+    ("/en/dubai/hotel-furniture-supply", "/en/uae/dubai/hotel-furniture-supply/"), ("/en/abu-dhabi/hotel-fit-out", "/en/uae/abu-dhabi/hotel-fit-out/"),
+    ("/otel-dekorasyonu", "/otel-ic-mimari/"), ("/butik-otel-tasarimi", "/otel-ic-mimari/"), ("/otel-lobi-renovasyonu", "/otel-lobi-tasarimi/"),
+    ("/resort-renovasyonu", "/otel-renovasyonu/"), ("/tatil-koyu-renovasyonu", "/otel-renovasyonu/"), ("/otel-spa-renovasyonu", "/otel-renovasyonu/"),
+    ("/anahtar-teslim-otel-yenileme", "/anahtar-teslim-otel-renovasyonu/"), ("/iroko-kereste-tedariki", "/iroko-decking/"),
+    ("/ahsap-teras-uygulamasi", "/iroko-decking/"), ("/dis-mekan-ahsap-uygulamalari", "/ahsap-pergola/"), ("/mimarlik-hizmetleri", "/mimari-proje/"),
+    ("/otel-mimari-proje", "/mimari-proje/"), ("/anahtar-teslim-insaat", "/anahtar-teslim-projeler/"), ("/kafe-dekorasyonu", "/restoran-renovasyonu/"),
+    ("/ticari-yapi-renovasyonu", "/ticari-mekan-tasarimi/"),
+]
+
+def build_seo(model):
+    groups = {g: [] for g in SITEMAP_FILES}
     for path, lang, grp, alts in PAGES:
-        groups.setdefault(grp, []).append((path, alts))
-    names = {"pages": "sitemap-pages.xml", "services": "sitemap-services.xml", "locations": "sitemap-locations.xml", "blog": "sitemap-blog.xml", "en": "sitemap-en.xml"}
-    for grp, items in groups.items():
+        groups[grp].append((path, alts))
+    os.makedirs(os.path.join(DIST, "sitemaps"), exist_ok=True)
+    written = []
+    for grp in SITEMAP_FILES:
+        items = groups[grp]
+        if not items:
+            continue
         urls = []
         for path, alts in sorted(items):
             alt = "".join('<xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (l, BASE + p) for l, p in sorted(alts.items()))
@@ -687,10 +731,12 @@ def build_seo():
                 alt += '<xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % (BASE + alts.get("tr", path))
             urls.append("<url><loc>%s</loc><lastmod>%s</lastmod>%s</url>" % (BASE + path, TODAY, alt))
         xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n%s\n</urlset>\n' % "\n".join(urls)
-        open(os.path.join(DIST, names[grp]), "w", encoding="utf-8").write(xml)
-    idx = "".join("<sitemap><loc>%s/%s</loc><lastmod>%s</lastmod></sitemap>" % (BASE, names[g], TODAY) for g in groups)
+        open(os.path.join(DIST, "sitemaps", grp + ".xml"), "w", encoding="utf-8").write(xml)
+        written.append(grp)
+    idx = "".join("<sitemap><loc>%s/sitemaps/%s.xml</loc><lastmod>%s</lastmod></sitemap>" % (BASE, g, TODAY) for g in written)
     open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s</sitemapindex>\n' % idx)
-    open(os.path.join(DIST, "robots.txt"), "w").write("User-agent: *\nAllow: /\nDisallow: /tesekkurler/\nDisallow: /en/thank-you/\n\nSitemap: %s/sitemap.xml\n" % BASE)
+    open(os.path.join(DIST, "robots.txt"), "w").write("User-agent: *\nAllow: /\nDisallow: /tesekkurler/\nDisallow: /en/thank-you/\nDisallow: /assets/data/\n\nSitemap: %s/sitemap.xml\n" % BASE)
+    REDIRECTS.extend(PSEO_REDIRECTS)
     red = "# KADRAN — 301 yönlendirmeleri (build.py tarafından üretilir)\n" + "".join("%s  %s  301\n" % (a, b) for a, b in REDIRECTS)
     red += "https://www.kadranmimarlik.com/*  https://kadranmimarlik.com/:splat  301!\n"
     open(os.path.join(DIST, "_redirects"), "w").write(red)
@@ -711,12 +757,12 @@ def main():
     shutil.copytree(os.path.join(ROOT, "static"), DIST)
     build_home()
     for s in SERVICES.values(): build_service(s)
-    for l in LOCATIONS.values(): build_location(l)
+    model = build_pseo()
     build_en_home()
     for e in EN_PAGES.values(): build_en_service(e)
     build_gcc()
     build_quote(); build_thanks(); build_tools(); build_hubs(); build_portfolio(); build_corporate(); build_catalog(); build_legal(); build_404()
-    build_seo()
+    build_seo(model)
     print("OK: %d indekslenebilir sayfa → %s" % (len(PAGES), DIST))
 
 if __name__ == "__main__":

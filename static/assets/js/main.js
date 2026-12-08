@@ -153,6 +153,13 @@
       var sel = form.querySelector('select[name="proje_turu"]'); if (sel && qs.get("tur")) sel.value = qs.get("tur");
       var svc = form.querySelector('input[name="ilgili_hizmet"]'); if (svc) svc.value = pre;
     }
+    // URL ile lokasyon ön seçimi (?lokasyon=…) — hizmet bölgesi sayfalarından gelir
+    var loc = qs.get("lokasyon");
+    if (loc) {
+      loc = loc.slice(0, 120);
+      var city = form.querySelector('input[name="sehir"]'); if (city && !city.value) city.value = loc;
+      var lh = form.querySelector('input[name="lokasyon"]'); if (lh && !lh.value) lh.value = loc;
+    }
 
     var steps = form.querySelectorAll(".ms-step"), bar = form.querySelectorAll(".ms-bar li"), cur = 0;
     function show(i) {

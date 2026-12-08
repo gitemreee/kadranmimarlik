@@ -13,7 +13,7 @@ MODEL = ("<h2>How we deliver from Türkiye</h2>"
 G = []
 def add(**k): G.append(k)
 
-add(slug="en/dubai/hotel-furniture-supply", img="dubai", place="Dubai", country="United Arab Emirates", name="Hotel Furniture Supply in Dubai",
+add(slug="en/uae/dubai/hotel-furniture-supply", img="dubai", place="Dubai", country="United Arab Emirates", name="Hotel Furniture Supply in Dubai",
     title="Hotel Furniture Supplier for Dubai | FF&E Made in Türkiye — KADRAN",
     desc="Bespoke hotel furniture and FF&E made in Türkiye for Dubai hotel projects: casegoods, fixed joinery, lobby and restaurant furniture, export packing.",
     h1="Hotel Furniture & FF&E Supply for Dubai",
@@ -27,7 +27,7 @@ add(slug="en/dubai/hotel-furniture-supply", img="dubai", place="Dubai", country=
          ("Can you work to an operator's brand standards?", "Yes. We develop shop drawings and samples to the operator's FF&E specifications and submit them through the brand approval process."),
          ("What do you need for a quotation?", "FF&E schedule with quantities, drawings or design intent, finish specifications, delivery terms (e.g. CIF Jebel Ali) and the target installation date.")])
 
-add(slug="en/abu-dhabi/hotel-fit-out", img="lobby", place="Abu Dhabi", country="United Arab Emirates", name="Hotel Fit-Out Supply for Abu Dhabi",
+add(slug="en/uae/abu-dhabi/hotel-fit-out", img="lobby", place="Abu Dhabi", country="United Arab Emirates", name="Hotel Fit-Out Supply for Abu Dhabi",
     title="Hotel Fit-Out & Joinery for Abu Dhabi Projects | KADRAN",
     desc="Hospitality fit-out packages for Abu Dhabi hotels and resorts: bespoke joinery and FF&E made in Türkiye, installed with licensed local partners.",
     h1="Hotel Fit-Out Packages for Abu Dhabi",

@@ -86,7 +86,7 @@ add(slug="otel-restorasyonu", group="Hospitality", name="Otel Restorasyonu", img
     ],
     faq=[("Tescilli bir yapıyı otele dönüştürmek mümkün mü?", "Yeni kullanım, yapının özgün değerine zarar vermiyorsa ve ilgili koruma bölge kurulu onaylarsa mümkündür. Uygunluk; yapının tescil durumu, koruma grubu ve önerilen müdahalelerin niteliğine göre değerlendirilir."),
          ("Kurul onayı ne kadar sürer?", "Süre; başvuru dosyasının eksiksizliğine, kurulun gündemine ve ek bilgi taleplerine göre değişir. Bu nedenle restorasyon projelerinde iş programı onay süreci tamamlanmadan kesinleştirilmez."),
-         ("Kapadokya'daki kaya oyma otellerde de çalışıyor musunuz?", "Evet; bu yapılar özel koruma kuralları ve malzeme hassasiyeti gerektirir. Bölgeye özgü notlarımızı <a href=\"/kapadokya/otel-restorasyonu/\">Kapadokya otel restorasyonu</a> sayfasında bulabilirsiniz.")],
+         ("Kapadokya'daki kaya oyma otellerde de çalışıyor musunuz?", "Evet; bu yapılar özel koruma kuralları ve malzeme hassasiyeti gerektirir. Bölgeye özgü notlarımızı <a href=\"/nevsehir/kapadokya/otel-restorasyonu/\">Kapadokya otel restorasyonu</a> sayfasında bulabilirsiniz.")],
     related=["otel-renovasyonu", "otel-ic-mimari", "mimari-proje", "ozel-olcu-mobilya", "proje-yonetimi", "otel-cephe-renovasyonu"])
 
 add(slug="otel-ic-mimari", group="Hospitality", name="Otel İç Mimarisi", img="lobby", en="en/hotel-fit-out",
@@ -411,7 +411,7 @@ add(slug="marina-decking", group="Ahşap Uygulamaları", name="Marina Decking", 
     ],
     faq=[("Marina decking'te hangi vida kullanılmalı?", "Deniz ortamında paslanmaz çelik A4 (316) sınıfı bağlantı elemanları önerilir; daha düşük sınıflar kısa sürede korozyona uğrayabilir."),
          ("Yüzer iskelelere decking uygulanır mı?", "Yüzer platformların taşıyıcı sistemine uygun hafiflikte ve bağlantı detayında decking uygulanabilir; sistem üreticisinin talimatlarına göre çalışılır."),
-         ("Göcek'te çalışıyor musunuz?", "Evet; bölgeye özgü notlar için <a href=\"/gocek/marina-decking/\">Göcek marina decking</a> sayfasına bakabilirsiniz.")],
+         ("Göcek'te çalışıyor musunuz?", "Evet; bölgeye özgü notlar için <a href=\"/mugla/gocek/marina-decking/\">Göcek marina decking</a> sayfasına bakabilirsiniz.")],
     related=["iroko-decking", "havuz-kenari-decking", "ahsap-bakim-ve-yenileme", "otel-dis-mekan-tasarimi", "malzeme-tedariki", "proje-yonetimi"])
 
 add(slug="ahsap-bakim-ve-yenileme", group="Ahşap Uygulamaları", name="Ahşap Bakım ve Yenileme", img="pooldeck", en=None, woodcard=True,
@@ -505,6 +505,29 @@ add(slug="restoran-renovasyonu", group="Mimari & Ticari", name="Restoran ve Kafe
          ("Mutfak tasarımı da yapıyor musunuz?", "Endüstriyel mutfak ekipman planlamasını uzman tedarikçilerle koordineli yürütüyoruz; mimari ve tesisat altyapısını biz hazırlıyoruz."),
          ("Teras için pergola yapıyor musunuz?", "Evet; bkz. <a href=\"/ahsap-pergola/\">ahşap pergola ve veranda</a>.")],
     related=["ticari-mekan-tasarimi", "ozel-olcu-mobilya", "ahsap-pergola", "ic-mimarlik", "anahtar-teslim-projeler", "otel-renovasyonu"])
+
+add(slug="ofis-renovasyonu", group="Mimari & Ticari", name="Ofis Renovasyonu", img="ofis", en=None,
+    title="Ofis Renovasyonu | Kurumsal Ofis Yenileme ve Uygulama — KADRAN",
+    desc="Kurumsal ofis renovasyonu: çalışma düzeni analizi, yerleşim planı, akustik, aydınlatma, özel üretim mobilya ve hafta sonu etaplarıyla kesintisiz uygulama.",
+    h1="Ofis Renovasyonu", card="Çalışma düzenini bozmadan, etaplı ve ön üretim ağırlıklı ofis yenilemesi.",
+    lead="Ofis renovasyonunda en büyük maliyet çoğu zaman görünmeyendir: kesintiye uğrayan iş. Yerleşimi ekiplerin çalışma biçimine göre kuruyor, mobilya ve ahşap işlerini atölyede önceden üreterek sahadaki süreyi kısaltıyoruz.",
+    scope=["Mevcut durum analizi, rölöve ve kullanıcı ihtiyaç programı", "Yerleşim planı: açık ofis, odak alanları, toplantı odaları", "Akustik çözümler ve bölme sistemleri",
+           "Aydınlatma, elektrik ve zayıf akım koordinasyonu", "Mekanik tesisat ve iklimlendirme koordinasyonu", "Özel üretim masa, dolap, resepsiyon ve duvar panelleri",
+           "Kurumsal kimliğe uygun malzeme ve renk seçimi", "Hafta sonu ve mesai dışı etaplı uygulama", "Taşınma ve geçici yerleşim planı", "Teslim, eksik listesi ve as-built dokümantasyon"],
+    sections=[
+        ("Çalışma düzeninden başlayan yerleşim",
+         "<p>Ekiplerin ne kadar süre masada, ne kadar süre toplantıda ve ne kadar süre sahada geçirdiği; ofiste kaç masa, kaç toplantı odası ve ne kadar odak alanı gerektiğini belirler. Yerleşim planını bu kullanım verisi ve büyüme beklentisi üzerinden kuruyor, mevcut tesisat noktalarını gözeterek gereksiz söküm işlerinden kaçınıyoruz.</p>"),
+        ("İş sürekliliği: etaplı uygulama",
+         "<p>Kullanılan bir ofiste renovasyon; kat veya bölge bazlı etaplarla, gürültülü işlerin mesai dışına alınmasıyla ve geçici yerleşim planıyla yürütülür. Sabit mobilya, panel ve ahşap işleri atölyede hazırlandığı için sahada yalnızca montaj kalır.</p>"),
+        ("Akustik ve aydınlatma",
+         "<p>Açık ofislerde konuşma gizliliği ve yankı süresi, toplantı odalarında ses yalıtımı; çalışma alanlarında ise kamaşmayı önleyen, gün ışığıyla dengelenmiş aydınlatma verimliliği doğrudan etkiler. Akustik panelleri ve tavan çözümlerini tasarımın parçası olarak ele alıyoruz.</p>"),
+        ("Bina yönetimi ve izinler",
+         "<p>Plaza ve iş merkezlerinde çalışma saatleri, yük asansörü kullanımı, yangın algılama ve söndürme sistemine müdahale gibi konular bina yönetiminin onayına tabidir. Taşıyıcı sisteme, cepheye veya kullanım amacına dokunan değişiklikler ayrıca belediye izni gerektirir; kapsamı bu çerçevede birlikte netleştiriyoruz.</p>"),
+    ],
+    faq=[("Ofis çalışırken renovasyon yapılabilir mi?", "Evet. Kat veya bölge bazlı etaplama, mesai dışı çalışma ve geçici yerleşim planıyla iş sürekliliği korunabilir; uygulanabilirlik kapsam ve binanın kurallarına göre keşifte değerlendirilir."),
+         ("Mobilyaları da siz mi üretiyorsunuz?", "Özel ölçü masa, dolap, resepsiyon bankosu ve duvar panelleri gibi sabit ve hareketli mobilyaları projeye özel üretiyoruz; bkz. <a href=\"/ozel-olcu-mobilya/\">özel ölçü mobilya</a>."),
+         ("Teklif için ne gerekir?", "Mevcut plan veya rölöve, çalışan sayısı ve büyüme beklentisi, hedef taşınma tarihi ve bina yönetimi kuralları. Keşif sonrası kalem bazlı teklif hazırlanır.")],
+    related=["ticari-mekan-tasarimi", "ic-mimarlik", "ozel-olcu-mobilya", "anahtar-teslim-projeler", "proje-yonetimi", "restoran-renovasyonu"])
 
 add(slug="ticari-mekan-tasarimi", group="Mimari & Ticari", name="Ticari Mekân Tasarımı", img="ofis", en=None,
     title="Ticari Mekân Tasarımı | Ofis, Mağaza ve Showroom — KADRAN",

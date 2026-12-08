@@ -89,14 +89,14 @@ NAV_TR = [
                             ("marina-decking", "Marina Decking"), ("ahsap-bakim-ve-yenileme", "Ahşap Bakım ve Yenileme")]),
     ("Mimari & Ticari", [("mimari-proje", "Mimari Proje"), ("ic-mimarlik", "İç Mimarlık"),
                          ("anahtar-teslim-projeler", "Anahtar Teslim Projeler"), ("restoran-renovasyonu", "Restoran ve Kafe Renovasyonu"),
-                         ("ticari-mekan-tasarimi", "Ticari Mekân Tasarımı"), ("villa-renovasyonu", "Villa Renovasyonu"),
+                         ("ticari-mekan-tasarimi", "Ticari Mekân Tasarımı"), ("ofis-renovasyonu", "Ofis Renovasyonu"), ("villa-renovasyonu", "Villa Renovasyonu"),
                          ("proje-yonetimi", "Proje Yönetimi")]),
 ]
 NAV_EN = [
     ("Hospitality", [("en/hotel-renovation", "Hotel Renovation"), ("en/hotel-fit-out", "Hotel Fit-Out")]),
     ("Manufacturing", [("en/hotel-furniture", "Hotel Furniture & FF&E")]),
     ("Timber", [("en/iroko-decking", "Iroko Decking")]),
-    ("GCC markets", [("en/gcc", "Supplying the GCC"), ("en/dubai/hotel-furniture-supply", "Dubai"), ("en/abu-dhabi/hotel-fit-out", "Abu Dhabi"), ("en/saudi-arabia/hotel-fit-out", "Saudi Arabia"), ("en/qatar/hotel-renovation", "Qatar"), ("en/oman/hotel-renovation", "Oman"), ("en/kuwait/hotel-furniture-supply", "Kuwait"), ("en/bahrain/hotel-furniture-supply", "Bahrain")]),
+    ("GCC markets", [("en/gcc", "Supplying the GCC"), ("en/uae/dubai/hotel-furniture-supply", "Dubai"), ("en/uae/abu-dhabi/hotel-fit-out", "Abu Dhabi"), ("en/saudi-arabia/hotel-fit-out", "Saudi Arabia"), ("en/qatar/hotel-renovation", "Qatar"), ("en/oman/hotel-renovation", "Oman"), ("en/kuwait/hotel-furniture-supply", "Kuwait"), ("en/bahrain/hotel-furniture-supply", "Bahrain")]),
 ]
 
 CHEV = '<svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'
@@ -113,7 +113,7 @@ def header(lang, alt_url, current):
         burger_lbl = "Menu"
     else:
         groups, home, quote, qlabel = NAV_TR, "/", "/teklif-al/", "Teklif Alın"
-        items = [("bolgeler", "Bölgeler"), ("projeler", "Projeler"), ("araclar", "Araçlar"), ("blog", "Blog"), ("hakkimizda", "Hakkımızda"), ("iletisim", "İletişim")]
+        items = [("hizmet-bolgeleri", "Hizmet Bölgeleri"), ("projeler", "Projeler"), ("araclar", "Araçlar"), ("blog", "Blog"), ("hakkimizda", "Hakkımızda"), ("iletisim", "İletişim")]
         dd_label, lang_lbl, lang_title = "Hizmetler", "EN", "English"
         burger_lbl = "Menü"
     mega = "".join('<div><h4%s</h4><ul>%s</ul></div>' % (lab(g, lang), "".join('<li><a href="%s">%s</a></li>' % (u(s), esc(t)) for s, t in links)) for g, links in groups)
@@ -141,7 +141,7 @@ def footer(lang):
     else:
         cols = [("Hospitality", [("otel-renovasyonu", "Otel Renovasyonu"), ("otel-restorasyonu", "Otel Restorasyonu"), ("otel-ic-mimari", "Otel İç Mimarisi"), ("otel-mobilyalari", "Otel Mobilyaları"), ("anahtar-teslim-otel-renovasyonu", "Anahtar Teslim")]),
                 ("Ahşap", [("iroko-decking", "Iroko Decking"), ("havuz-kenari-decking", "Havuz Kenarı Decking"), ("ahsap-pergola", "Ahşap Pergola"), ("ahsap-cephe-kaplama", "Ahşap Cephe Kaplama"), ("marina-decking", "Marina Decking")]),
-                ("Kurumsal", [("hakkimizda", "Hakkımızda"), ("projeler", "Projeler"), ("bolgeler", "Hizmet Bölgeleri"), ("araclar", "Hesaplama Araçları"), ("katalog", "Kurumsal Katalog"), ("blog", "Blog"), ("iletisim", "İletişim")]),
+                ("Kurumsal", [("hakkimizda", "Hakkımızda"), ("projeler", "Projeler"), ("hizmet-bolgeleri", "Hizmet Bölgeleri"), ("araclar", "Hesaplama Araçları"), ("katalog", "Kurumsal Katalog"), ("blog", "Blog"), ("iletisim", "İletişim")]),
                 ("Yasal", [("kvkk-aydinlatma-metni", "KVKK Aydınlatma Metni"), ("cerez-politikasi", "Çerez Politikası")])]
         tag, rights, cookie = "Mimari Vizyon. Güçlü Uygulama. Kalıcı Değer.", "Tüm hakları saklıdır.", "Çerez tercihleri"
         quote, ql, mob_contact = "/teklif-al/", "Teklif Alın", "Ara"
@@ -331,14 +331,19 @@ PROJECT_TYPES_EN = [("otel-renovasyonu", "Hotel / resort renovation"), ("otel-re
                     ("ahsap", "Iroko & timber works (decking, pergola, facade)"), ("restoran", "Restaurant / café"),
                     ("ticari", "Commercial / office / retail"), ("villa", "Villa / luxury residence"), ("marina", "Marina / pier"), ("diger", "Other")]
 
-def quick_form(lang="tr", service=""):
+BUDGETS = [("", "Seçiniz", "Select"), ("0-1m", "1 milyon TL'ye kadar", "Up to TRY 1m"), ("1-5m", "1 – 5 milyon TL", "TRY 1–5m"), ("5-15m", "5 – 15 milyon TL", "TRY 5–15m"),
+           ("15-50m", "15 – 50 milyon TL", "TRY 15–50m"), ("50m+", "50 milyon TL üzeri", "Above TRY 50m"), ("belirsiz", "Henüz belirlenmedi", "Not defined yet")]
+def budget_opts(lang):
+    return "".join('<option value="%s">%s</option>' % (v, esc(en if lang == "en" else tr)) for v, tr, en in BUDGETS)
+
+def quick_form(lang="tr", service="", location=""):
     """Her hizmet/lokasyon sayfasında aynı alan setiyle çalışan kısa form (Netlify: hizli-teklif)."""
     T = (lambda tr, en: en) if lang == "en" else (lambda tr, en: tr)
     types = PROJECT_TYPES_EN if lang == "en" else PROJECT_TYPES_TR
     opts = '<option value="">%s</option>' % T("Seçiniz", "Select") + "".join('<option value="%s">%s</option>' % (v, esc(t)) for v, t in types)
     return ('<div class="card" id="hizli-teklif"><p class="label">%s</p><h3>%s</h3><p class="muted">%s</p>'
             '<form name="hizli-teklif" method="POST" action="%s" data-netlify="true" netlify-honeypot="bot-field" data-service="%s" novalidate>'
-            '<input type="hidden" name="form-name" value="hizli-teklif"><input type="hidden" name="ilgili_hizmet" value="%s">%s'
+            '<input type="hidden" name="form-name" value="hizli-teklif"><input type="hidden" name="ilgili_hizmet" value="%s"><input type="hidden" name="lokasyon" value="%s">%s'
             '<p class="hp"><label>Bu alanı boş bırakın <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>'
             '<div class="f-grid" style="grid-template-columns:1fr">'
             '<div class="fld"><label for="q-ad">%s <span class="req">*</span></label><input id="q-ad" name="ad_soyad" type="text" required autocomplete="name"></div>'
@@ -346,15 +351,20 @@ def quick_form(lang="tr", service=""):
             '<div class="fld"><label for="q-tel">%s <span class="req">*</span></label><input id="q-tel" name="telefon" type="tel" required autocomplete="tel" inputmode="tel"></div>'
             '<div class="fld"><label for="q-ep">%s <span class="req">*</span></label><input id="q-ep" name="eposta" type="email" required autocomplete="email"></div>'
             '<div class="fld"><label for="q-tur">%s</label><select id="q-tur" name="proje_turu">%s</select></div>'
+            '<div class="fld"><label for="q-sehir">%s</label><input id="q-sehir" name="sehir" type="text" value="%s" autocomplete="address-level2"></div>'
+            '<div class="f-grid" style="gap:12px"><div class="fld"><label for="q-m2">%s</label><input id="q-m2" name="toplam_m2" type="number" min="0" inputmode="numeric"></div>'
+            '<div class="fld"><label for="q-butce">%s</label><select id="q-butce" name="butce">%s</select></div></div>'
             '<div class="fld"><label for="q-msj">%s</label><textarea id="q-msj" name="mesaj" rows="4" placeholder="%s"></textarea></div>'
             '<div class="fld"><label class="chk consent"><input type="checkbox" name="kvkk" value="evet" required> <span>%s</span></label></div>'
             '</div><button class="btn btn-wood" type="submit" style="width:100%%;margin-top:16px">%s</button>'
             '<p class="muted" style="font-size:13px;margin:12px 0 0">%s <a class="link-arrow" href="%s">%s</a></p></form></div>') % (
         T("Hızlı teklif", "Quick quote"), T("Projenizi kısaca anlatın", "Tell us about your project"),
         T("Bir iş günü içinde proje yöneticimiz size dönüş yapar.", "A project manager will get back to you within one business day."),
-        "/en/thank-you/" if lang == "en" else "/tesekkurler/", esc(service), esc(service), hidden_fields(lang),
+        "/en/thank-you/" if lang == "en" else "/tesekkurler/", esc(service), esc(service), esc(location), hidden_fields(lang),
         T("Ad soyad", "Full name"), T("Şirket / otel adı", "Company / hotel"), T("Telefon", "Phone"), T("E-posta", "Email"),
-        T("Proje türü", "Project type"), opts, T("Proje notu", "Project notes"),
+        T("Proje türü", "Project type"), opts,
+        T("Proje konumu (il / ilçe)", "Project location"), esc(location), T("Alan (m²)", "Area (m²)"), T("Bütçe aralığı", "Budget range"), budget_opts(lang),
+        T("Proje notu", "Project notes"),
         T("Konum, oda sayısı, metraj, hedef tarih…", "Location, number of rooms, area, target date…"),
         KVKK_EN if lang == "en" else KVKK_TR, T("Teklif talebini gönder", "Send request"),
         T("Dosya eklemek veya detaylı brif için:", "To attach drawings or a full brief:"),
