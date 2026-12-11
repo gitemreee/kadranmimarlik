@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """KADRAN statik site üretici — çekirdek: ayarlar, görseller, şablon, bileşenler."""
-import json, html, urllib.parse, datetime
+import os, json, html, urllib.parse, datetime
 
 BASE = "https://kadranmimarlik.com"
 TODAY = datetime.date.today().isoformat()
@@ -12,7 +12,14 @@ PHONE_TEL = "+905535435342"
 WHATSAPP = "905535435342"
 # Google Search Console HTML etiketi doğrulama kodu (content="..." içindeki değer)
 GSC_TOKEN = "iVBqzHqL8S7HgJca_lIr3Wjrudko5MIrvJ3yjfDWYfE"
-ASSET_V = "20261208"
+def _asset_hash():
+    import hashlib, glob as _g
+    h = hashlib.sha1()
+    root = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "static", "assets")
+    for f in sorted(_g.glob(os.path.join(root, "css", "*")) + _g.glob(os.path.join(root, "js", "*"))):
+        h.update(open(f, "rb").read())
+    return h.hexdigest()[:10]
+ASSET_V = _asset_hash()
 
 def esc(s):
     return html.escape(str(s), quote=True)
@@ -53,10 +60,10 @@ IMAGES.update({
     "pooldeck": _c("5d314f5d-4a07-4ec5-bd69-2fe735f7d8cc", "Havuz kenarında iroko decking uygulaması", "Iroko decking at a hotel pool edge"),
     "pergola": _c("f3742809-4828-4573-9fbc-9d6d1311843f", "Ahşap pergolalı otel restoran terası, gün batımı", "Hotel restaurant terrace under a timber pergola at sunset"),
     "bath": _c("47ffb2e5-5b8b-4ba8-9bd0-746a1f4b4b96", "Doğal taş ve ahşap lavabo dolaplı otel banyosu", "Hotel bathroom with natural stone and timber vanity"),
-    "marina": _c("7018b936-e136-451f-a734-1b18875fe4c3", "Göcek koyunda ahşap marina iskelesi", "Timber marina pier in Göcek bay"),
+    "marina": _c("7018b936-e136-451f-a734-1b18875fe4c3", "Ege koyunda ahşap marina iskelesi", "Timber marina pier in an Aegean bay"),
     "workshop": _c("d64a20f9-ba94-49af-b1b6-dcf07a825373", "Otel mobilyası üretilen ahşap atölyesi", "Joinery workshop producing hotel furniture"),
     "dubai": _c("fee5a37a-a91e-493d-bebc-73fb1d034c7c", "Ahşap panjur cepheli, havuzlu Körfez oteli, akşam", "Gulf hotel with timber louvres and pool at dusk"),
-    "cave": _c("3c358f35-47fc-48da-9a17-30839e73609a", "Restore edilmiş Kapadokya mağara otel süiti", "Restored Cappadocia cave hotel suite"),
+    "cave": _c("3c358f35-47fc-48da-9a17-30839e73609a", "Kaya oyma mağara otel süiti", "Rock-cut cave hotel suite"),
 })
 
 def img_url(key, w):
@@ -120,7 +127,7 @@ def header(lang, alt_url, current):
     li = "".join('<li><a href="%s"%s>%s</a></li>' % (u(s), ' aria-current="page"' if current == s else "", esc(t)) for s, t in items)
     return ('<a class="skip" href="#main">%s</a>' % ("Skip to content" if lang == "en" else "İçeriğe geç") +
         '<header class="hdr"><div class="wrap hdr-in">'
-        '<a class="brand" href="%s" aria-label="%s"><img src="/logo.png" alt="KADRAN Yapı &amp; Mimarlık" width="860" height="370"></a>'
+        '<a class="brand" href="%s" aria-label="%s"><picture><source srcset="/logo.webp" type="image/webp"><img src="/logo.png" alt="KADRAN Yapı &amp; Mimarlık" width="860" height="370"></picture></a>'
         '<nav class="nav" id="nav" aria-label="%s"><ul>'
         '<li class="dd" data-open="false"><button class="dd-t" type="button" aria-expanded="false" aria-controls="mega">%s %s</button>'
         '<div class="mega" id="mega">%s</div></li>%s</ul>'
@@ -148,7 +155,7 @@ def footer(lang):
     colh = "".join('<div><h4%s</h4><ul>%s</ul></div>' % (lab(h, lang), "".join('<li><a href="%s">%s</a></li>' % (u(s), esc(t)) for s, t in links)) for h, links in cols)
     contact = ('<p style="margin:0 0 6px"><a href="mailto:%s">%s</a></p><p style="margin:0 0 6px"><a href="tel:%s">%s</a></p>'
                '<p style="margin:0"><a href="%s" rel="noopener" target="_blank">Instagram · @kadranmimarlik</a></p>') % (EMAIL, EMAIL, PHONE_TEL, PHONE, INSTAGRAM)
-    return ('<footer class="ftr"><div class="wrap ftr-top"><div><img src="/logo.png" alt="KADRAN Yapı &amp; Mimarlık" width="860" height="370" loading="lazy">'
+    return ('<footer class="ftr"><div class="wrap ftr-top"><div><picture><source srcset="/logo.webp" type="image/webp"><img src="/logo.png" alt="KADRAN Yapı &amp; Mimarlık" width="860" height="370" loading="lazy"></picture>'
             '<p class="slogan">Design. Build. Transform.</p><p style="max-width:34ch">%s</p>%s</div>%s</div>'
             '<div class="wrap ftr-bot"><span>© %d KADRAN Yapı &amp; Mimarlık. %s</span><a href="#" data-open-consent>%s</a></div></footer>'
             '<div class="mbar" aria-label="%s"><a class="btn btn-line" style="color:#fff" href="tel:+905535435342">%s</a>'
@@ -306,7 +313,7 @@ def page_hero(crumb_items, label, h1, lead, img_key=None, lang="tr", ctas=True, 
             btns = '<div class="hero-btns"><a class="btn btn-wood" href="%s">Projeniz İçin Teklif Alın <span class="arr">→</span></a><a class="btn btn-line" style="color:#fff" href="#kapsam">Hizmet kapsamı</a></div>' % q
     if img_key:
         return ('<section class="phero photo on-dark"><div class="ph-bg">%s</div><div class="wrap phero-in"><div>%s<p class="label" style="margin-top:22px"%s</p><h1>%s</h1>'
-                '<p class="lead">%s</p>%s</div></div>%s</section>') % (img(img_key, lang, "100vw", eager=True), crumbs(crumb_items, lang), lab(label, lang), h1, lead, btns, concept_tag(lang))
+                '<p class="lead">%s</p>%s</div></div>%s</section>') % (img(img_key, lang, "(max-width: 700px) 200vw, 100vw", eager=True), crumbs(crumb_items, lang), lab(label, lang), h1, lead, btns, concept_tag(lang))
     return ('<section class="phero noimg on-dark"><div class="wrap phero-in"><div>%s<p class="label" style="margin-top:22px"%s</p><h1>%s</h1>'
             '<p class="lead">%s</p>%s</div></div></section>') % (crumbs(crumb_items, lang), lab(label, lang), h1, lead, btns)
 
@@ -314,7 +321,7 @@ def faq_block(faq, lang="tr"):
     items = "".join('<details><summary>%s</summary><div class="ans">%s</div></details>' % (esc(q), a) for q, a in faq)
     return '<div class="faq">%s</div>' % items
 
-KVKK_TR = 'Bilgilerimin teklif hazırlanması amacıyla <a href="/kvkk-aydinlatma-metni/" target="_blank">KVKK Aydınlatma Metni</a> kapsamında işlenmesini okudum, anladım.'
+KVKK_TR = '<a href="/kvkk-aydinlatma-metni/" target="_blank">KVKK Aydınlatma Metni</a>\'ni okudum; bilgilerimin teklif hazırlanması amacıyla işleneceği konusunda bilgilendirildim.'
 KVKK_EN = 'I have read the <a href="/en/privacy/" target="_blank">privacy notice</a> and agree that my data is processed to prepare a quotation (KVKK / GDPR).'
 
 def hidden_fields(lang):
@@ -333,8 +340,11 @@ PROJECT_TYPES_EN = [("otel-renovasyonu", "Hotel / resort renovation"), ("otel-re
 
 BUDGETS = [("", "Seçiniz", "Select"), ("0-1m", "1 milyon TL'ye kadar", "Up to TRY 1m"), ("1-5m", "1 – 5 milyon TL", "TRY 1–5m"), ("5-15m", "5 – 15 milyon TL", "TRY 5–15m"),
            ("15-50m", "15 – 50 milyon TL", "TRY 15–50m"), ("50m+", "50 milyon TL üzeri", "Above TRY 50m"), ("belirsiz", "Henüz belirlenmedi", "Not defined yet")]
+BUDGETS_EN = [("", "Select"), ("usd-0-250k", "Under USD 250k"), ("usd-250k-1m", "USD 250k – 1m"), ("usd-1m-5m", "USD 1m – 5m"), ("usd-5m+", "Above USD 5m"), ("belirsiz", "Not defined yet")]
 def budget_opts(lang):
-    return "".join('<option value="%s">%s</option>' % (v, esc(en if lang == "en" else tr)) for v, tr, en in BUDGETS)
+    if lang == "en":
+        return "".join('<option value="%s">%s</option>' % (v, esc(t)) for v, t in BUDGETS_EN)
+    return "".join('<option value="%s">%s</option>' % (v, esc(tr)) for v, tr, en in BUDGETS)
 
 def quick_form(lang="tr", service="", location=""):
     """Her hizmet/lokasyon sayfasında aynı alan setiyle çalışan kısa form (Netlify: hizli-teklif)."""

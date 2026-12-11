@@ -33,3 +33,8 @@
   for = "/*.html"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/veri/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"

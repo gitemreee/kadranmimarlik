@@ -7,9 +7,9 @@ def add(**k): S.append(k)
 
 # ======================================================================= HOSPITALITY
 add(slug="otel-renovasyonu", group="Hospitality", name="Otel Renovasyonu", img="resort", en="en/hotel-renovation",
-    title="Otel Renovasyonu | Tasarımdan Teslimata Bütünleşik Çözüm — KADRAN",
-    desc="Oteller ve resortlar için mimari tasarım, özel üretim, malzeme tedariki ve uygulamayı tek elden yöneten otel renovasyonu hizmeti. Keşif ve teklif için başvurun.",
-    h1="Otel Renovasyonu", card="Oda, banyo, lobi, restoran ve dış mekânlar için tasarım ve uygulamayı tek sözleşmede toplayan renovasyon.",
+    title="Otel Renovasyonu ve Otel Tadilatı | KADRAN",
+    desc="Otel renovasyonu ve otel tadilatı: oda, banyo, lobi ve dış mekân yenilemesini tasarım, özel üretim ve uygulamayla tek sözleşmede yürütüyoruz. Keşif isteyin.",
+    h1="Otel Renovasyonu ve Otel Tadilatı", card="Oda, banyo, lobi, restoran ve dış mekânlar için tasarım ve uygulamayı tek sözleşmede toplayan renovasyon.",
     lead="Mimari tasarımdan özel üretime, malzeme tedarikinden anahtar teslim uygulamaya kadar otelinizin yenilenmesini tek proje ekibiyle yönetiyoruz. Hedef; yatırımın değerini artıran, operasyonu en az etkileyen ve sezona yetişen bir renovasyon.",
     scope=["Mevcut durum tespiti, rölöve ve metraj", "Konsept ve uygulama projeleri (mimari, iç mimari)", "Oda ve suit renovasyonu",
            "Banyo yenileme ve ıslak hacim detayları", "Lobi, resepsiyon ve ortak alanlar", "Restoran, bar ve mutfak önü alanları",
@@ -36,7 +36,7 @@ add(slug="otel-renovasyonu", group="Hospitality", name="Otel Renovasyonu", img="
     related=["anahtar-teslim-otel-renovasyonu", "otel-oda-renovasyonu", "otel-mobilyalari", "havuz-kenari-decking", "otel-ic-mimari", "proje-yonetimi"])
 
 add(slug="anahtar-teslim-otel-renovasyonu", group="Hospitality", name="Anahtar Teslim Otel Renovasyonu", img="room", en=None,
-    title="Anahtar Teslim Otel Renovasyonu | Tek Sözleşme, Tek Sorumlu — KADRAN",
+    title="Anahtar Teslim Otel Renovasyonu | Tek Sözleşme — KADRAN",
     desc="Tasarım, üretim, tedarik ve uygulamayı tek sözleşmede toplayan anahtar teslim otel renovasyonu. Kapsam, bütçe ve takvim tek proje ekibinin sorumluluğunda.",
     h1="Anahtar Teslim Otel Renovasyonu", card="Tek sözleşme, tek sorumlu: kapsam, bütçe ve takvimi tek ekipte toplayan teslim modeli.",
     lead="Anahtar teslim modelde otel yatırımcısı tek bir muhatapla çalışır: tasarım, malzeme seçimi, özel üretim, tedarik, saha uygulaması ve teslim aynı sözleşmenin parçasıdır. Siz operasyona odaklanırsınız; arayüz riskini biz yönetiriz.",
@@ -63,7 +63,7 @@ add(slug="anahtar-teslim-otel-renovasyonu", group="Hospitality", name="Anahtar T
     related=["otel-renovasyonu", "proje-yonetimi", "malzeme-tedariki", "otel-sabit-mobilyalari", "anahtar-teslim-projeler", "otel-oda-renovasyonu"])
 
 add(slug="otel-restorasyonu", group="Hospitality", name="Otel Restorasyonu", img="cave", en=None,
-    title="Otel Restorasyonu | Tarihi ve Tescilli Yapılarda Otel Projeleri — KADRAN",
+    title="Otel Restorasyonu | Tarihi ve Tescilli Yapılar — KADRAN",
     desc="Tarihi ve tescilli yapıların otel olarak yeniden kullanımı: rölöve, restitüsyon ve restorasyon projeleri, koruma kurulu süreci ve uzman ekiplerle uygulama.",
     h1="Otel Restorasyonu", card="Tescilli ve tarihi yapılarda koruma kurulu süreciyle yürüyen otel restorasyonu ve yeniden kullanım.",
     lead="Tarihi bir konak, han veya kaya oyma yapının otele dönüştürülmesi, sıradan bir renovasyondan farklı yasal ve teknik kurallara tabidir. Özgün değeri koruyan, onaylı projelere dayanan ve konusunda yetkin uzmanlarla yürütülen bir süreç gerekir.",
@@ -90,9 +90,9 @@ add(slug="otel-restorasyonu", group="Hospitality", name="Otel Restorasyonu", img
     related=["otel-renovasyonu", "otel-ic-mimari", "mimari-proje", "ozel-olcu-mobilya", "proje-yonetimi", "otel-cephe-renovasyonu"])
 
 add(slug="otel-ic-mimari", group="Hospitality", name="Otel İç Mimarisi", img="lobby", en="en/hotel-fit-out",
-    title="Otel İç Mimarisi | Konseptten Uygulama Detayına — KADRAN",
+    title="Otel İç Mimarisi ve Otel Dekorasyonu | KADRAN",
     desc="Otel odaları, lobi, restoran ve ortak alanlar için iç mimari tasarım: konsept, malzeme ve FF&E seçimi, uygulama projeleri ve üretim detayları.",
-    h1="Otel İç Mimarisi", card="Marka kimliğine uygun konsept, dayanıklı malzeme seçimi ve üretime hazır detaylar.",
+    h1="Otel İç Mimarisi ve Dekorasyonu", card="Marka kimliğine uygun konsept, dayanıklı malzeme seçimi ve üretime hazır detaylar.",
     lead="Otel iç mimarisi estetik kadar dayanıklılık, bakım kolaylığı ve operasyon verimliliği sorunudur. Konsepti; housekeeping süresine, malzeme ömrüne ve misafir deneyimine göre değerlendirerek üretime hazır detaylara dönüştürüyoruz.",
     scope=["Konsept ve moodboard", "Oda tipleri ve tipik oda planları", "Malzeme, renk ve aydınlatma kurguları", "FF&E (mobilya, donanım, ekipman) listeleri ve şartnameleri",
            "Uygulama projeleri ve üretim detayları", "Islak hacim ve mutfak önü detayları", "Yönlendirme (wayfinding) ve grafik uygulama koordinasyonu", "Numune oda tasarımı"],
@@ -114,7 +114,7 @@ add(slug="otel-ic-mimari", group="Hospitality", name="Otel İç Mimarisi", img="
     related=["otel-oda-renovasyonu", "otel-lobi-tasarimi", "otel-mobilyalari", "ic-mimarlik", "otel-banyo-renovasyonu", "otel-renovasyonu"])
 
 add(slug="otel-oda-renovasyonu", group="Hospitality", name="Otel Oda Renovasyonu", img="room", en=None,
-    title="Otel Oda Renovasyonu | Etaplı Oda Yenileme ve Sabit Mobilya — KADRAN",
+    title="Otel Odası Renovasyonu ve Tadilatı | Numune Oda — KADRAN",
     desc="Otel odası ve suitlerin etaplı renovasyonu: numune oda, sabit mobilya, zemin, aydınlatma, ıslak hacim ve kat bazlı iş programı.",
     h1="Otel Oda Renovasyonu", card="Numune odayla başlayan, kat bazlı etaplanan ve oda satışını en az etkileyen yenileme.",
     lead="Odalar bir otelin gelir üreten alanıdır; renovasyonda her kapalı gün kayıptır. Oda renovasyonunu numune oda, ön üretim ve kat bazlı etaplama ile planlayarak odaların servis dışı kalma süresini kısaltmayı hedefliyoruz.",
@@ -139,7 +139,7 @@ add(slug="otel-oda-renovasyonu", group="Hospitality", name="Otel Oda Renovasyonu
     related=["otel-sabit-mobilyalari", "otel-banyo-renovasyonu", "otel-ic-mimari", "otel-mobilyalari", "otel-renovasyonu", "anahtar-teslim-otel-renovasyonu"])
 
 add(slug="otel-banyo-renovasyonu", group="Hospitality", name="Otel Banyo Renovasyonu", img="bath", en=None,
-    title="Otel Banyo Renovasyonu | Islak Hacim Yenileme ve Su Yalıtımı — KADRAN",
+    title="Otel Banyosu Renovasyonu | Islak Hacim Yenileme — KADRAN",
     desc="Otel banyolarının yenilenmesi: su yalıtımı, tesisat, seramik ve doğal taş, duş sistemleri, özel ölçü banyo mobilyası ve etaplı uygulama.",
     h1="Otel Banyo Renovasyonu", card="Su yalıtımından armatüre, özel ölçü tezgâhtan duş sistemine ıslak hacim yenileme.",
     lead="Banyo, misafirin kaliteyi en çabuk fark ettiği ve teknik hatanın en pahalıya mal olduğu alandır. Otel banyolarında yalıtım, tesisat ve yüzey işlerini aynı detay disiplininde ele alıyoruz.",
@@ -161,7 +161,7 @@ add(slug="otel-banyo-renovasyonu", group="Hospitality", name="Otel Banyo Renovas
     related=["otel-oda-renovasyonu", "ozel-olcu-mobilya", "otel-ic-mimari", "otel-renovasyonu", "malzeme-tedariki", "anahtar-teslim-otel-renovasyonu"])
 
 add(slug="otel-lobi-tasarimi", group="Hospitality", name="Otel Lobi ve Resepsiyon Tasarımı", img="lobby", en=None,
-    title="Otel Lobi ve Resepsiyon Tasarımı | İlk İzlenim Alanları — KADRAN",
+    title="Otel Lobisi ve Resepsiyon Tasarımı | KADRAN",
     desc="Otel lobisi ve resepsiyon alanı için tasarım ve uygulama: karşılama akışı, özel üretim resepsiyon bankosu, oturma grupları, akustik ve aydınlatma.",
     h1="Otel Lobi ve Resepsiyon Tasarımı", card="Karşılama akışını, özel üretim resepsiyon bankosunu ve oturma alanlarını birlikte ele alan tasarım.",
     lead="Lobi, otelin markasını ilk saniyede anlatan alandır; aynı zamanda check-in yoğunluğunun, bagaj trafiğinin ve bekleme alanlarının yönetildiği bir operasyon merkezidir. Tasarımı bu iki işlevi birlikte çözecek şekilde kuruyoruz.",
@@ -181,7 +181,7 @@ add(slug="otel-lobi-tasarimi", group="Hospitality", name="Otel Lobi ve Resepsiyo
     related=["otel-ic-mimari", "ozel-olcu-mobilya", "otel-mobilyalari", "otel-renovasyonu", "restoran-renovasyonu", "otel-sabit-mobilyalari"])
 
 add(slug="otel-cephe-renovasyonu", group="Hospitality", name="Otel Cephe Renovasyonu", img="dubai", en=None,
-    title="Otel Cephe Renovasyonu | Kaplama, Doğrama ve Ahşap Cephe — KADRAN",
+    title="Otel Cephesi Renovasyonu | Kaplama ve Doğrama — KADRAN",
     desc="Otel cephelerinin yenilenmesi: cephe kaplamaları, doğrama değişimi, ahşap ve kompozit kaplamalar, aydınlatma, balkon ve korkuluk detayları.",
     h1="Otel Cephe Renovasyonu", card="Kaplama, doğrama, balkon ve cephe aydınlatmasıyla otelin dış kimliğini yenileme.",
     lead="Cephe, otelin dışarıdan algılanan değerini ve enerji performansını aynı anda belirler. Cephe renovasyonunu estetik, yalıtım, su yönetimi ve misafir konforunu birlikte gözeterek planlıyoruz.",
@@ -201,7 +201,7 @@ add(slug="otel-cephe-renovasyonu", group="Hospitality", name="Otel Cephe Renovas
     related=["ahsap-cephe-kaplama", "otel-renovasyonu", "mimari-proje", "otel-dis-mekan-tasarimi", "malzeme-tedariki", "otel-restorasyonu"])
 
 add(slug="otel-dis-mekan-tasarimi", group="Hospitality", name="Otel Dış Mekân Tasarımı", img="pergola", en=None,
-    title="Otel Dış Mekân Tasarımı | Havuz, Teras, Pergola ve Peyzaj — KADRAN",
+    title="Otel Dış Mekân Tasarımı | Havuz, Teras, Peyzaj — KADRAN",
     desc="Resort ve oteller için dış mekân tasarımı ve uygulaması: havuz çevresi, ahşap decking, pergola ve gölgelendirme, plaj ve teras alanları, dış mekân mobilyası.",
     h1="Otel Dış Mekân Tasarımı", card="Havuz çevresi, teras, pergola ve gölgelendirme alanlarını bütün olarak tasarlama.",
     lead="Türkiye'nin kıyı otellerinde misafirin gününün büyük kısmı dış mekânda geçer. Havuz çevresi, plaj ve teras alanlarını; gölge, sirkülasyon, servis ve dayanıklı malzeme ölçütleriyle birlikte tasarlayıp uyguluyoruz.",
@@ -224,9 +224,9 @@ add(slug="otel-dis-mekan-tasarimi", group="Hospitality", name="Otel Dış Mekân
 
 # ======================================================================= MOBİLYA
 add(slug="otel-mobilyalari", group="Mobilya & Üretim", name="Otel Mobilyaları", img="workshop", en="en/hotel-furniture",
-    title="Otel Mobilyaları | Özel Üretim Otel Mobilyası ve FF&E — KADRAN",
+    title="Otel Mobilyası Üretimi | Oda, Lobi, Restoran — KADRAN",
     desc="Oteller için özel üretim mobilya: oda, lobi, restoran ve dış mekân mobilyaları, numune üretim, kalite kontrol, sevkiyat ve montaj. FF&E listesine göre teklif.",
-    h1="Otel Mobilyaları ve Özel Üretim", card="Projeye özel ölçü, numune onayı ve seri üretimle otel mobilyası (FF&E).",
+    h1="Otel Mobilyaları: Projeye Özel Üretim ve Tedarik", card="Projeye özel ölçü, numune onayı ve seri üretimle otel mobilyası (FF&E).",
     lead="Otel mobilyası, ev mobilyasından farklı olarak yıllarca yoğun kullanıma, sık temizliğe ve taşınmaya dayanmak zorundadır. Proje çizimlerine ve FF&E listelerine göre üretim yapıyor, numune onayından sonra seri üretime geçiyoruz.",
     scope=["FF&E listesi ve şartname analizi", "Üretim çizimleri (shop drawings)", "Numune (prototip) üretimi ve onay", "Oda mobilyaları: yatak başlığı, gardırop, komodin, TV ve çalışma ünitesi",
            "Lobi ve restoran mobilyaları", "Döşemeli ürünler ve kumaş koordinasyonu", "Kalite kontrol ve paketleme", "Sevkiyat, montaj ve teslim"],
@@ -247,7 +247,7 @@ add(slug="otel-mobilyalari", group="Mobilya & Üretim", name="Otel Mobilyaları"
     related=["otel-sabit-mobilyalari", "ozel-olcu-mobilya", "otel-oda-renovasyonu", "otel-ic-mimari", "malzeme-tedariki", "restoran-renovasyonu"])
 
 add(slug="otel-sabit-mobilyalari", group="Mobilya & Üretim", name="Otel Sabit Mobilyaları", img="room", en=None,
-    title="Otel Sabit Mobilyaları | Yatak Başlığı, Gardırop, Duvar Panelleri — KADRAN",
+    title="Otel Sabit Mobilyaları | Yatak Başlığı, Gardırop — KADRAN",
     desc="Otel odası ve ortak alanlar için sabit mobilya üretimi ve montajı: yatak başlığı duvarı, gardırop, TV ünitesi, ahşap duvar panelleri ve resepsiyon bankosu.",
     h1="Otel Sabit Mobilyaları", card="Yatak başlığı duvarından gardıroba, duvar panelinden bankoya yerinde ölçülü sabit üretim.",
     lead="Sabit mobilya (built-in / joinery), duvara ve tesisata entegre çalışan, ölçüsü sahaya göre belirlenen üretimdir. Bu nedenle ölçü alımı, elektrik ve aydınlatma koordinasyonu ve montaj toleransları tasarım kadar önemlidir.",
@@ -267,7 +267,7 @@ add(slug="otel-sabit-mobilyalari", group="Mobilya & Üretim", name="Otel Sabit M
     related=["otel-mobilyalari", "ozel-olcu-mobilya", "otel-oda-renovasyonu", "otel-lobi-tasarimi", "otel-ic-mimari", "anahtar-teslim-otel-renovasyonu"])
 
 add(slug="ozel-olcu-mobilya", group="Mobilya & Üretim", name="Özel Ölçü Mobilya", img="workshop", en=None,
-    title="Özel Ölçü Mobilya ve Ahşap Mobilya Üretimi | Ticari Projeler — KADRAN",
+    title="Özel Ölçü Mobilya ve Ahşap Mobilya Üretimi | KADRAN",
     desc="Otel, restoran, ofis ve villa projeleri için özel ölçü ve masif ahşap mobilya üretimi: tasarım, üretim çizimi, numune ve montaj.",
     h1="Özel Ölçü Mobilya ve Ahşap Üretimi", card="Projeye özel tasarlanan, ölçüsünde üretilen masif ve kaplamalı ahşap mobilya.",
     lead="Standart ürünlerin karşılayamadığı ölçü, malzeme ve detay ihtiyaçları için özel üretim yapıyoruz. Masif ahşap masalardan özel tasarım banko ve rafa, ticari mekânların karakterini belirleyen mobilyaları projeye göre üretiyoruz.",
@@ -306,9 +306,9 @@ add(slug="malzeme-tedariki", group="Mobilya & Üretim", name="Malzeme Tedariki",
 
 # ======================================================================= AHŞAP
 add(slug="iroko-decking", group="Ahşap Uygulamaları", name="Iroko Decking", img="pooldeck", en="en/iroko-decking", woodcard=True,
-    title="Iroko Decking | Tedarik, Alt Konstrüksiyon ve Montaj — KADRAN",
+    title="Iroko Deck Uygulaması | Tedarik, Montaj, Bakım — KADRAN",
     desc="Otel, villa ve marina projeleri için iroko decking: kereste seçimi, alt konstrüksiyon, gizli veya vidalı montaj, yağlama ve bakım. Miktar hesaplayıcı ile teklif alın.",
-    h1="Iroko Decking Uygulaması", card="Sert ağaç iroko ile dış mekân zemini: tedarik, alt konstrüksiyon, montaj ve bakım.",
+    h1="Iroko Deck (Decking) Uygulaması", card="Sert ağaç iroko ile dış mekân zemini: tedarik, alt konstrüksiyon, montaj ve bakım.",
     lead="Iroko (Milicia excelsa), Batı ve Orta Afrika kökenli, dış mekânda doğal dayanımı yüksek bir sert ağaçtır. Havuz çevresi, teras, iskele ve yürüyüş yollarında sıcak rengi ve stabil yapısı nedeniyle tercih edilir. Tedarikten montaja ve bakıma kadar tüm süreci yürütüyoruz.",
     scope=["Uygulama alanı keşfi ve metraj", "Kereste seçimi (kalınlık, genişlik, yüzey profili)", "Alt konstrüksiyon: ahşap, alüminyum veya ayarlı ayak sistemleri",
            "Gizli klips veya paslanmaz vida ile montaj", "Havuz kenarı ve basamak detayları", "Yağlama ve koruyucu uygulama", "Periyodik bakım ve yenileme"],
@@ -336,7 +336,7 @@ add(slug="iroko-decking", group="Ahşap Uygulamaları", name="Iroko Decking", im
     related=["havuz-kenari-decking", "marina-decking", "ahsap-pergola", "ahsap-bakim-ve-yenileme", "ahsap-cephe-kaplama", "otel-dis-mekan-tasarimi"])
 
 add(slug="havuz-kenari-decking", group="Ahşap Uygulamaları", name="Havuz Kenarı Decking", img="pooldeck", en=None, woodcard=True,
-    title="Havuz Kenarı ve Otel Havuz Decking | Iroko Uygulama — KADRAN",
+    title="Havuz Kenarı Ahşap Deck | Otel ve Villa Havuzları — KADRAN",
     desc="Otel ve villa havuzları için ahşap decking: kaymazlık, klor ve tuzlu suya dayanım, havuz taşı birleşimi, drenaj ve çıplak ayakla kullanıma uygun detaylar.",
     h1="Havuz Kenarı Decking", card="Klorlu ve tuzlu suya, yoğun güneşe ve çıplak ayak kullanımına uygun havuz çevresi.",
     lead="Havuz çevresi, decking'in en zorlu kullanıldığı yerdir: sürekli ıslanma, klor veya tuzlu su, yoğun güneş ve çıplak ayak. Bu nedenle tür seçimi, yüzey profili, drenaj ve bağlantı detayları havuz kenarında ayrıca önem kazanır.",
@@ -377,7 +377,7 @@ add(slug="ahsap-pergola", group="Ahşap Uygulamaları", name="Ahşap Pergola ve 
     related=["otel-dis-mekan-tasarimi", "iroko-decking", "restoran-renovasyonu", "ahsap-bakim-ve-yenileme", "ahsap-cephe-kaplama", "villa-renovasyonu"])
 
 add(slug="ahsap-cephe-kaplama", group="Ahşap Uygulamaları", name="Ahşap Cephe Kaplama", img="konut", en=None,
-    title="Ahşap Cephe Kaplama | Havalandırmalı Cephe ve Ahşap Çıta — KADRAN",
+    title="Ahşap Cephe Kaplama | Havalandırmalı Cephe — KADRAN",
     desc="Otel, villa ve ticari yapılar için ahşap cephe kaplama: havalandırmalı cephe detayı, çıta ve panel sistemleri, yangın ve bakım planlaması, uygulama.",
     h1="Ahşap Cephe Kaplama", card="Havalandırmalı detayla uygulanan, bakım planı baştan yapılmış ahşap çıta ve panel cepheler.",
     lead="Ahşap cephe, yapıya sıcak ve doğal bir karakter kazandırır; ancak uzun ömür için doğru tür, havalandırmalı alt konstrüksiyon ve gerçekçi bir bakım planı gerektirir. Tasarım, üretim ve montajı birlikte yürütüyoruz.",
@@ -415,7 +415,7 @@ add(slug="marina-decking", group="Ahşap Uygulamaları", name="Marina Decking", 
     related=["iroko-decking", "havuz-kenari-decking", "ahsap-bakim-ve-yenileme", "otel-dis-mekan-tasarimi", "malzeme-tedariki", "proje-yonetimi"])
 
 add(slug="ahsap-bakim-ve-yenileme", group="Ahşap Uygulamaları", name="Ahşap Bakım ve Yenileme", img="pooldeck", en=None, woodcard=True,
-    title="Ahşap Decking ve Pergola Bakımı, Yenileme | Oteller İçin — KADRAN",
+    title="Ahşap Deck ve Pergola Bakımı ve Yenileme | KADRAN",
     desc="Otel ve resortlarda ahşap decking, pergola ve cephe bakımı: temizlik, zımpara, yağlama, hasarlı tahta değişimi ve sezon öncesi bakım planı.",
     h1="Ahşap Bakım ve Yenileme", card="Sezon öncesi temizlik, zımpara, yağlama ve hasarlı tahta değişimi.",
     lead="Ahşap dış mekân uygulamalarının ömrü ve görünümü bakımla doğrudan ilişkilidir. Otel ve resortlar için sezon öncesi bakım, onarım ve yenileme işlerini planlı bir program olarak sunuyoruz.",
@@ -453,7 +453,7 @@ add(slug="mimari-proje", group="Mimari & Ticari", name="Mimari Proje", img="vill
     related=["ic-mimarlik", "otel-ic-mimari", "anahtar-teslim-projeler", "otel-restorasyonu", "proje-yonetimi", "ticari-mekan-tasarimi"])
 
 add(slug="ic-mimarlik", group="Mimari & Ticari", name="İç Mimarlık", img="ofis", en=None,
-    title="İç Mimarlık | Ticari ve Konut Projeleri İçin İç Mekân Tasarımı — KADRAN",
+    title="İç Mimarlık | Ticari ve Konut İç Mekân Tasarımı — KADRAN",
     desc="Ofis, restoran, mağaza ve villa projeleri için iç mimari tasarım: mekân kurgusu, malzeme, aydınlatma, özel mobilya ve uygulama projeleri.",
     h1="İç Mimarlık", card="Mekân kurgusundan malzeme ve aydınlatmaya, uygulamaya hazır iç mimari projeler.",
     lead="İç mimarlıkta iyi bir sonuç; kullanıcı ihtiyacını doğru okuyan bir mekân kurgusu, gerçekçi bir malzeme bütçesi ve uygulanabilir detaylarla elde edilir. Ticari ve konut projelerinde tasarımı uygulama ve özel üretimle birlikte planlıyoruz.",
@@ -489,7 +489,7 @@ add(slug="anahtar-teslim-projeler", group="Mimari & Ticari", name="Anahtar Tesli
     related=["anahtar-teslim-otel-renovasyonu", "proje-yonetimi", "restoran-renovasyonu", "ticari-mekan-tasarimi", "villa-renovasyonu", "malzeme-tedariki"])
 
 add(slug="restoran-renovasyonu", group="Mimari & Ticari", name="Restoran ve Kafe Renovasyonu", img="cafe", en=None,
-    title="Restoran ve Kafe Renovasyonu | Tasarım ve Anahtar Teslim — KADRAN",
+    title="Restoran ve Kafe Renovasyonu | Anahtar Teslim — KADRAN",
     desc="Restoran, kafe ve otel restoranları için renovasyon: mekân kurgusu, bar ve servis alanları, özel üretim mobilya, teras ve pergola, kısa kapanışla uygulama.",
     h1="Restoran ve Kafe Renovasyonu", card="Kapalı kalınan günleri azaltan, servis akışını iyileştiren restoran yenilemesi.",
     lead="Restoran renovasyonunda her kapalı gün ciro kaybıdır. Tasarımı servis akışı ve masa verimliliği üzerinden kuruyor, mobilya ve ahşap işlerini önceden üreterek sahadaki süreyi kısaltmayı hedefliyoruz.",
@@ -566,7 +566,7 @@ add(slug="villa-renovasyonu", group="Mimari & Ticari", name="Villa Renovasyonu",
     related=["iroko-decking", "havuz-kenari-decking", "ahsap-pergola", "ozel-olcu-mobilya", "ic-mimarlik", "anahtar-teslim-projeler"])
 
 add(slug="proje-yonetimi", group="Mimari & Ticari", name="Proje Yönetimi", img="workshop", en=None,
-    title="Proje Yönetimi | Renovasyonda Maliyet ve Takvim Kontrolü — KADRAN",
+    title="Proje Yönetimi | Maliyet ve Takvim Kontrolü — KADRAN",
     desc="Otel ve ticari projelerde proje yönetimi: iş programı, maliyet kontrolü, tedarik planı, taşeron koordinasyonu, kalite ve İSG yönetimi, raporlama.",
     h1="Proje Yönetimi", card="İş programı, maliyet, tedarik, kalite ve raporlamanın tek elde yönetimi.",
     lead="Renovasyon projeleri, yeni yapılara göre daha fazla belirsizlik içerir: gizli hasarlar, işletmenin süren operasyonu ve sıkı sezon takvimi. Proje yönetiminde bu riskleri baştan görünür kılmayı ve kararları veriye dayandırmayı hedefliyoruz.",

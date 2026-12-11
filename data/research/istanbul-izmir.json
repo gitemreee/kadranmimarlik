@@ -1,0 +1,661 @@
+{
+ "besiktas": {
+  "bolge": [
+   "Beşiktaş iki farklı yapı kuşağını aynı ilçede toplar. Büyükdere Caddesi boyunca Levent'te yüksek katlı ofis binaları, banka genel müdürlükleri ve alışveriş merkezleri sıralanır; Barbaros Bulvarı bu aksı Zincirlikuyu aktarma noktasından sahile bağlar. Kıyıda ise Dolmabahçe, Çırağan ve Yıldız sarayları, Akaretler Sıraevleri, Ortaköy, Arnavutköy ve Bebek'teki yalılar yer alır. Beşiktaş ile Ortaköy arasındaki Çırağan Sarayı bugün otel olarak işletilir; ilçede ayrıca Boğaziçi, Galatasaray ve Yıldız Teknik üniversitelerinin yerleşkeleri bulunur.",
+   "Boğaz'a bakan parsellerde 2960 sayılı Boğaziçi Kanunu belirleyicidir. Kanun alanı sahil şeridi, öngörünüm, geri görünüm ve etkilenme bölgelerine ayırır; sahil şeridi ile öngörünümde İstanbul Büyükşehir Belediyesi, geri görünüm ve etkilenme bölgelerinde ilçe belediyesi yetkilidir. Bir yapının hangi bölgede kaldığı ve tescil durumu tadilatın kapsamını doğrudan etkileyebileceğinden proje başında ilgili idareden teyit edilmelidir. Ulaşımda M2, M6 ve M7 metro hatları ile Beşiktaş, Ortaköy ve Bebek iskeleleri kullanılır; kıyı yolunda yükleme saatleri önceden planlanmalıdır."
+  ],
+  "notlar": {
+   "architecture": "Levent'teki ofis katlarında yenileme genellikle bina yönetiminin teknik şartnamesiyle başlar: yük asansörü rezervasyonu, mesai dışı çalışma, ortak alan koruması ve yangın sistemine müdahale izinleri takvimin ana kalemleridir. Etiler, Bebek ve Arnavutköy'deki restoranlarda durum farklıdır; dar cepheler, komşu konutlar ve Boğaziçi mevzuatı kapsamındaki parsellerde cephe, tabela ve teras değişiklikleri izne tabi olabilir. Bu nedenle iç mekân ile dış görünüm kalemlerinin ayrı iş paketleri olarak ele alınması önerilir.",
+   "hospitality": "Saray ve yalı kökenli yapılardan dönüştürülen kıyı otellerinde özgün taşıyıcı, tavan bezemesi ve doğrama gibi öğeler tescil kapsamında olabilir; bu yapılarda her müdahalenin ilgili koruma bölge kuruluna sunulacak projeye dayanması gerekebilir. Sökülüp takılabilen, yapıya zarar vermeyen iç mekân çözümleri ve mobilya ağırlıklı yenilemeler süreci kısaltır. Oteller yıl boyu açık olduğundan çalışmalar kat veya kanat bazında etaplanır; düğün ve toplantı takvimi yoğun salonlarda uygulama aralıkları buna göre seçilir.",
+   "timber": "Boğaz kıyısındaki teras, iskele ve yalı cephelerinde ahşap, nemli hava ve tuzlu su serpintisi altında çalışır. Dış mekânda dayanıklı sert ağaç türleri, paslanmaz bağlantı elemanları ve su tutmayan detaylar uzun ömür için belirleyicidir. Yalı cephelerinde kaplama profili, renk ve doğrama düzeni çoğu zaman özgün haline bağlıdır; değişiklik öncesinde yapının tescil ve Boğaziçi Kanunu kapsamındaki durumu ilgili idareden teyit edilmelidir."
+  },
+  "sss": [
+   [
+    "Beşiktaş'ta Boğaz kıyısındaki bir yapıda tadilat için hangi idare yetkilidir?",
+    "2960 sayılı Boğaziçi Kanunu'na göre sahil şeridi ve öngörünüm bölgesinde İstanbul Büyükşehir Belediyesi, geri görünüm ve etkilenme bölgelerinde Beşiktaş Belediyesi yetkilidir. Yapı tescilliyse ilgili koruma bölge kurulunun kararı da gerekebilir. Parselin hangi bölgede kaldığı proje başında ilgili idareden teyit edilmelidir."
+   ],
+   [
+    "Levent'teki bir ofis katının yenilenmesinde süreyi en çok ne etkiler?",
+    "Büyükdere Caddesi üzerindeki yüksek katlı binalarda süreyi çoğunlukla bina yönetiminin kuralları belirler: çalışma saatleri, yük asansörü kullanımı, moloz çıkışı ve yangın sistemine müdahale izinleri. Bu koşullar binadan binaya değiştiğinden, keşif aşamasında yönetimden yazılı şartname alınması ve iş programının buna göre kurulması önerilir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Be%C5%9Fikta%C5%9F",
+   "https://en.wikipedia.org/wiki/%C3%87%C4%B1ra%C4%9Fan_Palace",
+   "https://www.hukukihaber.net/bogazici-imar-rejiminde-tadilat-ve-yapi-kayit-belgesi",
+   "https://www.alomaliye.com/1983/11/22/2960-sayili-bogazici-kanunu/"
+  ]
+ },
+ "sisli": {
+  "bolge": [
+   "Şişli, birbirinden farklı üç yapı karakterini yan yana barındırır. Nişantaşı, Art Nouveau cepheli apartmanları ve Abdi İpekçi Caddesi'ndeki üst segment mağazalarıyla tanınır. Halaskargazi Caddesi boyunca zemin katı dükkân olan apartman ve iş hanları dizilir. Mecidiyeköy ise O-1 çevre yolunun kuzeyinde yüksek ofis binalarının yoğunlaştığı iş ve alışveriş bölgesidir. Harbiye'de İstanbul Kongre Merkezi ve Cemal Reşit Rey Konser Salonu, Bomonti'de eski bira fabrikasından dönüştürülen Bomontiada kültür yerleşkesi bulunur.",
+   "İlçenin sınırları proje planlamasında dikkate alınmalıdır: Maslak ve Ayazağa, 2012'de çıkarılan 6360 sayılı Kanun'la Şişli'den ayrılarak Sarıyer'e bağlanmıştır; bu mahallelerdeki ruhsat ve izin başvuruları Sarıyer Belediyesi'ne yapılır. Şişli'nin merkezinde bitişik nizam yapılaşma, dar yan sokaklar ve yoğun trafik malzeme sevkiyatını zorlaştırır. Erken yirminci yüzyıla ait apartmanların bir bölümü tescilli olabilir; ferforje balkon, giriş holü ve cephe öğelerine dokunan işler için ilgili koruma bölge kurulundan görüş alınması gerekebilir."
+  ],
+  "notlar": {
+   "architecture": "Nişantaşı'ndaki mağaza ve restoranların çoğu, konut olarak tasarlanmış eski apartmanların zemin ve asma katlarına yerleşmiştir. Bu mekânlarda taşıyıcı duvarlar, düşük kat yükseklikleri ve ortak baca ile tesisat şaftları tasarımı sınırlar; mutfak havalandırması için kat malikleriyle uzlaşma gerekebilir. Mecidiyeköy'deki ofis kulelerinde ise yükseltilmiş döşeme, asma tavan ve mekanik sistem kapasitesi mevcut olduğundan iş, bölme, akustik ve aydınlatma düzenine yoğunlaşır. İki yapı tipi için keşif ve iş programı ayrı kurgulanmalıdır.",
+   "hospitality": "Harbiye'deki kongre ve konser salonlarına yürüme mesafesindeki oteller ağırlıklı olarak toplantı ve etkinlik takvimine göre dolar; yenileme için en uygun aralıklar bu takvimden okunur. Kongre misafirine hitap eden tesislerde toplantı salonları, fuaye ve lobi, odalar kadar gelir üretir; bu alanların akustik, aydınlatma ve teknik altyapısı birlikte ele alınmalıdır. Bomonti ve Mecidiyeköy'deki iş otellerinde ise çalışmalar genellikle kat bazında etaplanır, gürültülü işler gündüz saatlerine toplanır."
+  },
+  "sss": [
+   [
+    "Maslak'taki bir ofis projesi için Şişli Belediyesi'ne mi başvurulur?",
+    "Hayır. Maslak ve Ayazağa mahalleleri 2012'de 6360 sayılı Kanun'la Şişli'den ayrılıp Sarıyer'e bağlanmıştır; bu bölgedeki ruhsat ve izin işlemleri Sarıyer Belediyesi üzerinden yürür. Günlük dilde Maslak hâlâ Şişli ile birlikte anılsa da başvuru öncesinde parselin bağlı olduğu ilçe tapu ve belediye kayıtlarından teyit edilmelidir."
+   ],
+   [
+    "Nişantaşı'ndaki eski bir apartmanda mağaza veya restoran yenilerken nelere dikkat edilmeli?",
+    "Semtteki Art Nouveau dönemi apartmanlarının bir kısmı tescilli olabilir; cephe, vitrin ve tabela değişiklikleri izne tabi tutulabilir. İçeride taşıyıcı duvarlar ve ortak şaftlar korunmalı, mutfak bacası gibi ortak alanı etkileyen işler için kat maliklerinin onayı alınmalıdır. Yapının tescil durumu proje başında ilgili idareden teyit edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/%C5%9Ei%C5%9Fli",
+   "https://en.wikipedia.org/wiki/Maslak",
+   "https://en.wikipedia.org/wiki/Sar%C4%B1yer"
+  ]
+ },
+ "beyoglu": {
+  "bolge": [
+   "Beyoğlu'nun yapı stoku büyük ölçüde on dokuzuncu yüzyıl sonu ve yirminci yüzyıl başına aittir. İstiklal Caddesi boyunca Neoklasik ve Art Nouveau cepheli apartmanlar, pasajlar ve eski elçilik binaları sıralanır; Çiçek Pasajı ve Pera Palas bu dönemin bilinen örnekleridir. Galata tepesinden Karaköy ve Tophane'ye inen yamaçlar dik ve dar sokaklıdır. Cadde yayalaştırılmıştır ve üzerinde Taksim ile Tünel arasında nostaljik tramvay çalışır; Tünel füniküleri kıyıya iniş sağlar.",
+   "İlçenin büyük bölümü 1993'te kentsel sit alanı ilan edilmiştir. Sit alanı için hazırlanan koruma amaçlı imar planları zaman içinde yargı kararlarıyla iptal edildiğinden yürürlükteki yapılanma koşulları dönemsel olarak değişebilmektedir; güncel durum proje başında belediyeden ve ilgili koruma bölge kurulundan teyit edilmelidir. Tarlabaşı'nın bir bölümü 5366 sayılı Kanun kapsamında yenileme alanıdır. Yayalaştırılmış akslarda araç girişi sınırlı olduğundan malzeme sevkiyatı küçük araçlarla ve izin verilen saatlerde planlanmalıdır."
+  ],
+  "notlar": {
+   "hospitality": "Eski apartmanlardan dönüştürülen otellerde her kat çoğu zaman farklı plana sahiptir; oda tipleri standartlaştırılamaz ve mobilya ölçüleri oda oda alınır. Yüksek tavanlar, özgün karo döşemeler, alçı kartonpiyerler ve ahşap doğramalar yapının değerini oluşturur; bunların onarılarak korunması hem koruma mevzuatı hem misafir beklentisi açısından önem taşır. Bitişik nizam yapılarda ses yalıtımı, ıslak hacim tesisatının eski döşemelere yükü ve yangın kaçışı, iç mimari kararlarından önce çözülmesi gereken konulardır.",
+   "architecture": "Karaköy, Galata ve Asmalımescit'teki restoran ve kafeler çoğunlukla tescilli ya da sit alanındaki binaların zemin katlarındadır. Vitrin, tabela, tente ve sokağa taşan oturma düzeni izne tabi olabilir; mutfak bacasının çatıya taşınması eski yapılarda ayrı bir proje konusudur. Yamaçtaki sokaklara kamyon yanaşamadığından söküm atığı ve malzeme elle ya da küçük araçla taşınır; bu durum iş programına ve gürültülü işlerin saatine doğrudan yansır."
+  },
+  "sss": [
+   [
+    "Beyoğlu'nda tarihi bir binada iç mekân yenilemesi için kurul izni gerekir mi?",
+    "Beyoğlu'nun büyük bölümü 1993'ten beri kentsel sit alanıdır ve birçok yapı tescillidir. Tescilli yapılarda ve sit alanındaki müdahaleler, kapsamına göre ilgili koruma bölge kurulunun iznine tabi olabilir. Hangi işin izin gerektirdiği yapının tescil durumuna göre değişir; proje başında ilgili idareden teyit edilmelidir."
+   ],
+   [
+    "İstiklal Caddesi çevresindeki bir mekâna malzeme nasıl ulaştırılır?",
+    "İstiklal Caddesi yayalaştırılmış bir akstır; çevresindeki sokaklar dar ve yer yer diktir. Sevkiyat genellikle küçük araçlarla, belediyenin izin verdiği saat aralıklarında yapılır ve son metreler elle taşınır. Parçaların bina girişinden ve merdivenden geçecek boyutta, atölyede ön üretimli hazırlanması şantiye süresini kısaltır."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Beyo%C4%9Flu",
+   "https://sehirplanlama.ibb.istanbul/wp-content/uploads/2022/03/BeyogluSenin_planlama_tarihi.pdf"
+  ]
+ },
+ "fatih": {
+  "bolge": [
+   "Fatih, kara surları, Haliç ve Marmara arasında kalan Tarihi Yarımada'nın tamamını kapsar; Eminönü 2009'da yeniden ilçeye bağlanmıştır. İstanbul'un Tarihi Alanları 1985'te UNESCO Dünya Mirası Listesi'ne alınmıştır ve dört bölümden oluşur: Sultanahmet Arkeolojik Parkı ile Süleymaniye, Zeyrek ve Kara Surları koruma alanları. Sultanahmet ve Sirkeci çevresi yoğun konaklama bölgesidir; Kapalıçarşı ve Mısır Çarşısı çevresindeki ticaret yapıları ile Balat ve Fener'deki eski konutlar ilçenin diğer karakteristik yapı gruplarıdır.",
+   "Dünya Mirası alanında tescilli yapılara ve sit alanlarına yönelik fiziksel müdahaleler ile işlev değişiklikleri koruma kurulu onayına bağlıdır; alan için İstanbul Büyükşehir Belediyesi bünyesinde bir alan yönetimi birimi kurulmuştur. Süleymaniye ve Zeyrek'teki ahşap konut dokusu UNESCO belgelerinde kırılgan olarak tanımlanır. Yarımadada sokaklar dardır; Sirkeci ile Aksaray arasında tramvay işler, Marmaray Sirkeci'den geçer. Zemin altında arkeolojik kalıntı çıkma olasılığı, kazı gerektiren işlerde takvimi belirsizleştirebilir."
+  ],
+  "notlar": {
+   "hospitality": "Sultanahmet ve Sirkeci'deki otellerin önemli bir kısmı küçük parsellerde, az odalı ve çatı teraslı yapılardır. Teras kullanımı, çatı örtüsü ve cephe rengi gibi dış görünüşü etkileyen kararlar koruma kurulu değerlendirmesine tabi olabilir; iç mekânda ise oda sayısını artırmaktan çok ıslak hacim, ses yalıtımı ve havalandırma kalitesini yükseltmek öne çıkar. Bodrum katlarda nem ve olası arkeolojik katman nedeniyle zemin kotunu değiştiren işlerden kaçınılması ya da önceden izin alınması önerilir.",
+   "architecture": "Kapalıçarşı çevresindeki hanlarda ve Eminönü'ndeki ticari yapılarda dükkân, atölye ve restoran yenilemeleri yığma duvarlar, tonozlar ve ortak avlu düzeni içinde yapılır. Tesisatın duvara gömülmesi yerine yüzeyden, sökülebilir biçimde geçirilmesi özgün dokuya zarar vermeyen yaygın bir yaklaşımdır. Balat ve Fener'deki dar cepheli evlerde kafe ve butik işletmeye dönüşümlerde merdiven, yangın güvenliği ve cephe doğraması ilgili kurulun onayına bağlı olabilir.",
+   "timber": "Süleymaniye ve Zeyrek'te ayakta kalan ahşap evler, ahşap karkas ve kaplama onarımının en hassas örnekleridir. Bu yapılarda çürüyen elemanların aynı kesit ve benzer ağaç türüyle değiştirilmesi, özgün kaplama profilinin ve doğrama oranlarının korunması beklenir. Uygulama, onaylı restorasyon projesine ve ilgili koruma bölge kurulunun kararına dayanır; kapsam ve yöntem proje başında ilgili idareden teyit edilmelidir. Atölyede hazırlanan parçaların yerinde alıştırılması şantiye süresini kısaltır."
+  },
+  "sss": [
+   [
+    "Sultanahmet'teki bir otelde cephe veya teras değişikliği yapılabilir mi?",
+    "Sultanahmet, UNESCO Dünya Mirası alanının parçası olan arkeolojik parkın içindedir. Dış görünüşü etkileyen cephe, çatı ve teras müdahaleleri koruma kurulu iznine tabi olabilir. İç mekânda mobilya ve yüzey yenilemeleri daha esnek ilerleyebilir; ancak hangi işin izin gerektirdiği yapının tescil durumuna bağlıdır ve ilgili idareden teyit edilmelidir."
+   ],
+   [
+    "Tarihi Yarımada'da hangi alanlar Dünya Mirası kapsamındadır?",
+    "1985'te listeye alınan İstanbul'un Tarihi Alanları dört bölümden oluşur: Sultanahmet Arkeolojik Parkı, Süleymaniye Camii ve çevresi, Zeyrek Camii ve çevresi ile Kara Surları boyunca uzanan alan. Bu sınırlar içindeki ve çevresindeki yapılarda müdahaleler koruma mevzuatı çerçevesinde değerlendirilir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://whc.unesco.org/en/list/356",
+   "https://istanbul.ktb.gov.tr/EN-284745/unesco-world-heritage-list-and-istanbul.html",
+   "https://en.wikipedia.org/wiki/Fatih",
+   "https://en.wikipedia.org/wiki/%C3%9Csk%C3%BCdar"
+  ]
+ },
+ "sariyer": {
+  "bolge": [
+   "Sarıyer, İstanbul'un Avrupa yakasında Boğaz'ın kuzey kıyısını ve Karadeniz kıyısının bir bölümünü kapsar. Emirgan, İstinye, Yeniköy, Tarabya ve Büyükdere boyunca on sekizinci yüzyıldan itibaren yapılan yalılar ve yabancı temsilciliklerin yazlık rezidansları dizilir. İç kesimde Belgrad Ormanı ile çevresindeki Zekeriyaköy ve Bahçeköy yerleşimleri bulunur. Maslak ve Ayazağa ise 2012'de Şişli'den ilçeye bağlanan, yüksek katlı ofis kulelerinin yer aldığı iş bölgesidir; M2 metro hattı Maslak üzerinden Hacıosman'a uzanır.",
+   "İlçenin kıyı kesimi 2960 sayılı Boğaziçi Kanunu kapsamındadır. Sahil şeridi ve öngörünüm bölgesinde İstanbul Büyükşehir Belediyesi, geri görünüm ve etkilenme bölgelerinde Sarıyer Belediyesi yetkilidir; yalıların birçoğu ayrıca tescilli kültür varlığı olabilir. Kıyı yolu dardır, yoğun saatlerde ağır araç geçişi güçleşir. Karadeniz'e açık Kilyos kışın sert rüzgâr alır; Rumelifeneri ve Garipçe balık restoranlarıyla bilinen köylerdir. Ormana komşu parsellerde yapılaşma koşulları ayrıca ilgili idareden teyit edilmelidir."
+  ],
+  "notlar": {
+   "hospitality": "Tarabya ve Yeniköy'deki oteller ile kıyı restoranları yıl boyu açıktır; yaz aylarında teras ve iskele kullanımı, kışın kapalı salonlar öne çıkar. Bu yüzden yenileme çoğunlukla iki aşamada planlanır: dış mekân işleri bahar öncesine, iç mekân işleri sakin haftalara yerleştirilir. Öngörünüm bölgesindeki tesislerde kıyıdan görünen cephe, renk, tente ve aydınlatma kararları izne tabi olabilir. Kilyos tarafındaki sahil tesislerinde ise Karadeniz'in rüzgârı ve tuzlu serpintisi malzeme seçimini belirler.",
+   "timber": "Boğaz yalılarında ahşap cephe kaplaması, kepenk, saçak ve iskele elemanları suya çok yakın çalışır; nem, tuz ve gemi dalgası birlikte etki eder. Onarımda özgün kesitlerin ve kaplama düzeninin korunması, tescilli yapılarda onaylı projeye bağlı kalınması gerekir. Zekeriyaköy ve Bahçeköy'deki orman içi villalarda ise sorun gölge ve yaprak kaynaklı sürekli nemdir: deck altının havalandırılması, zeminle temasın kesilmesi ve düzenli yüzey bakımı ahşabın ömrünü belirler.",
+   "architecture": "Maslak'taki ofis kulelerinde yenileme, bina yönetimi şartnamesi ve mesai dışı çalışma düzeniyle ilerler; kat alanları büyük olduğundan işler bölümlere ayrılarak kullanıcı taşınmadan yapılabilir. Villa bölgelerinde ise komşuluk ilişkisi ve site yönetimi kuralları belirleyicidir: gürültülü iş saatleri, iş makinesi girişi ve peyzajın korunması baştan konuşulmalıdır. İstinye ve Emirgan'daki cadde restoranlarında kıyı yolunun trafiği nedeniyle sevkiyat sabah erken saatlere çekilir."
+  },
+  "sss": [
+   [
+    "Sarıyer'de öngörünüm bölgesindeki bir yalı veya restoran yenilenebilir mi?",
+    "Öngörünüm bölgesi, 2960 sayılı Boğaziçi Kanunu'nun kıyıya en yakın kuşaklarındandır ve yetkili idare İstanbul Büyükşehir Belediyesi'dir. Mevcut yapılarda onarım ve iç mekân yenilemesi mümkün olabilir; ancak kapsam yapının ruhsat ve tescil durumuna bağlıdır. Yapı tescilliyse koruma bölge kurulu kararı da gerekebilir; proje başında ilgili idareden teyit edilmelidir."
+   ],
+   [
+    "Zekeriyaköy'deki bir villada ahşap deck için en uygun uygulama dönemi hangisidir?",
+    "Orman içindeki parsellerde zemin uzun süre nemli kalır. Alt konstrüksiyonun kuru zemine oturtulabilmesi ve yüzey işlemlerinin sağlıklı kuruması için yağışın azaldığı ilkbahar sonu ile sonbahar başı arası tercih edilir. Deck altında hava dolaşımı bırakılması ve yaprak birikimine karşı düzenli temizlik planı önerilir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Sar%C4%B1yer",
+   "https://en.wikipedia.org/wiki/Maslak",
+   "https://www.hukukihaber.net/bogazici-imar-rejiminde-tadilat-ve-yapi-kayit-belgesi",
+   "https://www.alomaliye.com/1983/11/22/2960-sayili-bogazici-kanunu/"
+  ]
+ },
+ "kadikoy": {
+  "bolge": [
+   "Kadıköy'ün merkezi, vapur iskelesinin hemen arkasındaki çarşıdan başlar; taze gıda ve balık satılan sokaklar Bahariye ve Altıyol çevresindeki mağazalarla birleşir. Güneyde yarımada üzerindeki Moda, 1870'lerden sonra yapılmış köşkleri, kiliseleri ve Süreyya Operası ile eski bir konut semtidir. Yeldeğirmeni'nde on dokuzuncu yüzyıl sonuna ait süslü cepheli apartmanlar bulunur; Kadıköy Belediyesi burada ÇEKÜL ile birlikte bir canlandırma projesi yürütmüştür. Bağdat Caddesi ise ilçeyi boydan boya geçen alışveriş aksıdır.",
+   "İlçede tescilli yapılar ve sit kararı bulunan alanlar vardır; Kadıköy'deki koruma konuları İstanbul V Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun gündemine gelmektedir. Parselin durumu proje başında ilgili idareden teyit edilmelidir. Yan sokaklardaki eski evlerin bir kısmı kafe ve restorana dönüşmüştür. Ulaşım M4 metrosu, Marmaray, vapurlar ve Moda ring tramvayıyla sağlanır. Çarşı içinde sokaklar dar ve yaya yoğun olduğundan sevkiyat sabah erken saatlere planlanmalıdır."
+  ],
+  "notlar": {
+   "architecture": "Yeldeğirmeni ve Moda'da restoran, kafe ve atölyeler çoğunlukla eski apartmanların zemin katlarına ya da iki üç katlı evlere yerleşir. Bu yapılarda döşeme taşıma kapasitesi, baca çıkışı ve komşu konutlara ses geçişi tasarımın ilk soruları olmalıdır. Bağdat Caddesi tarafındaki yeni binalarda ise mağaza ve ofis katlarında iş, kaba yapı olarak teslim alınan mekânın sıfırdan donatılmasıdır. İki durumda da cephe ve tabela kararları belediye kurallarına göre netleştirilmelidir.",
+   "hospitality": "Kadıköy'de konaklama, büyük oteller yerine çarşı, Moda ve iskele çevresindeki az odalı tesislerde yoğunlaşır. Eski apartmandan dönüştürülen yapılarda resepsiyon ve kahvaltı alanı dar zemin katlara sığdırılır; oda yenilemelerinde ses yalıtımı ve ıslak hacim tesisatı önceliklidir. Gece geç saate kadar hareketli sokaklarda doğrama ve cephe yalıtımı misafir memnuniyetini doğrudan etkiler. Tesisler yıl boyu açık olduğundan çalışmalar birkaç odalık gruplar halinde etaplanır."
+  },
+  "sss": [
+   [
+    "Yeldeğirmeni veya Moda'daki eski bir binada mekân açmadan önce ne kontrol edilmeli?",
+    "Öncelikle yapının tescilli olup olmadığı ve parselin herhangi bir sit kararı kapsamında kalıp kalmadığı öğrenilmelidir. Tescilli yapılarda cephe, doğrama ve taşıyıcıya dokunan işler koruma bölge kurulu iznine tabi olabilir. Ayrıca kat maliklerinin onayı, baca ve işyeri ruhsatı koşulları için belediyeden bilgi alınması önerilir."
+   ],
+   [
+    "Kadıköy çarşısındaki bir restorana malzeme sevkiyatı nasıl planlanır?",
+    "Çarşı sokakları dar ve gün boyu yaya trafiğine açıktır. Sevkiyat genellikle sabahın erken saatlerinde, küçük araçlarla yapılır ve malzeme kısa mesafede elle taşınır. Mobilya ve sabit elemanların atölyede hazırlanıp parçalar halinde getirilmesi, hem süreyi hem çevredeki esnafa verilen rahatsızlığı azaltır."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Kad%C4%B1k%C3%B6y",
+   "https://en.wikipedia.org/wiki/Moda,_Kad%C4%B1k%C3%B6y",
+   "https://open.metu.edu.tr/bitstream/handle/11511/92089/metujfa2021104.pdf",
+   "https://www.mimarist.org/calisma_raporlari/42_donem/9_09_Kusdili_cayiri.pdf"
+  ]
+ },
+ "atasehir": {
+  "bolge": [
+   "Ataşehir, 2008'de Kadıköy, Üsküdar, Ümraniye ve Kartal'dan ayrılan bölümlerle kurulmuş genç bir ilçedir. Çekirdeğini planlı olarak geliştirilen yüksek katlı konut blokları ve ofis kuleleri oluşturur. O-2 ile O-4 otoyollarının kavşağında yer alır; M4 ve M8 metro hatları ilçeden geçer. Ümraniye sınırındaki İstanbul Finans Merkezi 2023'te açılmış, kamu bankaları ve düzenleyici kurumlar buraya taşınmıştır. Yeditepe Üniversitesi yerleşkesi ve büyük bir spor salonu da ilçe sınırları içindedir.",
+   "Yapı stokunun büyük bölümü yakın dönemde inşa edilmiştir; bu nedenle tarihi yapı ya da sit kısıtından çok bina yönetimi kuralları ve teknik altyapı belirleyicidir. Kulelerde cephe sistemi kapalı olduğundan malzeme yük asansörüyle taşınır, asansör kabin ölçüsü mobilya ve panel boyutlarını sınırlar. Ofis ve rezidans karma projelerinde zemin katlar çoğunlukla restoran ve perakendeye ayrılır. İçerenköy, Küçükbakkalköy ve Kayışdağı gibi eski mahallelerde ise daha alçak, bitişik yapılı sokak dokusu sürer."
+  ],
+  "notlar": {
+   "architecture": "Finans kuruluşlarının yoğunlaştığı ofis katlarında tasarım, açık ofis ile kapalı toplantı odaları arasındaki akustik dengeye, veri ve güvenlik altyapısına ve kurumsal kimliğe göre şekillenir. Kule binalarda sprinkler, duman dedektörü ve iklimlendirme menfezlerinin yeri bölme duvar planını doğrudan etkiler; bu sistemlerdeki her değişiklik bina teknik ekibiyle koordine edilmelidir. Zemin kat restoranlarında mutfak egzozu için binanın öngördüğü şaftın kapasitesi, kiralama aşamasında kontrol edilmesi gereken ilk konudur.",
+   "hospitality": "Ataşehir'deki oteller ağırlıklı olarak iş seyahatine hizmet eder; doluluk hafta içi yükselir, hafta sonu düşer. Yenileme için hafta sonları ve tatil dönemleri doğal bir pencere sunar. Bu tesislerde misafir beklentisi hızlı internet, iyi çalışma masası, sessiz oda ve verimli toplantı salonudur; iç mimari kararları bu işlevlere göre önceliklendirilmelidir. Spor salonundaki maç ve konser günlerinde çevre trafiği yoğunlaştığından sevkiyat takvimi etkinlik programına bakılarak yapılmalıdır."
+  },
+  "sss": [
+   [
+    "İstanbul Finans Merkezi Ataşehir'de mi?",
+    "Merkez, Ataşehir ile Ümraniye'nin sınırında yer alır; kaynakların bir bölümü ilçeyi Ümraniye, bir bölümü Ataşehir olarak belirtir. 2023'te açılan yerleşkede kamu bankaları ve düzenleyici kurumlar bulunur. Burada yapılacak bir ofis yenilemesinde parselin bağlı olduğu ilçe ve yerleşke yönetiminin kuralları ilgili idareden teyit edilmelidir."
+   ],
+   [
+    "Ataşehir'deki bir plaza katında mesai saatlerinde çalışma yapılabilir mi?",
+    "Bu, bina yönetiminin kurallarına bağlıdır. Yüksek katlı ofis binalarında gürültülü işler ve malzeme taşıma çoğunlukla mesai dışına ya da hafta sonuna bırakılır; sessiz montaj işleri gündüz yapılabilir. Keşif aşamasında yönetimden çalışma saatleri, yük asansörü ve atık çıkışı koşullarının yazılı olarak alınması önerilir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Ata%C5%9Fehir",
+   "https://en.wikipedia.org/wiki/Istanbul_Financial_Center",
+   "https://www.ntv.com.tr/turkiye/istanbul-finans-merkezi-nerede-hangi-ilcede-yurt-ici-ve-yurt-disindan-bircok-misafiri-agirlayacak,_u_h1Ro6BUWk6vNerUOCnA"
+  ]
+ },
+ "uskudar": {
+  "bolge": [
+   "Üsküdar, Boğaz'ın Anadolu yakasında Salacak'tan Kandilli'ye uzanan kıyıyı ve arkasındaki yamaçları kapsar. Kuzguncuk eski ahşap evleriyle, Çengelköy büyük yalılarıyla, Beylerbeyi sahil sarayı ve balık restoranlarıyla bilinir; Salacak'ın arkasındaki İmrahor'da da klasik Osmanlı ahşap evleri vardır. Meydan çevresinde Mimar Sinan'ın Mihrimah Sultan ve Atik Valide camileri yer alır. İç kesimde Altunizade'de alışveriş ve eğlence merkezi, Bağlarbaşı'nda ofise dönüşmüş konutlar, Acıbadem'de hastaneler bulunur.",
+   "Kıyı şeridi ve arkasındaki yamaçlar 2960 sayılı Boğaziçi Kanunu kapsamındadır; Üsküdar, kanunun uygulandığı ilçelerden biridir. Sahil şeridi ile öngörünümde İstanbul Büyükşehir Belediyesi, geri görünüm ve etkilenme bölgelerinde ilçe belediyesi yetkilidir. Kuzguncuk ve Çengelköy'ün sokakları dar ve eğimlidir, araç yanaşması sınırlıdır. Üsküdar'a Marmaray, Çekmeköy yönüne uzanan M5 metrosu ve karşı kıyıya çalışan vapurlarla ulaşılır; Beylerbeyi, Boğaziçi Köprüsü'nün hemen ötesindedir."
+  ],
+  "notlar": {
+   "architecture": "Bağlarbaşı ve çevresinde ofis kullanımına geçmiş eski konutlarda kat planları küçük ve bölmelidir; açık ofis düzeni için taşıyıcı sistemin elverdiği ölçüde sadeleştirme, tesisat yenilemesi ve erişilebilirlik çözümleri gerekir. Kuzguncuk ve Çengelköy'de zemin katı kafe ya da restorana dönüşen ahşap ve kâgir evlerde ise cephe, doğrama ve tabela özgün görünüme bağlı kalmalıdır. Bu sokaklarda işler küçük ekiplerle, komşu konutları rahatsız etmeyecek saatlerde yürütülür.",
+   "hospitality": "Üsküdar'da konaklama, Boğaz kıyısındaki tarihi yapılarda yer alan az odalı tesisler ile iç kesimdeki iş ve sağlık ziyaretçisine dönük otellerden oluşur. Kıyıdaki tescilli yapılarda oda sayısı sabittir; değer, özgün tavan, döşeme ve doğramanın onarılmasıyla ve manzaraya açılan mekânların özenli döşenmesiyle artar. Acıbadem çevresinde hastanelere yakın tesislerde ise uzun konaklamaya uygun oda düzeni, kolay temizlenen yüzeyler ve erişilebilir banyolar önceliklidir.",
+   "timber": "Kuzguncuk, İmrahor ve Çengelköy'deki ahşap evlerde cephe kaplaması, saçak ve cumba onarımı yapının kimliğini doğrudan etkiler. Çürüyen parçaların benzer ağaç türü ve aynı profil ile değiştirilmesi, boyanın nefes alan sistemlerden seçilmesi yaygın koruma yaklaşımıdır. Boğaz'ın nemi nedeniyle su tutan birleşimlerden kaçınılmalı, alt kotlarda zeminle temas kesilmelidir. Tescilli yapılarda uygulama onaylı projeye ve ilgili koruma bölge kurulu kararına bağlı olabilir."
+  },
+  "sss": [
+   [
+    "Kuzguncuk'taki ahşap bir evin cephesi yenilenirken renk veya kaplama değiştirilebilir mi?",
+    "Kuzguncuk, Boğaz kıyısındaki eski yerleşimlerdendir ve evlerin birçoğu tescilli olabilir. Bu durumda renk, kaplama profili ve doğrama değişiklikleri ilgili koruma bölge kurulunun iznine tabi olabilir. Genel yaklaşım özgün görünümün korunmasıdır; kapsam proje başında ilgili idareden teyit edilmelidir."
+   ],
+   [
+    "Üsküdar'da Boğaziçi Kanunu hangi alanları etkiler?",
+    "Kanun, Boğaz kıyısını ve bağlantılı yamaçları sahil şeridi, öngörünüm, geri görünüm ve etkilenme bölgeleri olarak tanımlar; Üsküdar bu kanunun uygulandığı ilçelerdendir. İç kesimlerdeki parsellerin hangi bölgede kaldığı ya da kapsam dışında olup olmadığı imar durum belgesinden öğrenilmeli, ilgili idareden teyit edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/%C3%9Csk%C3%BCdar",
+   "https://www.hukukihaber.net/bogazici-imar-rejiminde-tadilat-ve-yapi-kayit-belgesi",
+   "https://www.alomaliye.com/1983/11/22/2960-sayili-bogazici-kanunu/"
+  ]
+ },
+ "bakirkoy": {
+  "bolge": [
+   "Bakırköy, D-100 karayolu ile Marmara Denizi arasında uzanır. Merkezde yayalaştırılmış alışveriş sokakları ve alışveriş merkezleri yoğundur. Batıdaki Ataköy, Türkiye'nin ilk planlı konut yerleşimlerinden biridir; sahilinde yat limanı ve alışveriş merkezi bulunur. Yeşilköy ve Florya sahil semtleridir; Florya'da Atatürk Deniz Köşkü yer alır. Yeşilköy'deki Atatürk Havalimanı Nisan 2019'da tarifeli yolcu uçuşlarına kapanmış, genel havacılığa hizmet vermeyi sürdürmüş, arazinin bir bölümü millet bahçesine dönüştürülmüştür.",
+   "Havalimanının taşınması çevredeki otellerin hitap ettiği misafir profilini etkilemiş; transit yolcunun yerine fuar, toplantı ve şehir içi iş ziyaretçisi önem kazanmıştır. Yeşilköy'de fuar merkezi ve Dünya Ticaret Merkezi bulunur. Marmara'ya açık cepheler tuzlu rüzgâr ve nem alır; dış mekân malzemeleri buna göre seçilmelidir. İlçeye Sirkeci–Halkalı banliyö hattıyla ve sahil yolundan ulaşılır. Ataköy'ün eski etaplarında blokların ortak alan ve cephe kuralları site yönetimlerince belirlenebilir; önceden teyit edilmelidir."
+  ],
+  "notlar": {
+   "architecture": "Bakırköy merkezindeki yaya akslarında mağaza ve restoran yenilemeleri, bitişik nizam iş hanlarında ve apartman zeminlerinde yapılır; vitrin genişliği sınırlı, depo ve mutfak alanları dardır. Yaya bölgesine araç girişi kısıtlı olabileceğinden sevkiyat saatleri belediye kurallarına göre belirlenmelidir. Alışveriş merkezlerindeki mağazalarda ise yönetimin teknik şartnamesi, gece çalışma düzeni ve yangın onayları süreci yönetir. Ataköy ve Yeşilköy'deki ofis ve kliniklerde konut komşuluğu çalışma saatlerini sınırlar.",
+   "hospitality": "Ataköy sahili ile Yeşilköy arasındaki oteller, fuar ve toplantı takvimine bağlı dalgalı bir dolulukla çalışır; büyük fuar haftaları dışında kalan dönemler yenileme için uygundur. Havalimanı döneminde tek gecelik konaklamaya göre kurgulanmış odaların, daha uzun kalan iş misafirine göre yeniden ele alınması gündeme gelebilir: çalışma alanı, depolama ve aydınlatma bu dönüşümün ana başlıklarıdır. Denize bakan teras ve restoranlarda tuzlu havaya dayanıklı mobilya ve yüzeyler tercih edilmelidir."
+  },
+  "sss": [
+   [
+    "Atatürk Havalimanı'nın kapanması Bakırköy'deki otel yenilemelerini nasıl etkiler?",
+    "Havalimanı Nisan 2019'dan beri tarifeli yolcu uçuşlarına kapalıdır. Çevredeki otellerde transit konaklama yerine fuar, toplantı ve şehir içi iş ziyaretleri önem kazanmıştır. Yenilemede toplantı alanları, daha uzun konaklamaya uygun oda donanımı ve yeme-içme mekânları öncelik kazanabilir; yatırım kararı tesisin kendi doluluk verilerine dayanmalıdır."
+   ],
+   [
+    "Bakırköy'ün yaya bölgesindeki bir mağazaya sevkiyat hangi saatlerde yapılır?",
+    "Merkezdeki yayalaştırılmış sokaklarda araç girişi genellikle belirli saatlerle sınırlıdır. Kesin saat aralığı belediye düzenlemelerine göre değişebileceğinden iş başlamadan önce teyit edilmelidir. Uygulamada ön üretimli elemanların kullanılması, sevkiyat sayısını ve yaya bölgesindeki iş süresini azaltır."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Bak%C4%B1rk%C3%B6y",
+   "https://en.wikipedia.org/wiki/Atat%C3%BCrk_Airport"
+  ]
+ },
+ "basaksehir": {
+  "bolge": [
+   "Başakşehir, 2008'de 5747 sayılı Kanun'la kurulmuş, İstanbul'un Avrupa yakasındaki genç ilçelerinden biridir. Bahçeşehir, 1987'de bir konsorsiyum tarafından planlı yerleşim olarak geliştirilmiştir; ilçenin diğer bölümleri de büyük ölçekli konut projeleriyle büyümüştür. İkitelli Organize Sanayi Bölgesi ilçe sınırları içindedir. Başakşehir Çam ve Sakura Şehir Hastanesi ile İbn Haldun Üniversitesi önemli kamusal yapılardır. O-3 otoyolu Mahmutbey'den başlar; M3 ve M9 metro hatları ilçeye hizmet verir.",
+   "İlçenin yapı stoku ağırlıklı olarak betonarme ve yakın tarihlidir; tarihi doku kısıtı sınırlıdır, buna karşılık site ve bina yönetimi kuralları yaygındır. Sanayi bölgesinde atölye, depo ve imalathanelerden oluşan sanayi siteleri bulunur; bu yapılarda yük asansörü, döşeme yükü ve yangın bölmeleri iç mekân kararlarını belirler. Şehir hastanesi çevresinde sağlık ziyaretçisine dönük konaklama ve ticari kullanımlar öne çıkar. Kuzeybatıda Sazlıdere baraj gölü yer alır. Geniş bulvarlar ve otoparklı yapılar şantiye lojistiğini kolaylaştırır."
+  ],
+  "notlar": {
+   "architecture": "İkitelli'deki sanayi sitelerinde showroom, yönetim ofisi ve numune salonu düzenlemeleri sık karşılaşılan işlerdir: üretim alanının tozundan ve gürültüsünden ayrılmış, müşteri kabulüne uygun bir ön bölüm oluşturulur. Burada akustik bölme, bağımsız iklimlendirme ve endüstriyel zemin üzerine uygun kaplama seçimi önem taşır. Konut bölgelerindeki cadde dükkânlarında ve alışveriş merkezlerinde ise restoran ve mağaza yenilemeleri, yönetim şartnamesi ve işyeri ruhsatı koşullarına göre planlanır.",
+   "hospitality": "Başakşehir'de konaklama talebi büyük ölçüde şehir hastanesi, sanayi bölgesi ve etkinlik ziyaretlerinden beslenir. Hastane yakınındaki tesislerde refakatçilere uygun, mutfak nişli ve uzun konaklamaya elverişli oda tipleri öne çıkar; yüzeylerin kolay temizlenir ve dayanıklı olması beklenir. İş misafirine dönük otellerde toplantı odaları ve otopark kapasitesi belirleyicidir. Tesisler yıl boyu çalıştığından yenileme kat kat ilerletilir, gürültülü işler gündüz saatlerine toplanır."
+  },
+  "sss": [
+   [
+    "İkitelli Organize Sanayi Bölgesi'ndeki bir imalathanede ofis ve showroom düzenlenebilir mi?",
+    "Sanayi sitelerinde üretim alanına ek olarak yönetim ofisi ve sergileme bölümü kurulması yaygındır. Yapılacak işin kapsamı site yönetiminin kurallarına, yangın bölmelerine ve döşeme yüküne bağlıdır. Kullanım değişikliği niteliği taşıyan düzenlemeler ruhsata tabi olabilir; proje başında organize sanayi bölgesi yönetiminden teyit edilmelidir."
+   ],
+   [
+    "Başakşehir'de şehir hastanesi çevresindeki otellerde hangi oda özellikleri önem kazanır?",
+    "Hasta yakınları ve sağlık amaçlı gelen ziyaretçiler genellikle birkaç günden uzun kalır. Bu nedenle küçük mutfak nişi, yeterli dolap, rahat oturma köşesi ve erişilebilir banyo öne çıkar. Yüzey malzemelerinin sık temizliğe dayanıklı seçilmesi, yenileme sonrası bakım yükünü azaltır."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Ba%C5%9Fak%C5%9Fehir",
+   "https://www.ntv.com.tr/turkiye/son-dakika-haberibasaksehir-ikitelli-organize-sanayi-bolgesinde-yangin,yORKtGiOQkaH9EfBg3LnRg"
+  ]
+ },
+ "beylikduzu": {
+  "bolge": [
+   "Beylikdüzü, 2008'de Büyükçekmece'den ayrılarak kurulmuştur; kuzeyinde Esenyurt, doğusunda Avcılar, güneyinde Marmara Denizi yer alır. 1999 depreminden sonra eski ilçelerden taşınanların yerleştiği yeni konut siteleriyle hızla büyümüştür. E-5 (D-100) aksı boyunca alışveriş merkezleri ve ticari yapılar sıralanır; metrobüs hattı 2012'de ilçeye uzatılmıştır. Gürpınar Kavşağı'ndaki fuar ve kongre merkezi bölgeye dönemsel iş ziyaretçisi çeker. Yakuplu, Gürpınar ve Kavaklı ilçenin başlıca mahalleleri arasındadır.",
+   "D-100 kenarında Beylikdüzü Organize Sanayi Bölgesi, ilçenin güneyinde Ambarlı Limanı bulunur; liman ve sanayi trafiği nedeniyle ana akslarda ağır taşıt yoğundur. Yapı stoku ağırlıklı olarak yakın tarihli betonarme site ve ticaret bloklarından oluşur; tarihi doku kısıtından çok site yönetim planları ve alışveriş merkezi teknik şartnameleri bağlayıcıdır. Marmara'ya bakan yamaçlarda teras ve balkonlar denizden gelen nemli havaya açıktır. Geniş yollar ve otoparklar şantiye lojistiğini kolaylaştırır."
+  ],
+  "notlar": {
+   "architecture": "E-5 üzerindeki alışveriş merkezlerinde mağaza ve restoran yenilemeleri gece vardiyasıyla, yönetimin onayladığı proje ve malzeme listesine göre yapılır; sprinkler ve duman tahliye sistemine uyum en sık revizyon nedenidir. Cadde üstü ticaret bloklarında klinik, güzellik merkezi, ofis ve kafe kullanımları yaygındır; bu mekânlarda ıslak hacim ekleme, havalandırma ve tabela düzeni kat malikleri kuruluyla uzlaşma gerektirir. Organize sanayi bölgesinde yönetim katı ve showroom düzenlemeleri ayrı bir iş kalemidir.",
+   "hospitality": "Beylikdüzü'ndeki oteller büyük ölçüde fuar takvimine göre çalışır: fuar haftalarında doluluk yükselir, aradaki dönemlerde düşer. Yenileme, takvimdeki boş haftalara sığacak biçimde bloklara ayrılır; ön üretimli oda mobilyası ve hızlı montaj bu yüzden önem taşır. Fuar katılımcısı için lobi, kahvaltı salonu ve toplantı odalarının kapasitesi oda konforu kadar belirleyicidir. Liman ve sanayi ziyaretçisine dönük tesislerde dayanıklı, bakımı kolay yüzeyler tercih edilir."
+  },
+  "sss": [
+   [
+    "Beylikdüzü'ndeki otellerde yenileme için en uygun dönem nasıl belirlenir?",
+    "Bölgedeki konaklama talebi fuar ve kongre programıyla dalgalanır. Yenileme takvimi, tesisin rezervasyon kayıtları ile fuar merkezinin yıllık programı birlikte incelenerek belirlenmelidir. Uygulama genellikle kat ya da blok bazında etaplanır; böylece otel açık kalırken çalışılan bölüm misafir dolaşımından ayrılabilir."
+   ],
+   [
+    "Beylikdüzü'nde AVM içindeki bir mağazanın tadilatında süreç nasıl işler?",
+    "Alışveriş merkezlerinde tadilat, yönetime sunulan uygulama projesinin onayıyla başlar. Çalışma çoğunlukla mağaza kapanış saatlerinden sonra yapılır; malzeme girişi servis koridoru ve yük asansöründen sağlanır. Yangın algılama ve söndürme sistemine yapılacak müdahaleler yönetimin teknik ekibiyle koordine edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Beylikd%C3%BCz%C3%BC",
+   "https://dergipark.org.tr/tr/download/article-file/2587741",
+   "https://www.timeout.com/istanbul/tr/etkinlikler/tueyap-uluslararasi-fuar-ve-kongre-merkezi"
+  ]
+ },
+ "tuzla": {
+  "bolge": [
+   "Tuzla, İstanbul'un Anadolu yakasında, Pendik'e komşu ve Kocaeli sınırında, Marmara kıyısındaki bir burun üzerinde kuruludur. 1980'lerin sonundan itibaren gemi inşa sanayisi balıkçılığın önüne geçmiş, tersaneler bugün de faal kalmıştır. İlçede birden fazla organize sanayi bölgesi vardır. Sabancı, Piri Reis ve Okan üniversiteleri, İTÜ Denizcilik Fakültesi ve Deniz Harp Okulu burada bulunur. Sahil kesimi balık restoranlarıyla tanınır; marina çevresinde alışveriş ve eğlence alanları gelişmiştir.",
+   "Sanayi, eğitim ve kıyı kullanımlarının yan yana olması farklı proje tipleri doğurur: fabrika yönetim binaları, yerleşke yapıları, marina çevresindeki restoranlar ve iş otelleri. Sabiha Gökçen Havalimanı komşu Pendik ilçesindedir. Kıyıda tuzlu hava ve rüzgâr, sanayi bölgelerinde ise ağır taşıt trafiği ve vardiya saatleri planlamayı etkiler. Organize sanayi bölgelerinde yapı ve kullanım izinleri bölge yönetimleri üzerinden yürüyebilir; yetkili idare proje başında teyit edilmelidir. İstanbul Park yarış pisti de ilçe sınırlarındadır."
+  ],
+  "notlar": {
+   "architecture": "Tuzla'daki fabrika ve tersanelerde idari bina, yemekhane, misafir karşılama ve toplantı alanlarının yenilenmesi üretim durmadan yapılmak zorundadır. İş güvenliği kuralları, tesise giriş izinleri ve vardiya düzeni şantiye programının çerçevesini çizer; yükleniciden ek eğitim ve belge istenebilir. Malzeme seçiminde yoğun kullanım, toz ve nem dikkate alınır. Üniversite yerleşkelerinde ise uygulamalar akademik takvime göre, çoğunlukla yaz dönemine ve ara tatillere yerleştirilir.",
+   "hospitality": "İlçedeki oteller sanayi ziyaretçisi, tersane müşterileri, üniversite konukları ve havalimanı yolcusundan oluşan karma bir talebe hizmet eder; sezon etkisi zayıftır, hafta içi yoğunluk belirgindir. Uzun süreli proje ekiplerini ağırlayan tesislerde çalışma masası, çamaşır ve depolama imkânı sunan oda düzeni öne çıkar. Sahildeki restoran ve kafelerde yaz terasları gelirin önemli parçasıdır; bu alanların yenilenmesi ilkbahar başına, iç salonlarınki kış ortasına planlanabilir.",
+   "timber": "Marina ve sahil bandındaki restoran terasları, iskeleler ve gezinti yolları sürekli tuzlu hava ve su serpintisi altındadır. Dış mekân ahşabında dayanıklı sert ağaç, paslanmaz bağlantı elemanı ve kaymaz yüzey profili önerilir; alt konstrüksiyon su tutmayacak biçimde havalandırılmalıdır. Tekne trafiğinin oluşturduğu dalga, iskele taşıyıcılarında düzenli kontrol gerektirir. Kıyı çizgisine yakın uygulamalar kıyı mevzuatına ve işletme iznine tabi olabilir; proje başında ilgili idareden teyit edilmelidir."
+  },
+  "sss": [
+   [
+    "Tuzla'da organize sanayi bölgesindeki bir fabrikanın idari katı üretim sürerken yenilenebilir mi?",
+    "Evet, ancak planlama üretim vardiyalarına ve tesisin iş güvenliği kurallarına göre yapılır. Şantiye alanı üretimden ayrılır, toz ve gürültü kontrolü sağlanır, malzeme girişi için tesisin belirlediği kapı ve saatler kullanılır. Yapısal değişiklik içeren işlerde bölge yönetiminden izin gerekebilir; kapsam önceden teyit edilmelidir."
+   ],
+   [
+    "Tuzla sahilindeki bir restoran terasında ahşap kullanmak doğru mu?",
+    "Doğru tür ve detayla kullanıldığında ahşap, kıyı koşullarında uzun yıllar hizmet verir. Tuzlu havaya dayanıklı sert ağaçlar, paslanmaz vidalar ve suyun birikmediği aralıklı döşeme tercih edilmelidir. Yılda en az bir kez temizlik ve yüzey bakımı yapılması, rengin ve yüzey kalitesinin korunmasını sağlar."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Tuzla,_Istanbul",
+   "https://www.posta.com.tr/ekonomi/istanbulun-cekim-merkezi-2665496",
+   "https://en.wikipedia.org/wiki/Pendik"
+  ]
+ },
+ "pendik": {
+  "bolge": [
+   "Pendik, Kartal ile Tuzla arasında, Marmara kıyısındaki geniş bir Anadolu yakası ilçesidir. Sabiha Gökçen Havalimanı ilçe sınırları içindedir. Pendik istasyonu hem Marmaray banliyö trenlerine hem de 2014'ten beri Ankara yönüne çalışan yüksek hızlı trenlere hizmet verir; M4 metro hattı da ilçeye uzatılmıştır. Sahilden Yalova'ya hızlı deniz seferleri yapılır. 1990'lardan itibaren Pendik, Tuzla ve Gebze hattında sanayi gelişmiş; iç kesimdeki Kurtköy ilçenin büyüyen mahallelerinden biri olmuştur.",
+   "İlçe, kıyıdaki eski merkez ile iç kesimdeki havalimanı çevresi arasında iki farklı karaktere sahiptir. Sahilde çarşı, marina ve kıyı yolu boyunca yeme-içme mekânları; havalimanı tarafında oteller, ofisler ve yeni konut projeleri öne çıkar. Sahil yolu hızlı olmakla birlikte toplu taşıma seçenekleri sınırlıdır. Havalimanı çevresindeki parsellerde yapı yüksekliği ve cephe aydınlatması gibi konular havacılık kısıtlarına tabi olabilir; proje başında ilgili idareden teyit edilmelidir."
+  ],
+  "notlar": {
+   "architecture": "Havalimanı çevresindeki ofis ve karma kullanımlı binalarda yenileme, lojistik ve havacılıkla ilişkili şirketlerin ihtiyaçlarına göre biçimlenebilir: operasyon merkezi, eğitim salonu ve vardiyalı çalışan ekipler için dinlenme alanları sık istenen işlevlerdir. Uçuş hattına yakın yapılarda cam ve cephe ses yalıtımı iç mekân konforunun ön koşuludur. Sahildeki çarşıda ise dar cepheli dükkânlarda restoran ve mağaza yenilemeleri küçük ekiplerle ve kısa kapanışlarla yürütülür.",
+   "hospitality": "Havalimanı yakınındaki otellerde konaklama süresi kısadır; misafir gece geç saatte gelir, sabah erken ayrılır. Bu nedenle oda ses yalıtımı, karartma, hızlı giriş çıkışa uygun lobi düzeni ve günün her saatinde çalışan yeme-içme alanı önceliklidir. Yüksek oda devir hızı yüzeyleri çabuk yıpratır; dayanıklı zemin, darbeye dirençli duvar kaplaması ve kolay değişen mobilya parçaları bakım yükünü düşürür. Çalışmalar kat bazında, talebin azaldığı dönemlere yerleştirilir."
+  },
+  "sss": [
+   [
+    "Sabiha Gökçen Havalimanı yakınındaki bir otelde ses yalıtımı yenileme kapsamına alınmalı mı?",
+    "Uçuş hattına ve ana yollara yakın tesislerde ses, misafir memnuniyetini en çok etkileyen konulardandır. Oda yenilemesi sırasında doğrama, cam ve oda ile koridor arasındaki duvarların yalıtımının birlikte ele alınması önerilir. Mevcut durumun ölçümle belirlenmesi, hangi katmanda iyileştirme gerektiğini netleştirir."
+   ],
+   [
+    "Pendik'e yüksek hızlı trenle gelen iş misafirleri için otellerde ne değişir?",
+    "Pendik istasyonu Ankara yönüne yüksek hızlı tren seferlerine hizmet verir. İstasyona yakın tesislerde günübirlik toplantı için gelen misafirler de ağırlanabilir; küçük toplantı odaları, gündüz kullanımına uygun lobi ve bagaj emanet alanı işe yarar. Bu tür eklemeler çoğunlukla mevcut zemin kat düzeninin yeniden kurgulanmasıyla çözülür."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Pendik",
+   "https://www.navily.com/port/marinturk-istanbul-city-port/1612"
+  ]
+ },
+ "cekmekoy": {
+  "bolge": [
+   "Çekmeköy, 2008'de Ümraniye'den ayrılarak kurulmuş; Çekmeköy, Taşdelen, Alemdağ ve Ömerli beldelerini bir araya getirmiştir. 2013'te kırsal kesimdeki köyler mahalleye dönüşmüştür. İlçede Alemdağ, Taşlıtepe ve Taşdelen ormanları bulunur; yerleşim, ağaç dokusu içine yayılan az katlı siteler, villalar ve bahçeli evler ağırlıklıdır. Özyeğin Üniversitesi ilçe sınırlarındadır. Üsküdar'dan gelen sürücüsüz M5 metro hattı 2018'de Çekmeköy'e ulaşmış, sonrasında Sultanbeyli yönüne uzatılmıştır.",
+   "Geçmişte ilçedeki bazı mahallelerin imar planları, su toplama alanlarındaki yoğunluk gerekçesiyle yargı kararıyla iptal edilmiştir. Bu nedenle ek yapı, kapalı alan artışı veya bahçede sert zemin oranını değiştiren işler öncesinde imar durumu ilgili idareden teyit edilmelidir. Şile Otoyolu ilçeyi kent merkezine bağlar. Orman içi ve orman kenarı parsellerde gölge, yaprak dökümü ve nem, dış mekân malzemelerinin bakım sıklığını belirler; şantiye girişinde ağaçların korunması da ayrıca planlanmalıdır."
+  ],
+  "notlar": {
+   "architecture": "Çekmeköy'deki villalarda ve az katlı sitelerde yenileme talepleri çoğunlukla yaşam alanının bahçeyle bütünleştirilmesi, mutfak ve banyoların yenilenmesi, bodrum katların kullanılır hale getirilmesi yönündedir. Site yönetim planları cephe rengi, doğrama ve eklenti konusunda bağlayıcı olabilir; kış bahçesi veya kapalı teras gibi alan artışları ruhsata tabi olabilir. Ana caddelerdeki ticaret birimlerinde ise mahalle ölçeğinde restoran, klinik ve ofis düzenlemeleri öne çıkar.",
+   "hospitality": "İlçede konaklama büyük otellerden çok, yeşil doku içindeki küçük tesisler, etkinlik ve davet mekânları ile üniversite çevresindeki işletmeler üzerinden gelişir. Doğa içindeki mekânlarda bahçe, teras ve yarı açık alanlar ana kullanım alanıdır; kapalı salonların bu alanlarla görsel ve işlevsel bağı tasarımın merkezindedir. Hafta sonu yoğunluğu belirgin olduğundan yenileme işleri hafta içi günlere, büyük dış mekân işleri ise davet sezonu dışına yerleştirilir.",
+   "timber": "Orman içi ve orman kenarı parsellerde ahşap deck, pergola ve cephe kaplaması uzun süre gölgede ve nemde kalır; yosun ve mantar oluşumuna karşı havalandırmalı alt konstrüksiyon, zeminden yükseltilmiş taşıyıcılar ve yaprak birikimini önleyen aralıklar gerekir. Pergola ve çardaklarda kar ve dal yükü hesaba katılmalıdır. Yüzey koruyucunun yılda bir yenilenmesi önerilir. Orman sınırına yakın yapılarda eklenti niteliğindeki ahşap yapılar izne tabi olabilir."
+  },
+  "sss": [
+   [
+    "Çekmeköy'de villaya kış bahçesi veya kapalı teras eklemek izne tabi mi?",
+    "Kapalı alan artışı sayılan eklentiler genellikle ruhsat gerektirir. Çekmeköy'de yapılaşma koşulları mahalleden mahalleye değişebilir; geçmişte bazı imar planları su toplama alanları gerekçesiyle iptal edilmiştir. Site yönetim planı da kısıt getirebilir. İşe başlamadan önce imar durumu belediyeden, ortak alan kuralları site yönetiminden teyit edilmelidir."
+   ],
+   [
+    "Orman içindeki bir bahçede ahşap deck ne sıklıkla bakım ister?",
+    "Gölgeli ve nemli ortamda ahşap yüzeyler güneşli alanlara göre daha çabuk kirlenir ve yosun tutar. Yılda en az bir kez yıkama ve koruyucu uygulaması, sonbaharda ise dökülen yaprakların düzenli temizlenmesi önerilir. Deck altında hava akışının sağlanması bakım aralığını belirgin biçimde uzatır."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/%C3%87ekmek%C3%B6y",
+   "https://en.wikipedia.org/wiki/M5_(Istanbul_Metro)",
+   "https://www.ekonomist.com.tr/makale/imar-sorunu-asildi-cekmekoy-hizlandi-31542"
+  ]
+ },
+ "kagithane": {
+  "bolge": [
+   "Kağıthane, Haliç'e dökülen Kağıthane ve Alibeyköy dereleri boyunca uzanır. On yedinci ve on sekizinci yüzyıllarda, özellikle Lale Devri'nde Sadabad mesire alanı olarak ün kazanmış; Cumhuriyet'ten sonra Haliç'in kuzeyi fabrikaların toplandığı bir sanayi bölgesine dönüşmüştür. 1950'lerden itibaren göçle oluşan gecekondu mahalleleri zamanla apartmanlara dönüşmüştür. Son dönemde Cendere Yolu üzerindeki fabrika alanlarında konut ve ofis projeleri yükselmiş, Seyrantepe ofis yatırımlarının yöneldiği bir bölge olmuştur.",
+   "İlçede iki farklı yapı dokusu iç içedir: vadi tabanında ve ana akslarda yeni ofis blokları ile karma kullanımlı projeler; yamaçlarda ise dar sokaklı, bitişik nizam apartman mahalleleri. M7 metro hattı Kağıthane ve Çağlayan'dan geçer; M11 hattı Kağıthane'yi İstanbul Havalimanı yönüne bağlar. Yeni binalarda yönetim şartnameleri, eski mahallelerde ise sokak genişliği ve otopark eksikliği şantiye planlamasını belirler. Dere yatağına yakın parsellerde bodrum katlarda nem ve su yalıtımı ayrıca değerlendirilmelidir."
+  ],
+  "notlar": {
+   "architecture": "Cendere ve Seyrantepe'deki yeni ofis bloklarında katlar çoğunlukla kaba yapı ya da yarı donatılı teslim edilir; iş, bölme sistemleri, asma tavan, aydınlatma ve mobilyanın sıfırdan kurulması anlamına gelir. Komşu iş bölgelerinden taşınan şirketler için taşınma tarihi kritik olduğundan ön üretim ve paralel imalat öne çıkar. Eski sanayi yapılarından dönüştürülen mekânlarda yüksek tavan ve geniş açıklıklar korunur; akustik ve iklimlendirme bu hacimlere göre ayrıca çözülür.",
+   "hospitality": "Kağıthane'deki oteller, komşu iş bölgelerine ve metro bağlantılarına yakınlığıyla iş misafirine hitap eder. Yeni yapılmış tesislerde ilk yenileme döngüsü genellikle yüzeyler, tekstil ve hareketli mobilya üzerinden yürür; yapısal müdahale gerekmez. Karma kullanımlı projelerde ortak otopark ve servis girişleri paylaşıldığından sevkiyat saatleri bina yönetimiyle birlikte belirlenir. Doluluk hafta içi yoğunlaştığından oda bloklarının hafta sonu devreden çıkarılıp yeniden açılması planlamayı kolaylaştırır."
+  },
+  "sss": [
+   [
+    "Kağıthane'de eski bir fabrika binası ofise dönüştürülürken nelere dikkat edilir?",
+    "Sanayi yapılarında taşıyıcı sistemin mevcut durumu, döşeme yükleri ve yangın güvenliği ilk incelenecek konulardır. Kullanım amacının değişmesi ruhsat ve iskân işlemleri gerektirebilir; kapsam belediyeden teyit edilmelidir. Tasarımda yüksek tavan ve geniş açıklık avantajı korunurken akustik, ısıtma, soğutma ve gün ışığı kontrolü ayrıca çözülmelidir."
+   ],
+   [
+    "Kağıthane'nin eski mahallelerindeki bir dükkâna malzeme sevkiyatı nasıl yapılır?",
+    "Yamaçlardaki mahallelerde sokaklar dar, otopark sınırlıdır; büyük araçların yanaşması çoğu zaman mümkün olmaz. Sevkiyat küçük araçlarla ve trafiğin sakin olduğu saatlerde planlanır. Mobilya ve sabit elemanların parçalı üretilip yerinde birleştirilmesi, hem taşımayı hem montajı kolaylaştırır."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Ka%C4%9F%C4%B1thane",
+   "https://www.ekonomist.com.tr/makale/fabrikadan-donusumle-levente-rakip-oluyor-157"
+  ]
+ },
+ "cesme": {
+  "bolge": [
+   "Çeşme, İzmir'in batı ucunda, Sakız Adası'nın karşısındadır; İzmir'e altı şeritli otoyolla bağlanır. İlçe merkezine Çeşme Kalesi hâkimdir; kalenin güneyindeki 1528 tarihli kervansaray bugün otel olarak işletilir, arka sokaklarda eski Osmanlı evleri ve Sakız tipi konutlar görülür. Ilıca'da sıcak su kaynakları deniz kıyısında çıkar; Şifne'de kaplıca ve çamur banyosu vardır. İlçede yat limanları, Sakız'a ve İtalya'ya çalışan feribot iskelesi ile kıyı boyunca sıralanan plaj ve koylar bulunur.",
+   "İklim, sıcak ve kurak yazlar ile ılık ve yağışlı kışlarla tipik Akdeniz karakterindedir. Rüzgâr koşulları Ilıca ve Alaçatı'yı rüzgâr sörfü, Pırlanta plajını uçurtma sörfü için tercih edilen noktalar yapmıştır; aynı rüzgâr dış mekân yapılarında yük ve yıpranma anlamına gelir. Çeşme Kalesi, 2020'de UNESCO Dünya Mirası Geçici Listesi'ne giren Ceneviz ticaret yolu kaleleri dosyasında yer alır. Kale çevresindeki tarihi dokuda yapılacak müdahaleler koruma kurulu iznine tabi olabilir; ilgili idareden teyit edilmelidir."
+  ],
+  "notlar": {
+   "hospitality": "Ilıca'daki termal tesislerde kaplıca suyu ve buharı, ıslak alanlarda metal aksamı, derzleri ve ahşap yüzeyleri hızla etkiler; malzeme seçimi mineral içeriğine ve sıcaklığa dayanıma göre yapılmalıdır. Kür ve spa bölümleri yaz dışında da misafir çektiğinden bu alanların yenilenmesi oda bloklarından bağımsız, ayrı bir etap olarak planlanır. Merkezdeki kale çevresi otellerinde ise tarihi yapı kısıtları ve dar sokaklar belirleyicidir; sevkiyat sezon dışında dahi küçük araçlarla yapılır.",
+   "timber": "Çeşme kıyısındaki plaj tesislerinde ve yat limanlarında iskele, platform ve deckler hem tuzlu suya hem kuvvetli güneşe maruz kalır; yazın yüzey sıcaklığı, kışın yağış ahşabı sürekli çalıştırır. Dar ve kalın kesitli deck tahtaları, paslanmaz vidalı bağlantı ve genleşmeye izin veren derzler çatlamayı sınırlar. Sezon öncesi bakım için tesisin açılışından birkaç hafta önce kuru hava penceresi ayrılmalı, rüzgârlı günlerde yüzey koruyucu uygulanmamalıdır."
+  },
+  "sss": [
+   [
+    "Çeşme'de otel yenilemesi için hangi aylar tercih edilir?",
+    "Yaz sezonuna bağlı tesislerde çalışmalar genellikle sonbahar kapanışından ilkbahar açılışına kadar olan döneme yerleştirilir. Kışın yağış ve rüzgâr dış mekân işlerini kesintiye uğratabileceğinden cephe ve teras işleri sonbahara, iç mekân işleri kış aylarına planlanır. Termal bölümü yıl boyu açık tesislerde etaplama ayrıca yapılır."
+   ],
+   [
+    "Ilıca'daki termal otellerde ıslak alan malzemesi nasıl seçilir?",
+    "Ilıca'da sıcak su kaynakları deniz kıyısında çıkar ve kaplıca suyu mineral içerir. Bu suyla temas eden havuz, hamam ve kür bölümlerinde korozyona dayanıklı metal aksam, uygun derz dolgusu ve neme dirençli kaplamalar kullanılmalıdır. Malzeme kararından önce suyun analiz değerlerinin tesisten alınması ve üretici önerileriyle karşılaştırılması önerilir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/%C3%87e%C5%9Fme",
+   "https://izmir.ktb.gov.tr/EN-110152/cesme.html",
+   "https://izmir.ktb.gov.tr/EN-348268/hot-springs.html",
+   "https://izmir.ktb.gov.tr/EN-240349/izmir-on-world-heritage-list.html"
+  ]
+ },
+ "alacati": {
+  "bolge": [
+   "Alaçatı, 2013'teki düzenlemeye kadar belde, bugün Çeşme'ye bağlı bir mahalledir. Yerleşimi on yedinci yüzyılda Rumlar kurmuş; 1923 nüfus mübadelesinden sonra Girit, Trakya, Makedonya ve Onikiadalar'dan gelen Müslümanlar boşalan evlere yerleşmiştir. Taş evler, dar sokaklar ve yel değirmenleri dokunun ana öğeleridir. Rum evlerini ayırt eden kapalı çıkma, yani cumba, geleneksel olarak leylak ya da uçuk mavi boyanır. Merkezdeki evlerde bugün butik oteller ve sokağa masa atan restoranlar hizmet verir.",
+   "Yerleşim 2005'te sit alanı ilan edilmiştir; Köyiçi olarak anılan tarihi çekirdek kentsel sit statüsündedir ve müdahaleler koruma kurulu ile KUDEB denetiminde yürür. 2026'da İzmir Planlama Ajansı ile Çeşme Vizyon Ofisi, kontrolsüz müdahaleleri ve görsel kirliliği azaltmak amacıyla Alaçatı Kentsel Sit Alanı Tasarım Rehberi'ni hazırlamıştır. Güneydeki sığ koy bilinen bir rüzgâr sörfü noktasıdır; yat limanı ve Port Alaçatı yerleşimi de bu kıyıdadır. Her nisan düzenlenen Ot Festivali sezonu erken başlatır."
+  ],
+  "notlar": {
+   "hospitality": "Taş evden dönüşen otellerde oda sayısı az, her oda farklı ölçüdedir; mobilya yerinde ölçüyle üretilir ve merdiven boşluğundan geçecek parçalara bölünür. Kalın duvarlara tesisat gömmek yerine yüzeyden ya da döşeme içinden geçiş tercih edilir. Avlu, kahvaltı ve akşam servisinin yapıldığı ana mekândır; döşemesi, gölgeliği ve aydınlatması odalar kadar özen ister. Nisandaki festival nedeniyle sezon erken açıldığından işlerin mart sonunda tamamlanacak biçimde programlanması önerilir.",
+   "timber": "Alaçatı evlerinde cumba, kepenk, kapı ve saçak altı ahşaptır ve cephenin karakterini belirler. Onarımda mevcut profilin ve oranların korunması, boya renginin yöredeki geleneksel tonlara ve tasarım rehberine uygun seçilmesi beklenir; değişiklikler kurul iznine tabi olabilir. Avlu ve teraslardaki pergolalar sürekli rüzgâr altında çalışır: taş duvara ankraj yapılırken özgün örgüye zarar verilmemeli, yük mümkünse bağımsız ayaklarla zemine aktarılmalıdır. Tuzlu rüzgâr nedeniyle paslanmaz bağlantı elemanı kullanılmalıdır."
+  },
+  "sss": [
+   [
+    "Alaçatı'da taş evin cephesinde, tabelasında veya tentesinde değişiklik yapılabilir mi?",
+    "Tarihi çekirdek kentsel sit alanıdır; cephe, doğrama, tabela ve tente gibi dış görünüşü etkileyen müdahaleler koruma kurulu ve KUDEB denetimine tabidir. 2026'da hazırlanan Alaçatı Kentsel Sit Alanı Tasarım Rehberi bu konularda yol gösterir. Hangi işin hangi izne bağlı olduğu proje başında ilgili idareden teyit edilmelidir."
+   ],
+   [
+    "Alaçatı'daki butik otellerde yenileme takvimi neden erken bitirilmelidir?",
+    "Her yıl nisan ayında düzenlenen Ot Festivali ile birlikte ziyaretçi hareketi yaz beklenmeden başlar. Dar sokaklarda sevkiyat ve moloz taşıma yavaş ilerlediğinden işlerin kasım ile mart arasına yayılması, dış cephe ve avlu işlerinin yağışsız haftalara denk getirilmesi önerilir. Sokakta iskele kurulumu için belediyeden izin gerekebilir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Ala%C3%A7at%C4%B1",
+   "https://www.yeniasir.com.tr/izmir/2026/05/29/alacatiya-tabela-ve-tente-standarti",
+   "https://izmir.ktb.gov.tr/EN-110152/cesme.html"
+  ]
+ },
+ "urla": {
+  "bolge": [
+   "Urla ilçe merkezi, İzmir Körfezi'ne doğru kuzeye uzanan küçük bir yarımadanın kıstağında kuruludur; altı şeritli otoyol İzmir ve Çeşme'ye erişimi kolaylaştırır. Kıyı boyunca sezonluk konutlar yoğundur. İskele'de antik Klazomenai kalıntıları ve karşısında Karantina Adası yer alır; İzmir Yüksek Teknoloji Enstitüsü ilçededir. Tarihi merkezdeki Sanat Sokağı, on dokuzuncu yüzyılda Rumların konut ve işyeri olarak kullandığı bitişik nizam evlerden oluşur. Enginar festivali, bağbozumu şenliği ve bağ rotası gastronomi ziyaretlerini besler.",
+   "Sanat Sokağı'nın bulunduğu doku, tescilli sivil mimarlık örnekleri nedeniyle sit alanıdır ve Urla Koruma Amaçlı İmar Planı kapsamındadır. Buradaki yapıların bir bölümünde yığma taş ile ahşap karkas birlikte kullanılmıştır; avlulu ve bahçeli kâgir tipler de görülür. İskele çevresindeki arkeolojik alanlar ile kırsaldaki bağ ve zeytinlik arazilerde yapılaşma ayrıca sınırlanmış olabilir. Parselin statüsü proje başında ilgili idareden teyit edilmelidir. Hafta sonu ziyaretçi trafiği merkezde sevkiyatı güçleştirir."
+  ],
+  "notlar": {
+   "hospitality": "Urla'da konaklama, bağ ve zeytinlik içindeki az odalı tesisler, tarihi merkezdeki ev otelleri ve kıyıdaki küçük işletmeler üzerinden gelişir; restoran çoğu zaman konaklama kadar belirleyici bir kalemdir. Bağ içindeki tesislerde mutfak, ürün sergileme alanı ve açık hava sofraları bütün olarak tasarlanır. Hafta sonu ve hasat dönemi yoğunluğu nedeniyle işler hafta içine ve kış ortasına yerleştirilir. Kırsal parsellerde ek yapı ve kullanım değişikliği izne tabi olabilir; önceden teyit edilmelidir.",
+   "timber": "Bağ ve zeytinlik içindeki mekânlarda ahşap pergola, sundurma ve deck, uzun açık hava sofraları için gölge ve zemin sağlar. Yarımadanın açık arazisinde rüzgâr belirgindir; hafif örtülü pergolalarda kaldırma kuvvetine karşı ankraj ve çapraz bağlantı hesaplanmalıdır. Yaz güneşi yüzeyleri hızla ağartır, bu nedenle koruyucunun sezon başında yenilenmesi önerilir. Tarihi merkezdeki evlerde ahşap karkas ve doğrama onarımı özgün kesitlere bağlı kalmalıdır.",
+   "architecture": "Sanat Sokağı ve çevresindeki bitişik nizam evlerde atölye, galeri ve restoran düzenlemeleri dar cepheli, derin planlı mekânlarda yapılır; arka avlu çoğu zaman oturma alanı olarak değerlendirilir. Yığma taş duvarlarda büyük açıklık açmak yerine mevcut boşluklar kullanılır, mutfak havalandırması avlu tarafından çözülür. Cephe, doğrama ve tabela değişiklikleri koruma amaçlı imar planı hükümlerine ve kurul iznine bağlı olabilir; kapsam önceden teyit edilmelidir."
+  },
+  "sss": [
+   [
+    "Urla Sanat Sokağı'ndaki bir evde restoran veya atölye açmak için nelere dikkat edilmeli?",
+    "Sokak, tescilli sivil mimarlık örnekleri barındıran bir sit alanıdır ve koruma amaçlı imar planı kapsamındadır. Cephe, doğrama ve taşıyıcıya dokunan işler kurul iznine tabi olabilir. Yapıların bir kısmı yığma taş ve ahşap karkas olduğundan mutfak yükü, baca ve ıslak hacim yerleşimi yapısal değerlendirmeyle birlikte planlanmalıdır."
+   ],
+   [
+    "Urla'da bağ içindeki bir tesise yeni yapı eklenebilir mi?",
+    "Bu, parselin imar ve arazi statüsüne bağlıdır. Tarım arazilerinde, zeytinliklerde ve koruma statüsündeki alanlarda yapılaşma sıkı kurallara tabi olabilir. Mevcut yapıların iç mekân yenilemesi genellikle daha esnek ilerler; yeni yapı, eklenti veya kullanım değişikliği için ise proje başında belediye ve ilgili idarelerden teyit alınmalıdır."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Urla,_%C4%B0zmir",
+   "https://dergipark.org.tr/tr/download/article-file/2518197",
+   "https://goturkiye.com/vineyards/urla-vineyard-route"
+  ]
+ },
+ "seferihisar": {
+  "bolge": [
+   "Seferihisar, İzmir merkezine yaklaşık kırk beş kilometre uzaklıkta, 2009'da Cittaslow ağına katılarak Türkiye'nin ilk sakin şehri olmuş bir ilçedir. Sığacık, ilçe merkezine birkaç kilometre mesafede küçük bir liman yerleşimidir; 1522 tarihli Osmanlı kalesinin surları içinde pansiyonlar hizmet verir. Limanı yeniden düzenlenerek 2010'da Teos Marina adıyla açılmıştır. Antik Teos kenti Sığacık yakınındadır. Mandalina üretimi ilçe tarımının öne çıkan koludur; kasım ayında zeytin ve mandalina şenliği yapılır.",
+   "Sakin şehir yaklaşımı yerel üretimi, küçük ölçeği ve yerel kimliği öne çıkarır; ilçedeki üretici pazarı bu anlayışın görünür örneğidir. Sığacık'ta kale ve surlar kültür varlığı olduğundan bitişiğindeki yapılarda müdahale koruma kurulu iznine tabi olabilir; proje başında ilgili idareden teyit edilmelidir. İlçede Cumalı ve Karakoç gibi kaplıcalar bulunur. Doğanbey çevresi bir başka kıyı yerleşimidir. Marina sayesinde Sığacık'ta tekne hareketi yaz ayları dışında da sürer."
+  ],
+  "notlar": {
+   "hospitality": "Sığacık kale içindeki pansiyon ve ev otelleri küçük ölçekli yapılardır; sur duvarına yaslanan evlerde taşıyıcıya ve dış görünüşe dokunmayan, mobilya ve yüzey ağırlıklı yenileme en güvenli yoldur. Sakin şehir kimliği gösterişli tabelalar ve iddialı cepheler yerine yerel malzeme, sade renkler ve el işçiliğiyle uyumlu tasarımı destekler. Hafta sonları ve yaz akşamları kale içi yoğunlaşır; sevkiyat ve gürültülü işler hafta içine ve sabah saatlerine alınmalıdır.",
+   "timber": "Marina çevresindeki restoran ve kafelerde deck ve iskele elemanları tuzlu suya ve tekne trafiğine maruzdur; kaymaz yüzey, paslanmaz bağlantı ve kolay değiştirilebilir modüler döşeme önerilir. Kale içi evlerde ahşap kepenk, kapı ve korkuluklar cephenin ölçeğini belirler; onarımda mevcut kesitler ve sade detaylar korunmalıdır. Mandalina bahçeleri içindeki kırsal tesislerde pergola ve çardaklar yaz gölgesi sağlar; sulama suyunun ahşap ayaklara sürekli temas etmemesi için ayak detayı zeminden yükseltilmelidir."
+  },
+  "sss": [
+   [
+    "Seferihisar'ın sakin şehir olması yapı ve tasarım kararlarını bağlar mı?",
+    "Cittaslow üyeliği, yerel kimliği ve yaşam kalitesini korumaya dönük bir yaklaşımdır; ilçe 2009'dan beri ağın üyesidir. Tabela, cephe ve dış mekân düzeni konusunda belediyenin bu yaklaşımla uyumlu kuralları olabilir. Geçerli düzenlemeler proje başında Seferihisar Belediyesi'nden teyit edilmelidir."
+   ],
+   [
+    "Sığacık kale içindeki bir evde tadilat yaparken sur duvarına müdahale edilebilir mi?",
+    "Sığacık Kalesi on altıncı yüzyıla ait bir Osmanlı yapısıdır. Sura yaslanan evlerde surun kendisine ankraj, delme veya sıva gibi müdahaleler koruma kurulu iznine tabi olabilir ve mümkün olduğunca kaçınılmalıdır. İç mekân yenilemesi bağımsız taşıyıcılarla ve sökülebilir detaylarla çözülmeli, kapsam ilgili idareden teyit edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Seferihisar",
+   "https://en.wikipedia.org/wiki/S%C4%B1%C4%9Fac%C4%B1k",
+   "https://www.dailysabah.com/life/2019/10/25/slow-cities-of-turkey-seferihisar/amp",
+   "https://izmir.ktb.gov.tr/EN-348268/hot-springs.html"
+  ]
+ },
+ "foca": {
+  "bolge": [
+   "Foça, İzmir merkezinin yaklaşık yetmiş kilometre kuzeybatısında, batıda İzmir Körfezi ile kuzeyde Çandarlı Körfezi arasındadır. Antik Phokaia'nın yerinde kurulu ilçe merkezi yerelde Eski Foça olarak anılır; Yeni Foça yirmi kilometre kadar uzaktaki ayrı bir yerleşimdir. Küçükdeniz koyundaki kale, Ceneviz ticaret yolu kaleleri dosyasıyla UNESCO Geçici Listesi'ndedir. Kıyı açığında Orak, İncir ve Fener gibi adalar vardır; Siren Kayalıkları Orak Adası'nın batı kıyısındadır. İlçede deniz kuvvetlerine ait birlikler de konuşludur.",
+   "Foça, 1990'da Bakanlar Kurulu kararıyla Özel Çevre Koruma Bölgesi ilan edilmiştir; gerekçe, kıyıların nesli tehlikedeki Akdeniz fokunun yaşam alanı olmasıdır. İlçede ilk sit kararları 1977'de alınmış, sınırlar sonradan birçok kez değişmiştir. Birçok kesimde yeni yapılaşmaya izin verilmez; mevcut yapılardaki işler özel çevre koruma planları ve koruma kurulu kararları çerçevesinde değerlendirilir. Parselin hangi statüde kaldığı ve yetkili idare proje başında teyit edilmelidir. Nüfus yazın belirgin biçimde artar."
+  ],
+  "notlar": {
+   "hospitality": "Foça'da yeni yapı izni birçok kesimde verilmediğinden mevcut tesisin niteliğini yükseltmek yatırımın ana yoludur. Eski evlerde hizmet veren küçük konaklama işletmelerinde oda sayısı artırılamaz; banyo kalitesi, yatak konforu, ısı ve ses yalıtımı ile avlu ve teras kullanımı değer yaratır. Kıyıya yakın tesislerde dış aydınlatmanın sınırlı ve aşağı yönlü tutulması, koruma bölgesinin doğal yaşam hassasiyetiyle uyumlu bir tasarım kararıdır.",
+   "timber": "Eski Foça evlerinde ahşap; çıkma, kepenk, kapı ve saçak detaylarında görülür ve deniz kıyısındaki konum nedeniyle tuzlu neme açıktır. Onarımda sağlam elemanların yerinde korunması, değişen parçaların aynı kesitle yapılması ve cephe renginin mevcut dokuyla uyumu esastır. Kıyı bandındaki restoranlarda deck ve gölgelikler sökülebilir, zemine kalıcı iz bırakmayan detaylarla tasarlanmalıdır; kıyı ve koruma bölgesi kuralları nedeniyle kalıcı platformlar izne tabi olabilir."
+  },
+  "sss": [
+   [
+    "Foça'nın Özel Çevre Koruma Bölgesi olması otel yenilemesini engeller mi?",
+    "Koruma statüsü esas olarak yeni yapılaşmayı ve doğal alanlara müdahaleyi sınırlar; mevcut ve yasal yapılarda bakım, onarım ve iç mekân yenilemesi genellikle mümkündür. Cephe, eklenti ve dış mekân düzenlemeleri ise ilgili planlara ve kurul kararlarına tabi olabilir. Kapsam proje başında yetkili idareden teyit edilmelidir."
+   ],
+   [
+    "Foça'da yenileme çalışmaları hangi dönemde yapılmalıdır?",
+    "İlçe nüfusu yaz aylarında belirgin biçimde artar; sevkiyat ve gürültülü işler bu dönemde hem güçleşir hem çevreyi rahatsız eder. Çalışmaların sonbahar ile ilkbahar arasına yerleştirilmesi önerilir. Kış yağışları ve denizden gelen nem dikkate alınarak dış cephe ve ahşap işleri kuru haftalara denk getirilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Fo%C3%A7a",
+   "https://webdosya.csb.gov.tr/db/tabiat/icerikler/foca-20211124124436.pdf",
+   "https://belleten.gov.tr/tam-metin/321/tur",
+   "https://izmir.ktb.gov.tr/EN-240349/izmir-on-world-heritage-list.html"
+  ]
+ },
+ "karsiyaka": {
+  "bolge": [
+   "Karşıyaka, İzmir Körfezi'nin ucunda kuzey ve doğu kıyı boyunca uzanır; arkasında ormanlık Yamanlar Dağı yükselir. Çarşı, ilçenin ana ticaret caddesidir. Kent merkezine vapur seferleri on dokuzuncu yüzyıldan beri sürmektedir. Kıyı kesimi ilçenin daha varlıklı konut bölgesidir; Alliotti, Penetti, Van Der Zee ve Löhner gibi Levanten köşkleri bu geçmişin izleridir. Batıda Bostanlı ve Mavişehir, doğuda Alaybey'deki tersane ve sanayi alanı yer alır.",
+   "2017'de açılan tramvay Alaybey ile Flamingo ve Mavişehir ile Ataşehir arasında çalışır. Çarşı ve çevresinde bitişik nizam apartmanların zemin katları mağaza, kafe ve restoran olarak kullanılır; yaya yoğunluğu nedeniyle sevkiyat saatleri sınırlı olabilir. Körfez kıyısında nem ve tuzlu hava dış cephe elemanlarını etkiler. Tescilli köşklerde ve çevrelerinde yapılacak işler koruma kurulu iznine tabi olabilir; ilgili idareden teyit edilmelidir. Ticari hareket yıl boyu sürer, turizm sezonuna bağlı değildir."
+  ],
+  "notlar": {
+   "architecture": "Çarşı aksındaki mağaza ve kafeler, çoğu konut altı zemin katlarda, dar ve derin planlı mekânlardır. Gün ışığı yalnız ön cepheden girdiğinden aydınlatma tasarımı ve arka bölümün havalandırması belirleyicidir. Restoranlarda mutfak bacası üst kat konutlarıyla ortak şafttan ya da cepheden çözülmek zorunda kalabilir; kat maliklerinin onayı erken aşamada alınmalıdır. Mavişehir ve Bostanlı'daki yeni yapılarda ise ofis, klinik ve restoran yerleşimleri site ve bina yönetimi kurallarıyla yürür.",
+   "hospitality": "Karşıyaka'da konaklama şehir oteli ölçeğindedir; misafirler iş, sağlık ve aile ziyaretleri için gelir, sezon dalgalanması sınırlıdır. Asıl hareket yeme-içme tarafındadır: kıyı boyunca ve Bostanlı'da restoran, kafe ve pastaneler yoğun rekabet içinde sık yenilenir. Kıyı mekânlarında açık oturma alanları körfez rüzgârına ve neme dayanıklı mobilya ile donatılmalı, kış kullanımı için sökülebilir kapama ve ısıtma çözümleri belediye kurallarına uygun planlanmalıdır."
+  },
+  "sss": [
+   [
+    "Karşıyaka Çarşı'daki bir mağazanın tadilatında sevkiyat nasıl planlanır?",
+    "Çarşı yaya ağırlıklı bir ticaret caddesidir; araç girişi ve yükleme boşaltma belirli saatlerle sınırlı olabilir. Kesin saatler belediyeden teyit edilmelidir. Malzemenin ön üretimli gelmesi, molozun torbalanarak aynı gün uzaklaştırılması ve işin mağaza kapalıyken birkaç gecede tamamlanacak biçimde bölünmesi önerilir."
+   ],
+   [
+    "Karşıyaka'daki Levanten köşklerinde iç mekân düzenlemesi yapılabilir mi?",
+    "Bu köşklerin tescilli kültür varlığı olması muhtemeldir; tescilli yapılarda iç mekân dahil müdahaleler onaylı projeye ve koruma bölge kurulu kararına bağlı olabilir. Mobilya, aydınlatma ve sökülebilir bölme gibi yapıya zarar vermeyen düzenlemeler daha kolay kabul görür. Yapının tescil durumu ilgili idareden teyit edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Kar%C5%9F%C4%B1yaka",
+   "https://en.wikipedia.org/wiki/Tram_%C4%B0zmir"
+  ]
+ },
+ "konak": {
+  "bolge": [
+   "Konak, İzmir'in tarihi ve idari merkezidir. Konak Meydanı ile Agora arasındaki Kemeraltı, ticaret yapıları, tarihi camileri ve sinagoglarıyla yüzyıllardır süren bir çarşıdır; 1744 tarihli Kızlarağası Hanı bilinen yapılarındandır. Kuzeyde Alsancak, rıhtım boyunca uzanan kıyı aksı ve limanıyla öne çıkar. Kültürpark, İzmir Enternasyonal Fuarı'na ev sahipliği yapar. Güneyde Karataş, Göztepe ve Güzelyalı körfez boyunca sıralanan semtlerdir; Kadifekale kente tepeden bakar.",
+   "İzmir Tarihi Liman Kenti 2020'de UNESCO Dünya Mirası Geçici Listesi'ne alınmıştır. Kemeraltı için hazırlanan koruma amaçlı imar planı, İzmir 1 Numaralı Koruma Kurulu'nun onayından geçerek 2004'te yürürlüğe girmiştir; çarşıdaki müdahaleler plan ve kurul kararları çerçevesinde değerlendirilir, güncel hükümler ilgili idareden teyit edilmelidir. Çarşı sokakları dar ve yaya yoğundur. Konak tramvayı sahil bulvarı, Gazi Bulvarı ve Alsancak Garı üzerinden Halkapınar'a uzanır; Karşıyaka'ya vapur çalışır."
+  ],
+  "notlar": {
+   "architecture": "Kemeraltı'ndaki han odaları ve dükkânlar küçük, yığma duvarlı mekânlardır. Yenilemede tesisatın yüzeyden ve sökülebilir geçirilmesi, özgün taş ve tuğla yüzeylerin korunması, raf ve tezgâhların duvara yük bindirmeden kurulması tercih edilir. Alsancak'ta ise ofisler ve restoranlar hem eski apartmanlarda hem yeni iş binalarında yer alır; kıyı boyundaki mekânlarda teras düzeni ve tente kuralları için belediyeden bilgi alınmalıdır. Körfez nemi dış mekân mobilyası ve metal aksam seçimini etkiler.",
+   "hospitality": "Konak'taki oteller iş, fuar ve kültür ziyaretçisine yıl boyu hizmet eder; fuar ve kongre haftaları talebin yükseldiği dönemlerdir. Alsancak'taki şehir otellerinde kat bazlı etaplama ve gürültülü işlerin gündüz saatlerine toplanması yaygın yaklaşımdır. Kemeraltı çevresindeki tarihi yapılarda konaklamaya dönüşüm söz konusu olduğunda avlu, sofa ve özgün doğrama korunarak konfor artırılır; bu yapılarda asansör, ıslak hacim ve yangın kaçışı çözümleri kurul onayına bağlı olabilir."
+  },
+  "sss": [
+   [
+    "Kemeraltı'nda bir dükkân veya han odasında tadilat için izin gerekir mi?",
+    "Kemeraltı koruma amaçlı imar planı kapsamındadır ve çarşıda tescilli yapılar bulunur. Cephe, vitrin, tabela ve taşıyıcıya dokunan işler koruma kurulu iznine tabi olabilir. Basit onarım niteliğindeki işler için de bildirim gerekebilir; kapsam proje başında Konak Belediyesi ve ilgili kuruldan teyit edilmelidir."
+   ],
+   [
+    "İzmir Tarihi Liman Kenti'nin UNESCO Geçici Listesi'nde olması ne anlama gelir?",
+    "Alan 2020'de Dünya Mirası Geçici Listesi'ne alınmıştır; geçici liste, kalıcı listeye adaylık sürecinin ön aşamasıdır. Yapılardaki müdahaleler yürürlükteki koruma planı ve kurul kararlarına göre değerlendirilmeye devam eder. Adaylık süreci, tarihi dokuda özgünlüğü gözeten projelerin önemini artırır; güncel kurallar ilgili idareden teyit edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Konak,_%C4%B0zmir",
+   "https://izmir.ktb.gov.tr/EN-240349/izmir-on-world-heritage-list.html",
+   "https://dergipark.org.tr/tr/download/article-file/56785",
+   "https://en.wikipedia.org/wiki/Tram_%C4%B0zmir",
+   "https://en.wikipedia.org/wiki/Port_of_%C4%B0zmir"
+  ]
+ },
+ "bornova": {
+  "bolge": [
+   "Bornova, İzmir metrosunun doğu yönündeki ilçesidir. Ege Üniversitesi'nin ana yerleşkesi ve hastanesi ile Yaşar Üniversitesi buradadır; öğrenci ve sağlık ziyaretçisi yıl boyu hareket yaratır. Levanten ailelerin adlarıyla anılan Whittall, Giraud, Paterson, Edwards ve Belhomme gibi köşklerin çoğu onarılmış olup kamusal ya da özel kullanımdadır. İlçede büyük bir alışveriş merkezi ve mobilya mağazası, Altındağ'da ise İzmir'in şehirlerarası otobüs terminali bulunur.",
+   "İlçe ticari yapı açısından çeşitlidir: üniversite çevresinde kafe, restoran ve öğrenciye dönük işletmeler; ana caddelerde ofis ve klinikler; çeperde alışveriş ve terminal bağlantılı kullanımlar. Ova üzerinde, kıyıdan içeride kurulu olduğundan yaz aylarında iklimlendirme ve gölgeleme iç mekân konforunda belirleyicidir. Levanten köşkleri tescilli olabileceğinden bu yapılarda ve yakın çevrelerinde yapılacak işler koruma kurulu iznine tabi olabilir; ilgili idareden teyit edilmelidir. Yeşilova Höyüğü gibi arkeolojik alanlar da ilçededir."
+  ],
+  "notlar": {
+   "architecture": "Üniversite çevresindeki kafe ve restoranlar yoğun kullanım ve sık yenilenme döngüsüyle çalışır; akademik takvim işin zamanını belirler. Yaz tatili ve sömestr arası, kapanış gerektiren işler için en uygun dönemlerdir. Tasarımda dayanıklı zemin, kolay temizlenen yüzeyler, priz ve çalışma masası düzeni öne çıkar. Ana caddelerdeki ofis ve kliniklerde ise apartman katlarının ticari kullanıma uyarlanması söz konusudur: tesisat kapasitesi, erişilebilirlik ve bekleme alanı akustiği başlıca konulardır.",
+   "hospitality": "Bornova'da konaklama talebini üniversite etkinlikleri, hastane ziyaretleri, otobüs terminali ve çevredeki iş alanları besler; sezon etkisi zayıftır. Hastaneye yakın tesislerde refakatçiler için uzun konaklamaya uygun, sade ve bakımı kolay odalar aranır. Kongre ve mezuniyet dönemlerinde toplantı salonu ve restoran kapasitesi önem kazanır. Levanten köşklerinin etkinlik ve davet amacıyla kullanıldığı durumlarda iç mekân düzeni sökülebilir mobilya ve yapıya temas etmeyen aydınlatma ile kurulmalıdır."
+  },
+  "sss": [
+   [
+    "Bornova'da üniversite çevresindeki bir kafenin yenilenmesi için en uygun zaman nedir?",
+    "İşletmelerin müşteri yoğunluğu akademik takvimi izler. Kapanış gerektiren kapsamlı işler için yaz tatili, daha kısa işler için sömestr arası tercih edilir. Ön üretimli mobilya ve tezgâhların atölyede hazırlanması, şantiyede geçen süreyi dönem başlamadan tamamlanacak biçimde kısaltır."
+   ],
+   [
+    "Bornova'daki Levanten köşklerinde etkinlik mekânı düzenlemesi yapılabilir mi?",
+    "Köşklerin çoğu onarılmış olup kamusal veya özel kullanımdadır. Tescilli yapılarda kalıcı müdahaleler koruma kurulu iznine tabi olabilir. Etkinlik amaçlı düzenlemelerde duvar ve döşemeye sabitleme yapılmayan, sökülebilir mobilya, bağımsız aydınlatma ve geçici bölücüler tercih edilmeli; kapsam mülk sahibi kurum ve ilgili idareyle teyit edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Bornova",
+   "https://en.wikipedia.org/wiki/Ya%C5%9Far_University"
+  ]
+ },
+ "balcova": {
+  "bolge": [
+   "Balçova, İzmir iç körfezinin güney kıyısında, Çeşme yolu üzerinde, Konak'ın birkaç kilometre batısında yer alan küçük ve tümüyle kentleşmiş bir ilçedir. Antik çağdan beri bilinen ve Agamemnon adıyla anılan kükürtlü sıcak su kaynakları ilçenin kimliğini belirler; kaplıca tesisi bir otel çevresinde yıl boyu hizmet verir. İzmir Ekonomi Üniversitesi buradadır. Teleferik yakındaki tepeye çıkar; İnciraltı'nda deniz müzesi bulunur. İlçede alışveriş merkezleri de yer alır.",
+   "Jeotermal kaynak yalnız kaplıcada değil, Balçova ve komşu Narlıdere'de konutların ısıtılmasında da kullanılmaktadır. Bu durum iç mekân yenilemelerinde tesisat tarafına yansır: ısıtma devresine ve radyatör bağlantılarına müdahale sistem işletmecisinin kurallarına uygun yapılmalıdır. Kaplıca suyu ve buharı metal aksam ile derzlerde korozyonu hızlandırır. İlçe küçük olduğundan şantiye lojistiği kısa mesafelidir; ancak Çeşme yönüne giden yol üzerinde bulunması, yoğun saatlerde sevkiyat planlamasını etkileyebilir."
+  ],
+  "notlar": {
+   "hospitality": "Termal otelde ve kür bölümlerinde misafir profili, sağlık amacıyla gelen ve görece uzun kalan konuklardan oluşur; odalarda erişilebilirlik, tutunma barları, kaymaz zemin ve rahat oturma köşesi önceliklidir. Kür bölümü, havuz ve tedavi alanları sıcak ve nemli ortamda çalıştığından tavan sistemleri, kapılar ve mobilyalar neme dayanıklı seçilmelidir. Tesis yıl boyu açık kaldığından yenileme bölüm bölüm yapılır; hizmetin kesintiye uğramaması için alternatif dolaşım yolları önceden planlanır.",
+   "architecture": "Balçova'daki alışveriş merkezlerinde mağaza ve restoran yenilemeleri yönetim şartnamesine, gece çalışma düzenine ve yangın onaylarına göre yürür. Üniversite çevresindeki kafe ve çalışma mekânlarında akademik takvim belirleyicidir. Konutların zemin katlarındaki klinik, ofis ve dükkânlarda ise jeotermal ısıtma hattına bağlı tesisatın yeri iç mekân planını etkileyebilir; ıslak hacim ve bölme duvar değişikliklerinden önce mevcut tesisat projesinin temin edilmesi önerilir."
+  },
+  "sss": [
+   [
+    "Balçova'da jeotermal ısıtmalı bir binada iç mekân yenilemesi tesisatı etkiler mi?",
+    "Balçova'da konutların bir bölümü jeotermal kaynakla ısıtılmaktadır. Radyatör yerinin değiştirilmesi, yerden ısıtmaya geçiş veya ısıtma devresine müdahale gibi işler sistem işletmecisinin teknik kurallarına tabi olabilir. Tadilattan önce binanın ısıtma bağlantısı hakkında işletmeciden ve bina yönetiminden bilgi alınması önerilir."
+   ],
+   [
+    "Termal tesislerde hangi malzemeler daha uzun ömürlü olur?",
+    "Kükürtlü ve sıcak kaplıca suyu ile buharı standart metal aksamı ve bazı derz dolgularını kısa sürede yıpratır. Islak alanlarda korozyona dayanıklı paslanmaz kaliteleri, uygun derz dolguları, neme dayanıklı tavan ve kapı sistemleri tercih edilmelidir. Seçimden önce tesisin su analiz değerlerinin üretici verileriyle karşılaştırılması önerilir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Bal%C3%A7ova",
+   "https://izmir.ktb.gov.tr/EN-348268/hot-springs.html",
+   "https://www.cnnturk.com/egitim/jeotermal-isitma-nedir-turkiyede-nerelerde-jeotermal-isitma-var-2322335"
+  ]
+ },
+ "guzelbahce": {
+  "bolge": [
+   "Güzelbahçe, İzmir Körfezi'nin güney kıyısında, kent merkezinin batısında yer alır; batısında Urla, doğusunda Narlıdere bulunur. Cumhuriyet'in ilk yıllarında Urla'ya bağlı Kilizman adlı bir köyken 1958'de bugünkü adını almış, 1993'te büyükşehir ilçesi olmuştur. Güney sınırını çam kaplı dağlar oluşturur ve ilçe yüzölçümünün üçte birinden fazlasını kaplar. Balıkçılık, bağcılık ve özellikle süs bitkisi ile çiçek seracılığı yerel ekonominin kollarıdır. Villa tipi konutlar yaygındır.",
+   "Yerleşim, kıyı ile dağlar arasında düşük yoğunluklu bir dokuyla gelişmiştir. Yelki, Maltepe, Siteler, Yalı ve Kahramandere ilçenin mahalleleri arasındadır. Yapı stokunda müstakil villalar ve bahçeli siteler ağırlıktadır; büyük otel ya da ofis yapısı sınırlıdır. Yamaç parsellerde kot farkı, istinat duvarı ve yağmur suyu drenajı dış mekân işlerinin ön koşuludur. Körfeze bakan cepheler tuzlu neme, çamlık kesimler reçine ve iğne yaprak dökümüne açıktır."
+  ],
+  "notlar": {
+   "architecture": "Güzelbahçe'de yenileme talebinin ağırlığı villa ve bahçeli site konutlarındadır: açık mutfak, geniş cam açıklıklar, teras ve havuz çevresinin yeniden düzenlenmesi sık istenen işlerdir. Yamaç evlerinde bodrum ve teras altı hacimlerde su yalıtımı ve havalandırma, iç mekân işlerinden önce çözülmelidir. Site içindeki konutlarda cephe ve eklenti kararları yönetim planına bağlı olabilir. Kıyıdaki yeme-içme mekânlarında ise mutfak yenilemesi ve salon düzeni yaz öncesine yetişecek biçimde planlanır.",
+   "hospitality": "İlçede konaklama küçük ölçeklidir; hareketi asıl olarak kıyıdaki yeme-içme mekânları ve hafta sonu ziyaretçileri yaratır. Bu mekânlarda denize bakan açık alanlar yazın ana salon işlevi görür; rüzgâr kırıcı cam paneller, gölgelik ve neme dayanıklı mobilya konforu belirler. İzmir merkezine yakınlık nedeniyle işletmeler kışın da açık kalabilir; bu yüzden kapalı salonun ısıtma, akustik ve aydınlatma kalitesi yaz terası kadar önem taşır.",
+   "timber": "Villa bahçelerinde ve kıyı mekânlarında ahşap deck, pergola ve çit hem körfezin tuzlu nemine hem güçlü yaz güneşine maruz kalır. Çamlık yamaçlarda reçine ve iğne yaprak birikimi yüzeyi lekeler ve nem tutar; aralıklı döşeme ve düzenli süpürme şarttır. Eğimli parsellerde deck taşıyıcısı kademeli kurulur; ayakların su akış yolunu kesmemesi ve toprağa doğrudan gömülmemesi gerekir. Havuz kenarında kaymaz profil ve klorlu suya dayanıklı yüzey koruyucu önerilir."
+  },
+  "sss": [
+   [
+    "Güzelbahçe'de yamaç bir villada teras veya deck yaparken nelere dikkat edilir?",
+    "Eğimli arazide önce zemin ve drenaj çözülmelidir: yağmur suyunun akış yolu, istinat duvarının durumu ve taşıyıcı ayakların oturacağı zemin incelenir. Deck altında hava dolaşımı bırakılmalı, ayaklar toprakla doğrudan temas etmemelidir. Kapalı alan oluşturan eklentiler ruhsata tabi olabilir; belediyeden teyit edilmelidir."
+   ],
+   [
+    "Güzelbahçe'de site içindeki bir villada dış cephe değiştirilebilir mi?",
+    "Bahçeli sitelerde cephe rengi, doğrama, çatı ve eklentiler çoğunlukla site yönetim planıyla düzenlenir; değişiklik için yönetimin ya da kat malikleri kurulunun onayı gerekebilir. Ruhsat gerektiren işlerde belediye süreci ayrıca yürür. İç mekân yenilemeleri ise genellikle yalnızca çalışma saatleri ve moloz taşıma kurallarına tabidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/G%C3%BCzelbah%C3%A7e"
+  ]
+ },
+ "selcuk": {
+  "bolge": [
+   "Selçuk'un çevresindeki Efes, 2015'te UNESCO Dünya Mirası Listesi'ne alınmıştır ve dört bileşenden oluşur: Çukuriçi Höyük, Ayasuluk Tepesi, Efes Antik Kenti ve Meryem Ana Evi. Ayasuluk Tepesi ilçe merkezindedir; kale, Aziz Yuhanna Bazilikası, İsa Bey Camii ve Artemision bu bileşenin parçalarıdır. Şirince, vadi yamacına kurulu, beyaz badanalı ve kiremit çatılı iki katlı evleriyle tanınan eski bir köydür. Batıda Pamucak sahili uzun bir kumsaldır ve büyük oteller burada yer alır.",
+   "İlçe merkezinde miras alanına komşu parsellerde ve Şirince'de yapılacak işler koruma mevzuatı çerçevesinde değerlendirilir. Şirince 1984'te tarihi yer olarak belirlenmiş, pek çok evi tescil edilmiştir; köy sit statüsüyle korunmaktadır. Bazı geleneksel yapılar pansiyon ve restorana dönüşmüş, turizm 1990'lardan sonra artmıştır. Evler yamaca, birbirinin manzarasını ve güneşini kesmeyecek biçimde yerleşmiştir. Arkeolojik sit çevresinde kazı gerektiren işler izne bağlı olabilir; parselin statüsü proje başında ilgili idareden teyit edilmelidir."
+  ],
+  "notlar": {
+   "hospitality": "Selçuk merkezindeki konaklama tesisleri ağırlıklı olarak antik kenti ve çevresini gezmek için gelen kültür ziyaretçisine hizmet eder; ziyaret yalnız yaz aylarıyla sınırlı değildir, bu nedenle yenileme için en sakin aralık genellikle kış ortasıdır. Miras alanına bakan teras ve çatı katlarında yükseklik, siluet ve aydınlatma hassas konulardır. Şirince'deki ev pansiyonlarında oda sayısı sınırlıdır; özgün ocak, dolap nişi ve ahşap tavan gibi öğelerin korunması konaklama deneyiminin temelidir.",
+   "timber": "Şirince'nin geleneksel evlerinde döşeme, tavan, doğrama ve çatı gibi ahşap elemanlar yapının özgün değerini taşır; yamaç yerleşimi nedeniyle alt katlar nem alabilir. Onarımda sağlam kirişlerin yerinde bırakılması, çürüyen uçların ek parçayla yenilenmesi ve özgün pencere oranlarının korunması beklenir. Yeni balkon, sundurma veya teras eklemek izne tabi olabilir. Pamucak'taki sahil tesislerinde ise deck ve gölgelikler kum, tuz ve açık deniz rüzgârına göre detaylandırılmalıdır."
+  },
+  "sss": [
+   [
+    "Şirince'de eski bir evi pansiyona dönüştürürken hangi izinler gündeme gelir?",
+    "Şirince korunan bir tarihi yerleşimdir ve evlerin çoğu tescillidir. Tescilli yapılarda işlev değişikliği, cephe, çatı ve taşıyıcıya yönelik müdahaleler koruma bölge kurulu iznine tabi olabilir; ayrıca işletme ve işyeri ruhsatı süreçleri vardır. Kapsam proje başında Selçuk Belediyesi ve ilgili kuruldan teyit edilmelidir."
+   ],
+   [
+    "Efes'in Dünya Mirası alanı olması Selçuk merkezindeki yapıları etkiler mi?",
+    "Ayasuluk Tepesi, kale, Aziz Yuhanna Bazilikası, İsa Bey Camii ve Artemision ilçe merkezinde yer alır ve miras alanının parçasıdır. Bu alanların çevresindeki parsellerde yükseklik, cephe ve kazı gerektiren işler koruma mevzuatına göre değerlendirilebilir. Parselin sit durumu imar durum belgesinden öğrenilmeli, ilgili idareden teyit edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Sel%C3%A7uk",
+   "https://izmir.ktb.gov.tr/EN-240349/izmir-on-world-heritage-list.html",
+   "https://dergipark.org.tr/tr/download/article-file/1736227",
+   "https://acikerisim.ege.edu.tr/items/7615cf11-4d23-4cbd-8354-a84efaaa722d"
+  ]
+ }
+}

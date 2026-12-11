@@ -213,9 +213,9 @@
     });
     if (c.marketing && C.META_PIXEL_ID && !window.fbq) loadPixel(C.META_PIXEL_ID);
   }
-  function saveConsent(c) { c.ts = Date.now(); set(LS, "kd_consent", JSON.stringify(c)); apply(c); if (ck) ck.classList.remove("show"); track("consent_update", c); }
+  function saveConsent(c) { c.ts = Date.now(); set(LS, "kd_consent", JSON.stringify(c)); apply(c); if (ck) ck.classList.remove("show"); d.body.classList.remove("ck-open"); track("consent_update", c); }
   var saved = null; try { saved = JSON.parse(get(LS, "kd_consent") || "null"); } catch (e) {}
-  if (saved) apply(saved); else if (ck) ck.classList.add("show");
+  if (saved) apply(saved); else if (ck) { ck.classList.add("show"); d.body.classList.add("ck-open"); }
   if (ck) {
     ck.querySelector("[data-ck=all]").addEventListener("click", function () { saveConsent({ analytics: true, marketing: true }); });
     ck.querySelector("[data-ck=none]").addEventListener("click", function () { saveConsent({ analytics: false, marketing: false }); });

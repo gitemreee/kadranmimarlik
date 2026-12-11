@@ -35,7 +35,7 @@ def render(path, title, desc, body, lang="tr", group="pages", alternates=None, s
 
 def svc_card(slug, lang="tr", label=None, num=None, go="İncele →"):
     s = SERVICES[slug]
-    media = '<div class="svc-img">%s</div>' % img(s["img"], lang, "(max-width: 560px) 100vw, (max-width: 1060px) 50vw, 25vw")
+    media = '<div class="svc-img">%s%s</div>' % (img(s["img"], lang, "(max-width: 560px) 135vw, (max-width: 1060px) 60vw, 34vw"), concept_tag(lang))
     n = '<span class="num">%02d</span>' % num if num else ""
     return ('<a class="svc rv" href="%s">%s%s<div class="svc-b"><h3>%s</h3><p>%s</p><span class="go">%s</span></div></a>'
             % (u(slug), media, n, esc(label or s["name"]), esc(s["card"]), go))
@@ -121,11 +121,11 @@ def build_home():
 <section class="sec-tight" style="padding-top:0">
   <div class="wrap">
     <div class="mosaic rv">
-      <figure><a href="/otel-lobi-tasarimi/">%(m1)s<figcaption><small>Ortak alanlar</small>Lobi ve resepsiyon</figcaption></a></figure>
-      <figure><a href="/otel-oda-renovasyonu/">%(m2)s<figcaption><small>Gelir alanları</small>Oda ve suitler</figcaption></a></figure>
-      <figure><a href="/otel-banyo-renovasyonu/">%(m3)s<figcaption><small>Islak hacim</small>Banyolar</figcaption></a></figure>
-      <figure><a href="/ahsap-pergola/">%(m4)s<figcaption><small>Dış mekân</small>Teras ve pergola</figcaption></a></figure>
-      <figure><a href="/otel-mobilyalari/">%(m5)s<figcaption><small>Özel üretim</small>Otel mobilyası</figcaption></a></figure>
+      <figure><a href="/otel-lobi-tasarimi/">%(m1)s<figcaption><small>Ortak alanlar</small>Lobi ve resepsiyon</figcaption></a>%(ctag)s</figure>
+      <figure><a href="/otel-oda-renovasyonu/">%(m2)s<figcaption><small>Gelir alanları</small>Oda ve suitler</figcaption></a>%(ctag)s</figure>
+      <figure><a href="/otel-banyo-renovasyonu/">%(m3)s<figcaption><small>Islak hacim</small>Banyolar</figcaption></a>%(ctag)s</figure>
+      <figure><a href="/ahsap-pergola/">%(m4)s<figcaption><small>Dış mekân</small>Teras ve pergola</figcaption></a>%(ctag)s</figure>
+      <figure><a href="/otel-mobilyalari/">%(m5)s<figcaption><small>Özel üretim</small>Otel mobilyası</figcaption></a>%(ctag)s</figure>
     </div>
     <p class="muted rv" style="font-size:13px;margin-top:12px">Görseller konsept görselleştirmedir; tamamlanmış KADRAN projesi değildir.</p>
   </div>
@@ -157,10 +157,10 @@ def build_home():
   </div>
 </section>
 
-<section class="band on-dark" aria-labelledby="h-gcc">%(gccimg)s
+<section class="band on-dark" aria-labelledby="h-gcc">%(gccimg)s%(ctag)s
   <div class="wrap"><p class="label" lang="en">International · GCC</p><h2 id="h-gcc">Dubai, Suudi Arabistan ve Katar'daki otel projelerine Türkiye'den tedarik</h2>
-  <p>Otel mobilyası (FF&amp;E), sabit mobilya ve iroko ahşap paketlerini Türkiye'de üretip Körfez'deki projelere gönderiyoruz; montajı gereken yerlerde lisanslı yerel ortaklarla.</p>
-  <div class="hero-btns"><a class="btn btn-wood" href="/en/gcc/" lang="en">GCC projects →</a><a class="btn btn-line" href="/en/uae/dubai/hotel-furniture-supply/">Dubai</a><a class="btn btn-line" href="/en/saudi-arabia/hotel-fit-out/">Saudi Arabia</a></div></div>
+  <p>Otel mobilyası (FF&amp;E), sabit mobilya ve iroko ahşap paketlerini Körfez'deki otel projeleri için Türkiye'de üretip ihraç edebiliyoruz; saha montajı, proje bazında anlaşılan lisanslı yerel yüklenicilerle planlanır.</p>
+  <div class="hero-btns"><a class="btn btn-wood" href="/en/gcc/">Körfez projeleri →</a><a class="btn btn-line" href="/en/uae/dubai/hotel-furniture-supply/">Dubai</a><a class="btn btn-line" href="/en/saudi-arabia/hotel-fit-out/">Suudi Arabistan</a></div></div>
 </section>
 
 <section class="sec" aria-labelledby="h-reg">
@@ -199,15 +199,21 @@ def build_home():
     <div class="rv">%(qform)s</div>
   </div>
 </section>
-""" % dict(hero=img("resort", "tr", "100vw", eager=True), tag=concept_tag("tr"), cards=cards, why=why_html, steps=steps_html(STEPS_TR),
+""" % dict(hero=img("resort", "tr", "(max-width: 700px) 200vw, 100vw", eager=True), tag=concept_tag("tr"), cards=cards, why=why_html, steps=steps_html(STEPS_TR),
            img2=img("pooldeck", "tr"), r1=r1, m1=img("lobby", "tr", "(max-width: 860px) 100vw, 45vw"), m2=img("room", "tr", "(max-width: 860px) 50vw, 25vw"),
            m3=img("bath", "tr", "(max-width: 860px) 50vw, 25vw"), m4=img("pergola", "tr", "(max-width: 860px) 50vw, 25vw"), m5=img("workshop", "tr", "(max-width: 860px) 50vw, 25vw"),
-           gccimg=img("dubai", "tr", "100vw"), r2=r2, posts=posts, qform=quick_form("tr", "anasayfa"))
+           gccimg=img("dubai", "tr", "100vw"), ctag=concept_tag("tr"), r2=r2, posts=posts, qform=quick_form("tr", "anasayfa"))
     render("/", "KADRAN | Otel Renovasyonu, Otel Mobilyası ve Iroko Uygulamaları",
            "Oteller ve ticari yapılar için mimari tasarım, otel renovasyonu, özel üretim otel mobilyası, iroko decking ve anahtar teslim uygulama. Teklif ve keşif için başvurun.",
            body, alternates={"tr": "/", "en": "/en/"}, schema=[website_schema()], current="")
 
 # =================================================================== HİZMET SAYFASI
+def service_regions(slug):
+    kids = pseo.svc_children(PSEO[0]).get(slug, [])
+    if not kids:
+        return ""
+    return '<h2>Öncelikli bölgeler</h2><p>Bu hizmet için bölgeye özel mevzuat, iklim ve lojistik notları içeren sayfalar:</p><ul class="chips">%s</ul><p><a class="link-arrow" href="/hizmet-bolgeleri/">Tüm hizmet bölgeleri →</a></p>' % "".join(
+        '<li><a href="%s">%s %s</a></li>' % (q.path, esc(pseo.loc_name(q)), esc(pseo.LOC_SERVICES[q.svc]["label"])) for q in kids[:24])
 def build_service(s):
     path = u(s["slug"])
     alts = {"tr": path, "en": u(s["en"])} if s.get("en") else None
@@ -219,13 +225,14 @@ def build_service(s):
   <article class="prose">
     <h2 id="kapsam" style="margin-top:0">Hizmet kapsamı</h2>%(scope)s
     %(secs)s
+    %(regions)s
     <h2>Proje süreci</h2><p>Tüm projelerimiz aynı sekiz adımlı süreçle yürür: ilk görüşme, yerinde keşif, mimari konsept, teknik proje ve metraj, bütçe ve teklif, malzeme tedariki, üretim ve uygulama, kalite kontrol ve teslim. <a href="/hakkimizda/#surec">Süreci inceleyin →</a></p>
     <h2>Sık sorulan sorular</h2>%(faq)s
   </article>
   <aside class="aside">%(form)s</aside>
 </div></section>
 <section class="sec-tight sec-white"><div class="wrap"><p class="label">İlgili hizmetler</p><h2 style="margin:14px 0 28px;font-size:clamp(24px,2.6vw,32px)">Birlikte planlanan işler</h2>%(rel)s</div></section>
-""" % dict(scope=scope, secs=secs, faq=faq_block(s["faq"]), form=quick_form("tr", s["slug"]), rel=rel_links(s["related"])) + cta_band("tr", service=s["slug"])
+""" % dict(scope=scope, secs=secs, faq=faq_block(s["faq"]), form=quick_form("tr", s["slug"]), rel=rel_links(s["related"]), regions=service_regions(s["slug"])) + cta_band("tr", service=s["slug"])
     sch = [breadcrumb_schema(bc), service_schema(s["name"], s["desc"], path), faq_schema(s["faq"])]
     render(path, s["title"], s["desc"], body, group=SVC_SITEMAP[s["group"]], alternates=alts, schema=sch, current="hizmetler")
 
@@ -259,7 +266,7 @@ def build_en_home():
         e = EN_PAGES[sl]
         media = '<div class="svc-img">%s</div>' % img(e["img"], "en", "(max-width: 560px) 100vw, 25vw")
         cards += '<a class="svc rv" href="%s">%s<div class="svc-b"><h3>%s</h3><p>%s</p><span class="go">Explore →</span></div></a>' % (u(sl), media, esc(e["name"]), esc(e["lead"][:120] + "…"))
-    steps = [("Briefing", "Objectives, scope, budget frame and opening date."), ("Site survey", "Measured survey, photos, services and condition."),
+    steps = [("Briefing", "Objectives, scope, outline budget and opening date."), ("Site survey", "Measured survey, photos, services and condition."),
              ("Concept", "Design direction, materials and samples."), ("Technical design", "Drawings, details and quantities."),
              ("Cost plan & quotation", "Itemised, phased quotation and programme."), ("Procurement", "Early ordering of long-lead items, logistics."),
              ("Manufacture & installation", "Workshop production, mock-up room, phased site works."), ("Quality & handover", "Snagging, testing, as-built and O&M files.")]
@@ -270,7 +277,7 @@ def build_en_home():
 <div class="hero-btns"><a class="btn btn-wood" href="/en/request-a-quote/">Request a Quote <span class="arr">→</span></a><a class="btn btn-line" href="#services">Our services</a></div></div>%(tag)s</section>
 <section class="sec" id="services"><div class="wrap"><div class="sec-head rv"><div><p class="label">Services</p><h2>One team from concept to handover</h2></div>
 <p>Each service can be contracted separately or as a single turnkey package.</p></div><div class="svc-grid v2">%(cards)s</div></div></section>
-<section class="band on-dark">%(gccimg)s<div class="wrap"><p class="label">GCC markets</p><h2>Supplying hotel projects across the Gulf</h2>
+<section class="band on-dark">%(gccimg)s%(ctag_en)s<div class="wrap"><p class="label">GCC markets</p><h2>Supplying hotel projects across the Gulf</h2>
 <p>Bespoke FF&amp;E, joinery and iroko timber packages manufactured in Türkiye for hotels in the UAE, Saudi Arabia, Qatar, Oman, Kuwait and Bahrain.</p>
 <div class="markets" style="margin-top:28px">%(mk)s</div></div></section>
 <section class="sec sec-dark on-dark"><div class="wrap"><div class="sec-head rv"><div><p class="label">Process</p><h2>Eight steps, every output in writing</h2></div><p>The next step starts only with your approval.</p></div>
@@ -278,7 +285,7 @@ def build_en_home():
 <section class="sec"><div class="wrap split top"><div class="rv"><p class="label">International projects</p><h2 style="margin:14px 0 18px">Supplying hotel projects in the GCC from Türkiye</h2>
 <p class="lead">We can design, manufacture and supply FF&amp;E, joinery and iroko timber for hotel projects in Saudi Arabia, the UAE, Qatar, Oman, Kuwait and Bahrain.</p>%(intl)s</div>
 <div class="rv">%(form)s</div></div></section>
-""" % dict(hero=img("resort", "en", "100vw", eager=True), tag=concept_tag("en"), cards=cards, gccimg=img("dubai", "en", "100vw"),
+""" % dict(hero=img("resort", "en", "(max-width: 700px) 200vw, 100vw", eager=True), tag=concept_tag("en"), cards=cards, gccimg=img("dubai", "en", "100vw"), ctag_en=concept_tag("en"),
            mk="".join('<a href="%s"><b>%s</b><span>%s</span></a>' % (u(g["slug"]), esc(g["place"].replace("the UAE", "UAE")), esc(g["name"])) for g in GCC.values()),
            steps="".join('<li class="rv"><h3>%s</h3><p style="color:#BDB9B2">%s</p></li>' % (esc(a), esc(b)) for a, b in steps), intl=INTL_NOTE, form=quick_form("en", "en-home")) + cta_band("en")
     render("/en/", "KADRAN | Hotel Renovation, Fit-Out & FF&E Manufacturing in Türkiye",
@@ -294,11 +301,11 @@ def build_gcc():
     for g in GCC.values():
         path = u(g["slug"])
         bc = [("Home", "/en/"), ("GCC", "/en/gcc/"), (g["place"].replace("the UAE", "UAE"), path)]
-        secs = "".join('<h2>%s</h2>%s' % (esc(h), b) for h, b in g["sections"])
+        secs = "".join('<h2%s>%s</h2>%s' % (' id="scope" style="margin-top:0"' if i == 0 else "", esc(h), b) for i, (h, b) in enumerate(g["sections"]))
         body = page_hero(bc, "GCC · " + g["country"], esc(g["h1"]), esc(g["lead"]), g.get("img", "dubai"), "en") + """
 <section class="sec"><div class="wrap layout">
   <article class="prose">
-    <h2 id="scope" style="margin-top:0">Overview</h2>%(secs)s%(model)s%(intl)s
+    %(secs)s%(model)s%(intl)s
     <h2>Frequently asked questions</h2>%(faq)s
   </article>
   <aside class="aside">%(form)s</aside>
@@ -323,7 +330,7 @@ def build_gcc():
 
 # =================================================================== ANA TEKLİF FORMU
 BUDGETS_TR = [("", "Seçiniz"), ("0-1m", "1 milyon TL'ye kadar"), ("1-5m", "1 – 5 milyon TL"), ("5-15m", "5 – 15 milyon TL"), ("15-50m", "15 – 50 milyon TL"), ("50m+", "50 milyon TL üzeri"), ("belirsiz", "Henüz belirlenmedi")]
-BUDGETS_EN = [("", "Select"), ("0-1m", "Up to TRY 1m"), ("1-5m", "TRY 1–5m"), ("5-15m", "TRY 5–15m"), ("15-50m", "TRY 15–50m"), ("50m+", "Above TRY 50m"), ("belirsiz", "Not defined yet")]
+BUDGETS_EN = [("", "Select"), ("usd-0-250k", "Under USD 250k"), ("usd-250k-1m", "USD 250k – 1m"), ("usd-1m-5m", "USD 1m – 5m"), ("usd-5m+", "Above USD 5m"), ("belirsiz", "Not defined yet")]
 SERVICE_CHECKS_TR = [("otel-renovasyonu", "Otel renovasyonu"), ("otel-ic-mimari", "İç mimari tasarım"), ("mimari-proje", "Mimari proje"), ("otel-mobilyalari", "Otel mobilyası / FF&E"),
                      ("iroko-decking", "Iroko / ahşap decking"), ("ahsap-pergola", "Pergola / veranda"), ("ahsap-cephe-kaplama", "Cephe / ahşap kaplama"),
                      ("otel-banyo-renovasyonu", "Banyo / ıslak hacim"), ("malzeme-tedariki", "Malzeme tedariki"), ("proje-yonetimi", "Proje yönetimi")]
@@ -380,7 +387,7 @@ def main_form(lang):
             " active" if i == 0 else "", names[i], titles[i], T("Adım", "Step"), i + 1, inner, nav)
     bar = "".join('<li%s><b>%02d</b>%s</li>' % (' aria-current="step"' if i == 0 else "", i + 1, n) for i, n in enumerate(names))
     return ('<form class="ms" name="teklif" method="POST" action="%s" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" novalidate>'
-            '<input type="hidden" name="form-name" value="teklif"><input type="hidden" name="hesaplayici_ozeti" value="">%s'
+            '<input type="hidden" name="form-name" value="teklif"><input type="hidden" name="hesaplayici_ozeti" value=""><input type="hidden" name="ilgili_hizmet" value="">%s'
             '<p class="hp"><label>Bu alanı boş bırakın <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>'
             '<ol class="ms-bar">%s</ol><div class="ms-body">%s</div></form>') % ("/en/thank-you/" if EN_ else "/tesekkurler/", '<input type="hidden" name="lokasyon" value="">' + hidden_fields(lang), bar, body)
 
@@ -393,7 +400,7 @@ def build_quote():
            "Otel renovasyonu, otel mobilyası, iroko decking ve anahtar teslim projeler için çok adımlı kurumsal teklif formu. Dosya yükleyin, proje referans numaranızı alın.",
            body, alternates={"tr": "/teklif-al/", "en": "/en/request-a-quote/"}, schema=[breadcrumb_schema(bc)], current="")
     bc = [("Home", "/en/"), ("Request a quote", "/en/request-a-quote/")]
-    body = page_hero(bc, "Project enquiry", "Request a Quote", "A four-step form for hotels, resorts and commercial projects. Share your scope, budget frame and drawings; a project manager will respond within one business day.", None, "en", ctas=False) + \
+    body = page_hero(bc, "Project enquiry", "Request a Quote", "A four-step form for hotels, resorts and commercial projects. Share your scope, outline budget and drawings; a project manager will respond within one business day.", None, "en", ctas=False) + \
         '<section class="sec"><div class="wrap layout"><div>%s</div><aside class="aside"><div class="card"><p class="label">What happens next</p><ol style="padding-left:1.2em;margin:14px 0 0;font-size:15.5px"><li>Your request is logged with a project reference number.</li><li>A project manager contacts you within one business day.</li><li>A site survey is arranged if required.</li><li>We prepare a technical specification, quantities and an itemised quotation.</li></ol><p class="muted" style="font-size:14px;margin-top:18px">Email: <a href="mailto:%s">%s</a></p></div></aside></div></section>' % (main_form("en"), EMAIL, EMAIL)
     render("/en/request-a-quote/", "Request a Quote | Hotel Renovation, FF&E and Iroko Decking — KADRAN",
            "Four-step project enquiry form for hotel renovation, fit-out, hotel furniture (FF&E) and iroko decking. Upload drawings and receive a project reference number.",
@@ -528,40 +535,52 @@ def build_hubs():
         render(path, p["seo_title"], p["desc"], body, group="blog", ogtype="article", schema=[breadcrumb_schema(bc), article_schema(p["title"], p["desc"], path, p["date"])], current="blog")
 
 # =================================================================== HİZMET BÖLGELERİ (pSEO)
+TR_ORDER = "abcçdefgğhıijklmnoöprsştuüvyz"
+def tr_key(s):
+    s = s.replace("İ", "i").replace("I", "ı").lower()
+    return [TR_ORDER.index(c) if c in TR_ORDER else 100 + ord(c) for c in s]
+
+PSEO = None
+def plan_pseo():
+    global PSEO
+    legacy = {LEGACY_LOC[k]: l for k, l in LOCATIONS.items()}
+    PSEO = pseo.plan(legacy)
+    return PSEO
+
 def build_pseo():
-    legacy = {LEGACY_LOC[k]: [(h, b) for h, b in l["sections"]] for k, l in LOCATIONS.items()}
-    model = pseo.build_all(render, quick_form, cta_band, legacy, None)
+    model, pidx = PSEO
+    pseo.render_all(model, pidx, render, quick_form, cta_band)
     rows = pseo.directory_data(model)
-    os.makedirs(os.path.join(DIST, "assets", "data"), exist_ok=True)
-    json.dump(rows, open(os.path.join(DIST, "assets", "data", "lokasyonlar.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    os.makedirs(os.path.join(DIST, "veri"), exist_ok=True)
+    json.dump(rows, open(os.path.join(DIST, "veri", "lokasyonlar.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     # merkezi hizmet bölgeleri sayfası
     bc = [("Ana sayfa", "/"), ("Hizmet Bölgeleri", "/hizmet-bolgeleri/")]
     idx = [q for q in model if q.index]
-    ils = [q for q in idx if q.kind == "il"]
+    ils = [q for q in model if q.kind == "il"]
     pri = [q for q in model if q.kind == "area"]
     by_il = {}
     for q in pri:
         by_il.setdefault(q.il, []).append(q)
     blocks = "".join('<div class="rb"><h3><a href="/%s/">%s</a></h3><ul class="chips">%s</ul></div>' % (
         il.il, esc(BY_SLUG[il.il]["name"]), "".join('<li><a href="%s">%s</a></li>' % (a.path, esc(a.area["name"])) for a in sorted(by_il.get(il.il, []), key=lambda x: -x.seo)))
-        for il in sorted(ils, key=lambda x: (-x.seo, BY_SLUG[x.il]["name"])))
+        for il in sorted(ils, key=lambda x: (-x.seo, tr_key(BY_SLUG[x.il]["name"]))))
     svc_opts = "".join('<option value="%s">%s</option>' % (k, esc(v["label"])) for k, v in pseo.LOC_SERVICES.items())
     svc_links = [{"u": q.path, "n": "%s %s" % (pseo.loc_name(q), pseo.LOC_SERVICES[q.svc]["label"]), "s": q.svc, "il": BY_SLUG[q.il]["name"]} for q in idx if q.svc]
-    json.dump(svc_links, open(os.path.join(DIST, "assets", "data", "bolge-hizmet.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    body = page_hero(bc, "Hizmet bölgeleri", "Hizmet Bölgeleri", "Türkiye'nin 81 ilinde ve tüm ilçelerinde otel renovasyonu, iç mimari, otel mobilyası ve ahşap uygulama talepleri için bölge rehberleri. İstanbul merkezli ekibimiz projeye özel saha organizasyonuyla çalışır; diğer illerde şubemiz yoktur.", "resort", "tr", ctas=False) + """
+    json.dump(svc_links, open(os.path.join(DIST, "veri", "bolge-hizmet.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    body = page_hero(bc, "Hizmet bölgeleri", "Hizmet Bölgeleri", "Öncelikli turizm ve ticaret bölgeleri için hazırlanmış bölge rehberleri; diğer il ve ilçelerden gelen talepler teklif formuyla alınır. İstanbul merkezli ekibimiz projeye özel saha organizasyonuyla çalışır; diğer illerde şubemiz yoktur.", "resort", "tr", ctas=False) + """
 <section class="sec"><div class="wrap">
   <div class="loc-search card" role="search">
     <label for="loc-q"><b>İl, ilçe veya bölge arayın</b></label>
-    <div class="loc-row"><input id="loc-q" type="search" placeholder="Örn. Bodrum, Belek, Kadıköy, Ürgüp…" autocomplete="off" aria-describedby="loc-help">
+    <div class="loc-row"><input id="loc-q" data-v="%(v)s" type="search" placeholder="Örn. Bodrum, Belek, Kadıköy, Ürgüp…" autocomplete="off" aria-describedby="loc-help">
     <select id="loc-svc" aria-label="Hizmete göre filtrele"><option value="">Tüm hizmetler</option>%(svc_opts)s</select></div>
-    <p id="loc-help" class="muted" style="font-size:14px;margin:8px 0 0">81 il ve %(ilce)d ilçe aranabilir. Ayrı sayfası olmayan lokasyonlar için sonuç, lokasyonu seçilmiş teklif formunu açar.</p>
+    <p id="loc-help" class="muted" style="font-size:14px;margin:8px 0 0">81 il ve %(ilce)d ilçe aranabilir. Bölge sayfası olmayan lokasyonlar için sonuç, lokasyonu seçilmiş teklif formunu açar.</p>
     <ul id="loc-res" class="loc-res" aria-live="polite"></ul>
   </div>
   <h2 style="margin:56px 0 24px">Öncelikli turizm ve ticaret bölgeleri</h2>
   <div class="rgrid">%(blocks)s</div>
   <div class="prose" style="margin-top:48px"><h2>Bölge sayfaları nasıl hazırlanıyor?</h2>
-  <p>Her bölge sayfası; o bölgenin tesis tipi, sezonu, iklimi ve mevzuat koşullarına göre hazırlanır. Bölgede ofisimiz olduğunu, orada tamamlanmış projelerimiz bulunduğunu veya sabit fiyat verdiğimizi ima etmeyiz; fiyat yalnızca keşif sonrasında verilir. İçeriği yeterince özgünleşmeyen bölge–hizmet sayfalarını arama motorlarına kapalı tutarız.</p></div>
-</div></section>""" % dict(svc_opts=svc_opts, ilce=sum(len(p["districts"]) for p in PROVINCES), blocks=blocks) + cta_band("tr")
+  <p>Her bölge sayfası; o bölgenin tesis tipi, sezonu, iklimi ve koruma mevzuatı için kamu kaynaklarından derlenen bilgilerle hazırlanır ve kaynakları sayfada listelenir. Bölgede ofisimiz olduğunu, orada tamamlanmış projelerimiz bulunduğunu veya sabit fiyat verdiğimizi ima etmeyiz; fiyat yalnızca keşif sonrasında verilir. Bir bölge için hizmete özgü yerel bilgi yoksa o bölgede ayrı hizmet sayfası açmayız.</p></div>
+</div></section>""" % dict(v=ASSET_V, svc_opts=svc_opts, ilce=sum(len(p["districts"]) for p in PROVINCES), blocks=blocks) + cta_band("tr")
     render("/hizmet-bolgeleri/", "Hizmet Bölgeleri | 81 İl, Turizm Bölgeleri ve İlçeler — KADRAN",
            "Antalya, Muğla, İstanbul, İzmir ve Türkiye'nin turizm bölgelerinde otel renovasyonu, iç mimari, otel mobilyası ve iroko decking hizmet bölgeleri. İl ve ilçe arayın.",
            body, group="cities", schema=[breadcrumb_schema(bc)], current="hizmet-bolgeleri", extra_js=["/assets/js/bolgeler.js"])
@@ -631,7 +650,7 @@ def build_catalog():
             (T("Otel renovasyonu", "Hotel renovation"), T("Oda, banyo, lobi, restoran, cephe ve dış mekân yenilemesi; numune oda; operasyona uygun etaplama; anahtar teslim model.", "Guestrooms, bathrooms, lobbies, restaurants, facades and outdoor areas; mock-up rooms; phasing around operation; turnkey delivery.")),
             (T("Mobilya üretimi", "Furniture manufacturing"), T("Özel üretim otel mobilyası (FF&E), sabit mobilya, resepsiyon bankosu, restoran ve dış mekân mobilyası; numune onayı ve kalite kontrol.", "Bespoke hotel FF&E, fixed joinery, reception desks, restaurant and outdoor furniture; prototype approval and quality control.")),
             (T("Iroko ve ahşap uygulamaları", "Iroko & timber works"), T("Iroko decking, havuz kenarı ve marina decking, ahşap pergola ve veranda, ahşap cephe kaplama, bakım ve yenileme.", "Iroko decking, pool and marina decks, timber pergolas and verandas, timber facade cladding, maintenance and renewal.")),
-            (T("Malzeme tedariki", "Procurement"), T("Şartnameye uygun ürün seçimi, eşdeğer analizi, numune onayı, uzun tedarikli kalemlerin erken siparişi, lojistik.", "Specification-compliant sourcing, equivalence analysis, sample approval, early ordering of long-lead items, logistics.")),
+            (T("Malzeme tedariki", "Procurement"), T("Şartnameye uygun ürün seçimi, eşdeğer analizi, numune onayı, uzun tedarikli kalemlerin erken siparişi, lojistik.", "Specification-compliant sourcing, alternative product review, sample approval, early ordering of long-lead items, logistics.")),
             (T("Proje yönetimi", "Project management"), T("Entegre iş programı, maliyet ve hak ediş takibi, tedarik planı, kalite ve İSG organizasyonu, haftalık raporlama.", "Integrated programme, cost and valuation control, procurement plan, quality and H&S organisation, weekly reporting.")),
             (T("Hizmet bölgeleri", "Service regions"), T("Antalya, Bodrum, Muğla kıyıları, İzmir–Çeşme, İstanbul, Kapadokya, Sapanca ve Türkiye'nin diğer turizm bölgeleri. Yurt dışı projelere tasarım, mobilya ve malzeme tedariki.", "Antalya, Bodrum, the Muğla coast, İzmir–Çeşme, Istanbul, Cappadocia, Sapanca and other Turkish tourism regions. Design, FF&E and materials supply for projects abroad.")),
             (T("Kurumsal iletişim", "Contact"), T("E-posta: %s · Instagram: @kadranmimarlik · kadranmimarlik.com" % EMAIL, "Email: %s · Instagram: @kadranmimarlik · kadranmimarlik.com" % EMAIL)),
@@ -650,6 +669,7 @@ def build_catalog():
 LEGAL_DESC = {"/kvkk-aydinlatma-metni/": "KADRAN Yapı & Mimarlık KVKK aydınlatma metni: teklif ve iletişim formlarıyla toplanan kişisel verilerin işlenme amaçları, hukuki sebepleri ve haklarınız.",
               "/cerez-politikasi/": "KADRAN çerez politikası: zorunlu, analitik ve reklam çerezleri, Google Consent Mode v2 ve çerez tercihlerinizi nasıl değiştireceğiniz.",
               "/en/privacy/": "KADRAN privacy and cookie notice: how enquiry data is processed under KVKK and GDPR, consent-based analytics and advertising cookies, and your rights."}
+LEGAL_DATE = "2026-12-08"  # yasal metinler gerçekten değiştiğinde güncellenir
 def build_legal():
     kvkk = """
 <h2>1. Veri sorumlusu</h2><p>Kişisel verileriniz, 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında veri sorumlusu sıfatıyla KADRAN Yapı &amp; Mimarlık tarafından işlenmektedir. <em>Veri sorumlusunun ticari unvanı, MERSİS numarası ve adres bilgileri bu bölüme eklenecektir.</em> İletişim: <a href="mailto:%(e)s">%(e)s</a></p>
@@ -659,7 +679,7 @@ def build_legal():
 <h2>5. Aktarım</h2><p>Verileriniz; web sitesi barındırma ve form hizmeti (Netlify, Inc. — ABD), e-posta hizmet sağlayıcıları ve onay vermeniz halinde ölçüm/reklam hizmetleri (Google, Meta) ile hizmetin gerektirdiği ölçüde paylaşılabilir. Bu hizmet sağlayıcıların bir kısmının sunucuları yurt dışında bulunduğundan, yurt dışına aktarım KVKK m.9'da öngörülen usullere uygun olarak gerçekleştirilir.</p>
 <h2>6. Saklama süresi</h2><p>Teklif talepleri, talebin sonuçlanmasından itibaren makul bir süre ve ilgili mevzuatın öngördüğü süreler boyunca saklanır, ardından silinir veya anonim hale getirilir.</p>
 <h2>7. Haklarınız</h2><p>KVKK m.11 kapsamında; verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltme, silme, aktarıldığı üçüncü kişileri bilme, itiraz ve zararın giderilmesini talep etme haklarına sahipsiniz. Başvurularınızı <a href="mailto:%(e)s">%(e)s</a> adresine iletebilirsiniz.</p>
-<p class="muted">Son güncelleme: %(d)s</p>""" % dict(e=EMAIL, d=TODAY)
+<p class="muted">Son güncelleme: %(d)s</p>""" % dict(e=EMAIL, d=LEGAL_DATE)
     for path, title, h1, content, lang in [
         ("/kvkk-aydinlatma-metni/", "KVKK Aydınlatma Metni | KADRAN", "KVKK Aydınlatma Metni", kvkk, "tr"),
         ("/cerez-politikasi/", "Çerez Politikası | KADRAN", "Çerez Politikası", """
@@ -670,13 +690,13 @@ def build_legal():
 <tr><td>Reklam</td><td>Google Ads ve Meta dönüşüm ölçümü, yeniden pazarlama</td><td>Onayınızla</td></tr></tbody></table>
 <h2>Google Consent Mode</h2><p>Sitemiz Google Consent Mode v2 kullanır: onay vermediğiniz sürece analitik ve reklam depolaması "reddedildi" durumunda kalır.</p>
 <h2>Tercihlerinizi değiştirme</h2><p>Sayfanın en altındaki <a href="#" data-open-consent>Çerez tercihleri</a> bağlantısıyla seçiminizi istediğiniz zaman değiştirebilirsiniz. Ayrıntılar için <a href="/kvkk-aydinlatma-metni/">KVKK Aydınlatma Metni</a>.</p>
-<p class="muted">Son güncelleme: %s</p>""" % TODAY, "tr"),
+<p class="muted">Son güncelleme: %s</p>""" % LEGAL_DATE, "tr"),
         ("/en/privacy/", "Privacy & Cookie Notice | KADRAN", "Privacy & Cookie Notice", """
 <h2>Controller</h2><p>Personal data submitted on this website is processed by KADRAN Yapı &amp; Mimarlık under Turkish Law No. 6698 (KVKK) and, where applicable, the EU GDPR. <em>Registered company name and address will be added here.</em> Contact: <a href="mailto:%(e)s">%(e)s</a>.</p>
 <h2>Data and purposes</h2><p>Contact and project details you submit (name, company, job title, phone, email, location, project information and files) are used to assess your enquiry and prepare a quotation. Campaign source data (UTM parameters, click IDs) is stored with your enquiry. Analytics and advertising cookies are used only with your consent (Google Consent Mode v2).</p>
 <h2>Processors and transfers</h2><p>Website hosting and form handling (Netlify, Inc., USA), email providers and — with consent — Google and Meta measurement services. Transfers abroad follow the applicable legal mechanisms.</p>
 <h2>Your rights</h2><p>You may request access, rectification, erasure or object to processing by writing to <a href="mailto:%(e)s">%(e)s</a>. You can change cookie preferences at any time via "Cookie settings" in the footer.</p>
-<p class="muted">Last updated: %(d)s</p>""" % dict(e=EMAIL, d=TODAY), "en")]:
+<p class="muted">Last updated: %(d)s</p>""" % dict(e=EMAIL, d=LEGAL_DATE), "en")]:
         bc = [("Ana sayfa" if lang == "tr" else "Home", "/" if lang == "tr" else "/en/"), (h1, path)]
         body = page_hero(bc, "Yasal" if lang == "tr" else "Legal", esc(h1), "", None, lang, ctas=False).replace('<p class="lead"></p>', "") + '<section class="sec"><div class="wrap-narrow prose">%s</div></section>' % content
         render(path, title, LEGAL_DESC[path], body, lang=lang, group="en" if lang == "en" else "pages", schema=[breadcrumb_schema(bc)])
@@ -704,7 +724,9 @@ REDIRECTS = [
 SITEMAP_FILES = ["services", "hospitality", "furniture", "timber", "architecture", "cities", "districts", "location-services", "blog", "en", "pages"]
 # pSEO geçişi ve arama niyeti kümeleri (aynı niyet → tek kanonik sayfa)
 PSEO_REDIRECTS = [("/" + k, v) for k, v in LEGACY_LOC.items() if "/" + k + "/" != v] + [
-    ("/bolgeler", "/hizmet-bolgeleri/"), ("/hizmetler/*", "/:splat"),
+    ("/bolgeler", "/hizmet-bolgeleri/"),
+    ("/sitemap-pages.xml", "/sitemaps/pages.xml"), ("/sitemap-blog.xml", "/sitemaps/blog.xml"), ("/sitemap-en.xml", "/sitemaps/en.xml"),
+    ("/sitemap-locations.xml", "/sitemaps/location-services.xml"), ("/sitemap-services.xml", "/sitemap.xml"), ("/hizmetler/*", "/:splat"),
     ("/en/dubai/hotel-furniture-supply", "/en/uae/dubai/hotel-furniture-supply/"), ("/en/abu-dhabi/hotel-fit-out", "/en/uae/abu-dhabi/hotel-fit-out/"),
     ("/otel-dekorasyonu", "/otel-ic-mimari/"), ("/butik-otel-tasarimi", "/otel-ic-mimari/"), ("/otel-lobi-renovasyonu", "/otel-lobi-tasarimi/"),
     ("/resort-renovasyonu", "/otel-renovasyonu/"), ("/tatil-koyu-renovasyonu", "/otel-renovasyonu/"), ("/otel-spa-renovasyonu", "/otel-renovasyonu/"),
@@ -735,7 +757,7 @@ def build_seo(model):
         written.append(grp)
     idx = "".join("<sitemap><loc>%s/sitemaps/%s.xml</loc><lastmod>%s</lastmod></sitemap>" % (BASE, g, TODAY) for g in written)
     open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s</sitemapindex>\n' % idx)
-    open(os.path.join(DIST, "robots.txt"), "w").write("User-agent: *\nAllow: /\nDisallow: /tesekkurler/\nDisallow: /en/thank-you/\nDisallow: /assets/data/\n\nSitemap: %s/sitemap.xml\n" % BASE)
+    open(os.path.join(DIST, "robots.txt"), "w").write("User-agent: *\nAllow: /\nDisallow: /veri/\nDisallow: /teklif-al/?\nDisallow: /en/request-a-quote/?\n\nSitemap: %s/sitemap.xml\n" % BASE)
     REDIRECTS.extend(PSEO_REDIRECTS)
     red = "# KADRAN — 301 yönlendirmeleri (build.py tarafından üretilir)\n" + "".join("%s  %s  301\n" % (a, b) for a, b in REDIRECTS)
     red += "https://www.kadranmimarlik.com/*  https://kadranmimarlik.com/:splat  301!\n"
@@ -756,6 +778,7 @@ def main():
         shutil.rmtree(DIST)
     shutil.copytree(os.path.join(ROOT, "static"), DIST)
     build_home()
+    plan_pseo()
     for s in SERVICES.values(): build_service(s)
     model = build_pseo()
     build_en_home()

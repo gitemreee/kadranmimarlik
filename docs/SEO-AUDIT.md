@@ -6,12 +6,12 @@ Kaynak: `dist/` (build çıktısı). Komut: `python3 scripts/seo_audit.py --buil
 
 | Ölçüt | Değer |
 |---|---|
-| HTML sayfa (404 hariç) | 261 |
-| İndekslenebilir | 243 |
-| noindex | 18 |
-| 301 yönlendirme kuralı | 41 |
+| HTML sayfa (404 hariç) | 279 |
+| İndekslenebilir | 264 |
+| noindex | 15 |
+| 301 yönlendirme kuralı | 46 |
 | Sitemap dosyası | 11 |
-| Sitemap URL | 243 |
+| Sitemap URL | 264 |
 | Kırık iç bağlantı (404) | 0 |
 | Yönlendirmeye giden iç bağlantı | 0 |
 | Yinelenen başlık | 0 |
@@ -23,13 +23,14 @@ Kaynak: `dist/` (build çıktısı). Komut: `python3 scripts/seo_audit.py --buil
 | Sitemap'te olmayan indekslenebilir | 0 |
 | Sitemap'te olup indekslenemeyen | 0 |
 | hreflang hatası | 0 |
-| Düşük içerik (<300 kelime) | 25 |
+| Düşük içerik (<300 kelime) | 13 |
 | Başlık uzunluğu dışı (20–75) | 0 |
 | Açıklama uzunluğu dışı (70–170) | 0 |
+| Build süresi | 1.0 sn |
 
 ## Durum kodları
 
-Statik çıktıdaki tüm sayfalar 200 döner; `_redirects` içindeki 41 kural 301'dir (www → apex dahil). noindex sayfalar: teşekkür sayfaları ve içerik/benzerlik kapısından geçemeyen bölge sayfalarıdır.
+Statik çıktıdaki tüm sayfalar 200 döner; `_redirects` içindeki 46 kural 301'dir (www → apex dahil). noindex sayfalar: teşekkür sayfaları ve içerik/benzerlik kapısından geçemeyen bölge sayfalarıdır.
 
 ## Lokasyon kapsamı
 
@@ -39,12 +40,12 @@ Statik çıktıdaki tüm sayfalar 200 döner; `_redirects` içindeki 41 kural 30
 | Veri tabanındaki ilçe | 973 |
 | Öncelikli turizm/ticaret bölgesi | 63 |
 | Tanımlı lokasyon hizmeti | 11 |
-| İndekslenebilir il sayfası | 16 |
-| İndekslenebilir bölge sayfası | 47 |
-| İndekslenebilir lokasyon-hizmet sayfası | 118 |
+| İndekslenebilir il sayfası | 4 |
+| İndekslenebilir bölge sayfası | 62 |
+| İndekslenebilir lokasyon-hizmet sayfası | 136 |
 | Aramada bulunabilen il+ilçe | 1054 |
-| Kendi sayfasına bağlanan il+ilçe | 76 |
-| Sayfa kapsama oranı (il+ilçe) | %7.2 |
+| Kendi sayfasına bağlanan il+ilçe | 64 |
+| Sayfa kapsama oranı (il+ilçe) | %6.1 |
 
 Sayfası olmayan il ve ilçeler `/hizmet-bolgeleri/` aramasında bulunur ve lokasyonu seçili teklif formuna yönlenir (ince sayfa üretilmez).
 
@@ -92,7 +93,7 @@ Sorun yok.
 
 Sorun yok.
 
-## Düşük içerik (25)
+## Düşük içerik (13)
 
 - (72, '/araclar/')
 - (96, '/cerez-politikasi/')
@@ -100,25 +101,13 @@ Sorun yok.
 - (149, '/araclar/otel-mobilyasi-teklif-araci/')
 - (165, '/araclar/otel-renovasyon-maliyet-hesaplayici/')
 - (170, '/en/privacy/')
-- (178, '/iletisim/')
+- (179, '/iletisim/')
 - (217, '/araclar/iroko-decking-hesaplayici/')
 - (225, '/projeler/')
-- (238, '/en/catalogue/')
+- (239, '/en/catalogue/')
 - (241, '/katalog/')
-- (258, '/hizmet-bolgeleri/')
-- (259, '/bolu/')
-- (261, '/nevsehir/')
-- (262, '/bursa/')
-- (262, '/trabzon/')
-- (264, '/kocaeli/')
-- (264, '/rize/')
-- (269, '/kayseri/')
-- (269, '/sakarya/')
-- (270, '/erzurum/')
+- (268, '/hizmet-bolgeleri/')
 - (279, '/kvkk-aydinlatma-metni/')
-- (290, '/aydin/')
-- (294, '/balikesir/')
-- (298, '/canakkale/')
 
 ## Başlık uzunluğu (0)
 

@@ -122,7 +122,7 @@ def main():
     area_pages = {p for p in indexable if any(p == "/%s/%s/" % (a["il"], a["slug"]) for a in AREAS.values())}
     locsvc = {p for p in indexable if not p.startswith("/en/") and p.rstrip("/").split("/")[-1] in LOC_SERVICES and p.count("/") >= 3}
     try:
-        dirrows = json.load(open(os.path.join(DIST, "assets", "data", "lokasyonlar.json"), encoding="utf-8"))
+        dirrows = json.load(open(os.path.join(DIST, "veri", "lokasyonlar.json"), encoding="utf-8"))
         reach = sum(1 for r in dirrows if r["t"] in ("il", "ilce"))
         with_page = sum(1 for r in dirrows if r["t"] in ("il", "ilce") and r["u"])
     except Exception:

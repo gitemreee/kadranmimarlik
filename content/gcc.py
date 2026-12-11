@@ -7,27 +7,27 @@ MODEL = ("<h2>How we deliver from Türkiye</h2>"
          "<li><strong>Shop drawings & samples:</strong> production drawings, finish samples and a prototype for approval.</li>"
          "<li><strong>Manufacturing & QC:</strong> series production in Türkiye with documented quality checks before packing.</li>"
          "<li><strong>Export packing & logistics:</strong> crated, labelled by room/floor, shipped by sea or road freight with export documentation.</li>"
-         "<li><strong>Installation:</strong> by our supervisors together with a licensed local contractor or the main contractor on site.</li></ol>"
+         "<li><strong>Installation:</strong> by a licensed local contractor or the main contractor on site, with supervision from our team where agreed.</li></ol>"
          "<p>Sea freight from Türkiye to Gulf ports typically takes a few weeks door-to-port; exact transit times depend on routing and are confirmed with the forwarder at quotation stage.</p>")
 
 G = []
 def add(**k): G.append(k)
 
-add(slug="en/uae/dubai/hotel-furniture-supply", img="dubai", place="Dubai", country="United Arab Emirates", name="Hotel Furniture Supply in Dubai",
+add(slug="en/uae/dubai/hotel-furniture-supply", img="dubai", place="Dubai", country="United Arab Emirates", name="Hotel Furniture Supply for Dubai",
     title="Hotel Furniture Supplier for Dubai | FF&E Made in Türkiye — KADRAN",
     desc="Bespoke hotel furniture and FF&E made in Türkiye for Dubai hotel projects: casegoods, fixed joinery, lobby and restaurant furniture, export packing.",
     h1="Hotel Furniture & FF&E Supply for Dubai",
-    lead="Dubai has one of the world's most active hotel pipelines, with frequent refurbishment cycles in established properties. We manufacture bespoke FF&E and fixed joinery in Türkiye to your designer's drawings and ship it, labelled by floor and room, for installation in Dubai.",
+    lead="Dubai has a large, active hotel development pipeline, with frequent refurbishment cycles in established properties. We can manufacture bespoke FF&E and fixed joinery in Türkiye to your designer's drawings and ship it, labelled by floor and room, for installation in Dubai.",
     sections=[
         ("What we supply", "<ul class=\"ticks cols-2\"><li>Guestroom casegoods: headboards, wardrobes, desks, TV and minibar units</li><li>Fixed joinery and wall panelling</li><li>Reception desks and lobby features</li><li>Restaurant and bar furniture</li><li>Upholstered seating</li><li>Outdoor timber furniture and iroko decking</li></ul>"),
         ("Local approvals and compliance", "<p>Fit-out works in Dubai typically require approvals from the relevant authority — Dubai Municipality, or the master developer or free-zone authority where the hotel sits — and fire safety approval from Dubai Civil Defence. Finishes and upholstery must meet the fire performance specified in the project documents. We supply test reports and material data sheets for submission; approvals are obtained by the licensed fit-out contractor or consultant of record.</p>"),
-        ("Why source from Türkiye", "<p>Türkiye has a mature furniture and joinery industry, short sea and road connections to the Gulf, and the ability to combine design, manufacturing and timber works in one package. For owners and operators this can mean fewer suppliers to coordinate and tighter control over finishes and lead times.</p>"),
+        ("Why source from Türkiye", "<p>Türkiye has a mature furniture and joinery industry, established sea-freight routes to Gulf ports, and the ability to combine design, manufacturing and timber works in one package. For owners and operators this can mean fewer suppliers to coordinate and tighter control over finishes and lead times.</p>"),
     ],
     faq=[("Do you have an office in Dubai?", "No. KADRAN is based in Istanbul. We work with your main contractor or a licensed local fit-out partner for site works in Dubai."),
          ("Can you work to an operator's brand standards?", "Yes. We develop shop drawings and samples to the operator's FF&E specifications and submit them through the brand approval process."),
          ("What do you need for a quotation?", "FF&E schedule with quantities, drawings or design intent, finish specifications, delivery terms (e.g. CIF Jebel Ali) and the target installation date.")])
 
-add(slug="en/uae/abu-dhabi/hotel-fit-out", img="lobby", place="Abu Dhabi", country="United Arab Emirates", name="Hotel Fit-Out Supply for Abu Dhabi",
+add(slug="en/uae/abu-dhabi/hotel-fit-out", img="lobby", place="Abu Dhabi", country="United Arab Emirates", name="Hotel Fit-Out Packages for Abu Dhabi",
     title="Hotel Fit-Out & Joinery for Abu Dhabi Projects | KADRAN",
     desc="Hospitality fit-out packages for Abu Dhabi hotels and resorts: bespoke joinery and FF&E made in Türkiye, installed with licensed local partners.",
     h1="Hotel Fit-Out Packages for Abu Dhabi",
@@ -55,11 +55,11 @@ add(slug="en/saudi-arabia/hotel-fit-out", img="room", place="Saudi Arabia", coun
          ("Can you supply large room quantities?", "Capacity is planned per project; large programmes are split into production batches aligned with the site sequence."),
          ("Which incoterms do you work with?", "Typically EXW, FOB or CIF to a Saudi port; DDP can be discussed with an importer of record.")])
 
-add(slug="en/qatar/hotel-renovation", img="bath", place="Qatar", country="Qatar", name="Hotel Renovation Supply for Qatar",
+add(slug="en/qatar/hotel-renovation", img="bath", place="Qatar", country="Qatar", name="Hotel Refurbishment Packages for Qatar",
     title="Hotel Renovation & Refurbishment Packages for Qatar | Doha — KADRAN",
     desc="Refurbishment packages for hotels in Doha: guestroom casegoods, joinery, FF&E and timber works made in Türkiye, delivered with licensed local contractors.",
     h1="Hotel Refurbishment Packages for Qatar",
-    lead="Many hotels in Doha now face their first major refurbishment cycle. Guestroom and public-area refreshes are typically planned around occupancy; pre-manufactured joinery and FF&E shorten the time rooms are out of order.",
+    lead="Guestroom and public-area refreshes are typically planned around occupancy; pre-manufactured joinery and FF&E shorten the time rooms are out of order.",
     sections=[
         ("Refurbishment approach", "<p>We survey existing room types, build a mock-up and manufacture casegoods, wall panels and joinery labelled per room. Pre-finished components reduce on-site cutting, dust and noise in occupied hotels.</p>"),
         ("Standards and approvals", "<p>Construction works in Qatar commonly reference the Qatar Construction Specifications (QCS), and fire safety approvals are issued by the Qatar Civil Defence Department. We provide material documentation to support submissions made by the local contractor.</p>"),
@@ -68,10 +68,10 @@ add(slug="en/qatar/hotel-renovation", img="bath", place="Qatar", country="Qatar"
          ("Do you provide installation in Doha?", "Installation is delivered with a licensed local contractor, with our supervision where agreed."),
          ("Can you replace only casegoods?", "Yes. Casegood-only packages are common for soft refurbishments.")])
 
-add(slug="en/oman/hotel-renovation", img="resort", place="Oman", country="Oman", name="Resort & Hotel Renovation Supply for Oman",
-    title="Resort & Hotel Renovation Supply for Oman | Muscat, Salalah — KADRAN",
+add(slug="en/oman/hotel-renovation", img="resort", place="Oman", country="Oman", name="Resort & Hotel Refurbishment Packages for Oman",
+    title="Resort & Hotel Refurbishment Packages for Oman | Muscat, Salalah — KADRAN",
     desc="Joinery, FF&E and iroko timber packages for hotels and resorts in Muscat, Salalah and across Oman, manufactured in Türkiye and installed with local partners.",
-    h1="Resort & Hotel Renovation Supply for Oman",
+    h1="Resort & Hotel Refurbishment Packages for Oman",
     lead="Oman's coastal and mountain resorts emphasise natural materials and craft. Our combination of timber works and bespoke furniture suits these projects, from pool decks and pergolas to guestroom joinery.",
     sections=[
         ("Natural materials, harsh climate", "<p>Coastal heat, humidity and the khareef season around Salalah demand careful timber selection, ventilated details and corrosion-resistant fixings. We specify species and finishes for each exposure.</p>"),
@@ -90,7 +90,7 @@ add(slug="en/kuwait/hotel-furniture-supply", img="workshop", place="Kuwait", cou
     ],
     faq=[("Do you supply serviced apartments as well as hotels?", "Yes; kitchens, wardrobes and loose furniture can be packaged per apartment type."), ("Is installation included?", "Installation is arranged with a licensed local contractor; supervision can be added."), ("What delivery terms do you offer?", "EXW, FOB or CIF; other terms by agreement.")])
 
-add(slug="en/bahrain/hotel-furniture-supply", img="pergola", place="Bahrain", country="Bahrain", name="Hotel Furniture Supply for Bahrain",
+add(slug="en/bahrain/hotel-furniture-supply", img="lobby", place="Bahrain", country="Bahrain", name="Hotel Furniture Supply for Bahrain",
     title="Hotel Furniture & Joinery Supply for Bahrain — KADRAN",
     desc="Bespoke hotel furniture, joinery and timber works from Türkiye for hotels and resorts in Bahrain, with documentation for local approvals and installation partners.",
     h1="Hotel Furniture & Joinery Supply for Bahrain",

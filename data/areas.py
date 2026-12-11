@@ -44,7 +44,7 @@ a("cirali", "Çıralı ve Adrasan", "antalya", "Kumluca / Kemer", "nature", "yaz
 
 # ---------------------------------------------------------------- MUĞLA
 a("bodrum", "Bodrum", "mugla", "Bodrum", "boutique", "yaz",
-  "Bodrum yarımadası; butik oteller, üst segment resortlar, beach club'lar ve villa yerleşimleriyle Türkiye'nin en yüksek yatırım değerine sahip kıyı bölgelerinden biridir. Gümbet, Bitez, Ortakent ve Turgutreis yarımadanın batı kıyısını oluşturur.",
+  "Bodrum yarımadası; butik oteller, üst segment resortlar, beach club'lar ve villa yerleşimleriyle üst segment yatırımların yoğunlaştığı bir kıyı bölgesidir. Gümbet, Bitez, Ortakent ve Turgutreis yarımadanın batı kıyısını oluşturur.",
   aliases=["Gümbet", "Bitez", "Ortakent", "Turgutreis"], flags=["marina", "villa", "heritage"], seo=10, sea="Ege")
 a("yalikavak", "Yalıkavak", "mugla", "Bodrum", "boutique", "yaz",
   "Yalıkavak, uluslararası ölçekte bir marinanın çevresinde gelişmiş, üst segment konut, butik otel ve restoran dokusuna sahip bir Bodrum yerleşimidir. Rüzgâra açık kıyısı dış mekân tasarımını doğrudan etkiler.",
@@ -100,13 +100,13 @@ a("kadikoy", "Kadıköy", "istanbul", "Kadıköy", "city_residential", "yil",
   "Kadıköy, Moda ve Bağdat Caddesi çevresinde yoğun restoran, kafe ve perakende dokusuna sahip, Anadolu yakasının en hareketli ticari ve sosyal merkezlerinden biridir.",
   aliases=["Moda", "Bağdat Caddesi", "Fenerbahçe"], seo=8)
 a("atasehir", "Ataşehir", "istanbul", "Ataşehir", "city_business", "yil",
-  "Ataşehir, finans merkezi projesi ve yüksek katlı ofis binalarıyla Anadolu yakasının ana iş merkezlerinden biridir; iş otelleri ve kurumsal ofis kullanımları yoğundur.",
+  "Ataşehir, yüksek katlı ofis binaları ve İstanbul Finans Merkezi'ne komşu konumuyla Anadolu yakasının ana iş merkezlerinden biridir; iş otelleri ve kurumsal ofis kullanımları yoğundur.",
   seo=7)
 a("uskudar", "Üsküdar", "istanbul", "Üsküdar", "bosphorus", "yil",
   "Üsküdar, Boğaz kıyısındaki tarihi dokusu, Kuzguncuk ve Çengelköy gibi koruma alanlarındaki yapıları ve kıyı restoranlarıyla bilinir.",
   aliases=["Kuzguncuk", "Çengelköy", "Beylerbeyi"], flags=["bosphorus", "heritage"], seo=7)
 a("bakirkoy", "Bakırköy", "istanbul", "Bakırköy", "city_business", "yil",
-  "Bakırköy; Ataköy, Yeşilköy ve Florya boyunca sahil otelleri, alışveriş merkezleri ve ofis kullanımlarına sahiptir; Atatürk Havalimanı çevresiyle de ilişkilidir.",
+  "Bakırköy; Ataköy, Yeşilköy ve Florya boyunca sahil otelleri, alışveriş merkezleri ve ofis kullanımlarına sahiptir.",
   aliases=["Ataköy", "Yeşilköy", "Florya"], seo=7)
 a("basaksehir", "Başakşehir", "istanbul", "Başakşehir", "city_business", "yil",
   "Başakşehir, büyük ölçekli konut projeleri, sağlık kampüsü ve organize sanayi bölgesiyle hızla gelişen bir ilçedir; İstanbul Havalimanı'na erişimi görece kolaydır.",
@@ -118,7 +118,7 @@ a("tuzla", "Tuzla", "istanbul", "Tuzla", "industrial", "yil",
   "Tuzla; tersaneler, organize sanayi bölgeleri ve sahil yerleşimleriyle sanayi ve kıyı kullanımlarını bir arada barındırır; Sabiha Gökçen Havalimanı'na yakındır.",
   flags=["marina", "airport"], seo=5)
 a("pendik", "Pendik", "istanbul", "Pendik", "city_business", "yil",
-  "Pendik, Sabiha Gökçen Havalimanı'na yakınlığı, marinası ve kurvaziyer limanıyla iş otelleri ve ticari yapılar için önemli bir Anadolu yakası ilçesidir.",
+  "Pendik, Sabiha Gökçen Havalimanı'na yakınlığı, marinası ve limanıyla iş otelleri ve ticari yapılar için önemli bir Anadolu yakası ilçesidir.",
   flags=["marina", "airport"], seo=6)
 a("cekmekoy", "Çekmeköy", "istanbul", "Çekmeköy", "city_residential", "yil",
   "Çekmeköy, orman alanlarına yakın villa ve site yerleşimleriyle Anadolu yakasında yeşil alanı yüksek bir konut ilçesidir.",
@@ -129,7 +129,7 @@ a("kagithane", "Kağıthane", "istanbul", "Kağıthane", "city_business", "yil",
 
 # ---------------------------------------------------------------- İZMİR
 a("cesme", "Çeşme", "izmir", "Çeşme", "resort", "yaz",
-  "Çeşme; Ilıca, Boyalık ve Dalyan çevresindeki oteller, termal kaynaklı tesisler ve marinasıyla İzmir'in en büyük yaz turizmi merkezidir. Kuvvetli rüzgârlar bölgenin belirgin iklim özelliğidir.",
+  "Çeşme; Ilıca, Boyalık ve Dalyan çevresindeki oteller, termal kaynaklı tesisler ve marinasıyla İzmir'in başlıca yaz turizmi merkezlerinden biridir. Kuvvetli rüzgârlar bölgenin belirgin iklim özelliğidir.",
   aliases=["Ilıca", "Boyalık", "Dalyan (Çeşme)"], flags=["marina", "thermal"], seo=9, sea="Ege")
 a("alacati", "Alaçatı", "izmir", "Çeşme", "boutique", "yaz",
   "Alaçatı, taş evlerden dönüştürülmüş butik otelleri, restoranları ve rüzgâr sörfü merkeziyle bilinir. Tarihi çarşı dokusu koruma alanı içindedir ve cephe müdahaleleri izne tabidir.",
@@ -164,7 +164,7 @@ a("selcuk", "Selçuk", "izmir", "Selçuk", "boutique", "yil",
 
 # ---------------------------------------------------------------- DİĞER TURİZM BÖLGELERİ
 a("kusadasi", "Kuşadası", "aydin", "Kuşadası", "resort", "yaz",
-  "Kuşadası, kurvaziyer limanı, marinası, Efes'e yakınlığı ve kıyı boyunca uzanan otelleriyle Ege'nin büyük turizm merkezlerinden biridir.",
+  "Kuşadası, kruvaziyer limanı, marinası, Efes'e yakınlığı ve kıyı boyunca uzanan otelleriyle Ege'nin büyük turizm merkezlerinden biridir.",
   flags=["marina", "cruise"], seo=8, sea="Ege")
 a("didim", "Didim", "aydin", "Didim", "resort", "yaz",
   "Didim, Altınkum sahili boyunca oteller, yazlık konutlar ve marinasıyla bilinir; Apollon Tapınağı çevresi koruma alanıdır.",

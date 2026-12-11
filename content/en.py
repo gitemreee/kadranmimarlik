@@ -10,7 +10,7 @@ EN = []
 def add(**k): EN.append(k)
 
 add(slug="en/hotel-renovation", tr="otel-renovasyonu", name="Hotel Renovation", img="resort",
-    title="Hotel Renovation Company in Türkiye | Design to Handover — KADRAN",
+    title="Hotel Renovation Company in Turkey (Türkiye) | KADRAN",
     desc="Integrated hotel renovation and refurbishment: architecture, interior design, custom joinery, procurement and turnkey delivery for hotels and resorts in Türkiye.",
     h1="Hotel Renovation & Refurbishment",
     lead="We renovate hotels and resorts as a single integrated team: design, bespoke manufacturing, procurement and site delivery under one programme — planned around your operation and your season opening.",
@@ -31,7 +31,7 @@ add(slug="en/hotel-renovation", tr="otel-renovasyonu", name="Hotel Renovation", 
     related=["en/hotel-fit-out", "en/hotel-furniture", "en/iroko-decking"])
 
 add(slug="en/hotel-fit-out", tr="otel-ic-mimari", name="Hotel Fit-Out", img="lobby",
-    title="Hotel Fit-Out & Hospitality Interior Design | Türkiye — KADRAN",
+    title="Hotel Fit-Out & Hospitality Interiors | Turkey — KADRAN",
     desc="Hotel fit-out and hospitality interior design: concept, FF&E specification, bespoke joinery, mock-up rooms and installation for hotels, resorts and restaurants.",
     h1="Hotel Fit-Out & Hospitality Interiors",
     lead="From concept to the last fitting, we deliver hospitality interiors that look right on day one and still perform after years of intensive use — durable materials, maintainable details and joinery engineered for production.",
@@ -49,7 +49,7 @@ add(slug="en/hotel-fit-out", tr="otel-ic-mimari", name="Hotel Fit-Out", img="lob
     related=["en/hotel-renovation", "en/hotel-furniture", "en/iroko-decking"])
 
 add(slug="en/hotel-furniture", tr="otel-mobilyalari", name="Hotel Furniture & FF&E", img="workshop",
-    title="Hotel Furniture Manufacturer in Türkiye | Bespoke FF&E — KADRAN",
+    title="Bespoke Hotel Furniture & FF&E from Turkey (Türkiye) | KADRAN",
     desc="Bespoke hotel furniture manufactured in Türkiye: guestroom, lobby, restaurant and outdoor FF&E, prototypes, quality control, export packing and installation.",
     h1="Hotel Furniture & FF&E Manufacturing",
     lead="We manufacture bespoke hotel furniture to project drawings and FF&E schedules — from headboard walls and wardrobes to lobby seating and restaurant tables — with prototype approval before series production.",

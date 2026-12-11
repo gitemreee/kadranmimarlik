@@ -1,0 +1,573 @@
+{
+ "konyaalti": {
+  "bolge": [
+   "Konyaaltı, Antalya falezlerinin bittiği noktadan batıdaki dağlara doğru uzanan bir ilçedir; kıyı şeridi kum ve çakıl karışımı uzun bir plajdan oluşur. Bölgede yapılaşma ağırlıklı olarak 1980'lerden sonra gelişmiştir; bu nedenle konaklama stokunun büyük kısmı betonarme şehir otelleri ve apart otellerden meydana gelir. Hurma, Liman, Arapsuyu ve Sarısu gibi mahallelerde tesisler konut bloklarıyla aynı sokakları paylaşır; şantiye düzeni komşu yapılar ve cadde trafiği gözetilerek kurulmalıdır.",
+   "İlçenin batı ucundaki Sarısu, Kemer–Kumluca kıyısı boyunca Gelidonya Burnu'na kadar uzanan Beydağları Sahil Milli Parkı'nın başlangıç noktasıdır; park sınırına yakın parsellerde ilgili milli park idaresinin görüşü gerekebilir. Antalya Havalimanı şehir merkezinin yaklaşık 13 km kuzeydoğusunda, Muratpaşa ilçesindedir ve Konyaaltı'na ulaşım şehir içi yollardan geçer. Akdeniz ikliminin sıcak ve kurak yazları ile ılık ve yağışlı kışları, dış cephe ve çatı işlerinin takvimini doğrudan belirler."
+  ],
+  "notlar": {
+   "hospitality": "Konyaaltı'ndaki otellerin çoğu konut dokusunun içinde yer aldığından cephe iskelesi, vinç ve moloz konteyneri gibi kaldırım veya yol işgali gerektiren düzenlemeler için ilçe belediyesinden izin alınması gerekebilir. 1980'lerden itibaren inşa edilmiş betonarme bloklarda renovasyon öncesinde tesisat şaftları, ıslak hacim yalıtımları ve cephe kaplamasının taşıyıcıya bağlantısı yerinde incelenmelidir. Tesis açıkken yürütülen işlerde gürültülü kalemlerin gündüz saatlerine toplanması önerilir.",
+   "timber": "Kum ve çakıl karışımı plajda çalışan sahil işletmelerinde deck yüzeyine taşınan çakıl ve ince kum, kaplamayı zımpara gibi aşındırır; bu nedenle sert türler ve periyodik yağlama planı önerilir. Kıyı kenar çizgisinin deniz tarafında kalan alanlarda kalıcı temel yerine sökülüp takılabilir ahşap platformlar tercih edilir; kullanım koşulları proje başında ilgili idareden teyit edilmelidir. Şehir otellerinin teras çatılarındaki decklerde su yalıtımını delmeyen ayarlı ayak sistemleri kullanılmalıdır.",
+   "architecture": "Konyaaltı caddeleri ve sahil bandındaki restoran ve kafeler yıl boyu çalıştığı için yenileme, kısa kapanış sürelerine sığacak şekilde ön üretimli imalatlarla planlanmalıdır. Zemin katı ticari, üst katları konut olan binalarda baca, havalandırma ve dış ünite yerleşimi kat malikleriyle birlikte çözülmesi gereken konulardır. Açık oturma alanlarında yaz sıcağına karşı gölgeleme, kış yağışına karşı ise kapanabilir sistemler birlikte düşünülmelidir."
+  },
+  "sss": [
+   [
+    "Konyaaltı'nda yıl boyu açık kalan bir otelde renovasyon nasıl etaplanır?",
+    "Tesisler şehir yaşamıyla iç içe ve çoğunlukla on iki ay açık olduğundan işler kat veya blok bazında bölünür; misafir bulunan katlarla şantiye arasında tampon kat bırakılması önerilir. Gürültülü söküm işleri gündüz saatlerine alınır, malzeme sevkiyatı ise cadde trafiğinin seyrek olduğu saatlere göre planlanır."
+   ],
+   [
+    "Konyaaltı sahilindeki işletmelerde ahşap deck veya platform için izin gerekir mi?",
+    "Kıyı kenar çizgisinin deniz tarafında kalan alanlar kıyı mevzuatına tabidir ve buradaki uygulamalar izne bağlı olabilir. Platformun kalıcı mı sökülebilir mi olacağı, kullanım sözleşmesi ve plan koşullarına göre değişir; proje başında ilgili belediye ile Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğünden teyit edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Konyaalt%C4%B1",
+   "https://en.wikipedia.org/wiki/Beyda%C4%9Flar%C4%B1_Coastal_National_Park",
+   "https://en.wikipedia.org/wiki/Antalya_Airport",
+   "https://www.ntv.com.tr/turkiye/sahillere-iskele-yasagi81-ile-yeni-genelge,J-0JcUigpEKMA2DCKY5IOw"
+  ]
+ },
+ "lara": {
+  "bolge": [
+   "Lara, Antalya'nın doğusunda Muratpaşa ve Aksu ilçelerine yayılan bir kıyı bölgesidir; Lara Plajı ülkenin en uzun kum plajları arasında sayılır. Kundu tarafındaki büyük resortların bir bölümü, dünyaca tanınan yapıların replikası olarak tasarlanmış tematik otellerdir ve çoğunlukla her şey dahil sistemle çalışır. Bu ölçekteki tesislerde ana bina, ek bloklar, toplantı salonları, havuz kompleksleri ve plaj tesisleri ayrı birer şantiye gibi ele alınmak zorundadır.",
+   "Antalya Havalimanı, şehir merkezinin yaklaşık 13 km kuzeydoğusunda, Muratpaşa sınırları içindedir; bu konum Lara ve Kundu'yu ilin havalimanına en kolay ulaşılan otel bölgelerinden biri yapar. Kıyı boyunca uzanan ince kumlu plaj, rüzgârla tesis içine taşınan kum ve tuzlu nem nedeniyle dış mekân yüzeylerinde aşınmayı hızlandırır. Yaz sezonuna odaklı çalışan tesislerde kapanış dönemi, kaba işlerin ve büyük metrajlı yenilemelerin yapılabildiği ana penceredir."
+  ],
+  "notlar": {
+   "hospitality": "Replika cephelere sahip otellerde kabartma, kolon başlığı ve kubbe gibi dekoratif öğelerin malzemesi ile taşıyıcıya nasıl bağlandığı keşif aşamasında tek tek belirlenmelidir; tuzlu hava bu bağlantıları zamanla zayıflatabilir. Kültür ve Turizm Bakanlığının turistik yörelere ilişkin genelgesi uyarınca 15 Mayıs–15 Ekim arasında ağır taşıt, hafriyat ve harçlı inşaat faaliyetleri valiliklerce kısıtlanabildiğinden, kaba işler bu tarihlerden önce bitecek biçimde programlanmalıdır.",
+   "timber": "Kum plaja oturan iskele ve plaj platformlarında taşıyıcı ayakların kum hareketine karşı derinliği ve korozyon dayanımı, kaplama seçiminden önce çözülmesi gereken konudur. İnce kum deck derzlerine dolarak suyun akışını engeller; derz aralığı ve alt boşluğa temizlik erişimi buna göre tasarlanmalıdır. Büyük metrajlarda modüler panel sistemleri, sezon sonunda sökülüp bakıma alınabilmesi ve hasarlı bölümün tek başına değiştirilebilmesi açısından avantaj sağlar.",
+   "furniture": "Tematik konseptli otellerde oda mobilyası çoğu zaman temaya özel profil, oyma ve kaplamalarla üretilmiştir; kısmi yenilemede mevcut desenin kalıbının çıkarılması veya tüm setin yeniden tasarlanması arasında erken karar verilmelidir. Havalimanına ve şehir merkezine yakınlık, numune oda kurulumunu ve yatırımcı onay ziyaretlerini kolaylaştırır. Nemli kıyı havasında kenar bantları ve metal aksamın korozyon dayanımı şartnamede açıkça tanımlanmalıdır."
+  },
+  "sss": [
+   [
+    "Lara ve Kundu'da inşaat faaliyetleri yılın hangi döneminde kısıtlanır?",
+    "Kültür ve Turizm Bakanlığının 2025/3 sayılı genelgesi, turistik yörelerde 15 Mayıs–15 Ekim arasında gürültü ve kirlilik yaratan ağır taşıt, hafriyat ve harçlı inşaat faaliyetlerinin valiliklerce yasaklanmasını öngörür. Uygulamanın kapsamı ve varsa istisnaları her yıl Antalya Valiliğinin duyurusundan teyit edilmelidir."
+   ],
+   [
+    "Havalimanına yakınlık Lara'daki otel renovasyonunda ne sağlar?",
+    "Antalya Havalimanı Muratpaşa ilçesinde, şehir merkezinin yaklaşık 13 km kuzeydoğusundadır. Bu yakınlık uzman ekiplerin, numune malzemelerin ve yatırımcı temsilcilerinin sahaya ulaşımını kısaltır. Buna karşılık yaz aylarında yoğunlaşan misafir transfer trafiği, sevkiyat saatlerinin erken sabaha kaydırılmasını gerektirebilir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Lara,_Antalya",
+   "https://en.wikipedia.org/wiki/Antalya_Airport",
+   "https://www.alomaliye.com/2025/04/28/turistik-yorelerde-yurutulen-insaat-faaliyetleriyle-ilgili-genelge-2025-3/"
+  ]
+ },
+ "belek": {
+  "bolge": [
+   "Belek, Serik ilçesine bağlı, golf sahalarıyla uluslararası tanınırlığı olan bir resort bölgesidir. Kıyı şeridi 1990 yılında Bakanlar Kurulu kararıyla Belek Özel Çevre Koruma Bölgesi ilan edilmiştir; koruma alanı Serik ve Manavgat ilçelerinde kıyıya paralel, yaklaşık 25 km uzunluğunda bir bant oluşturur. Bölgedeki planlama ve koruma kararlarında Çevre, Şehircilik ve İklim Değişikliği Bakanlığına bağlı Tabiat Varlıklarını Koruma Genel Müdürlüğü yetkilidir. Bu nedenle bölgedeki tesis projelerinde yerel belediye ruhsatının yanında koruma bölgesi idaresinin görüşü de iş programına eklenmelidir.",
+   "Belek kumsalı, Caretta caretta deniz kaplumbağaları için birinci derecede önemli yuvalama alanlarından biridir; kumsalın gerisinde sabit ve hareketli kumul habitatları bulunur. Serik'in Kumköy mevkiindeki üreme alanı 2021'de kesin korunacak hassas alan statüsü almıştır. Resmî kaynaklarda yaz turizmi nisan–kasım arası olarak tanımlanır. Hava yolu ulaşımı Antalya Havalimanı üzerinden sağlanır. Kumsal ve kumul habitatlarına yakınlık, dış mekân işlerinde yöntem ve zamanlama seçimini doğrudan belirler; peyzaj, aydınlatma ve plaj tesislerine ilişkin kararların koruma hedefleriyle birlikte ele alınması beklenir. Bu da dış mekân yenilemelerinde tasarım sürecini iç mekân işlerinden daha uzun hale getirebilir."
+  ],
+  "notlar": {
+   "hospitality": "Özel Çevre Koruma Bölgesi içindeki tesislerde ilave yapı, kütle değişikliği veya plan tadilatı gerektiren işler Bakanlık onayına tabi olabilir; proje başında ilgili idareden teyit edilmelidir. Kumsala bakan cephe ve peyzaj aydınlatmaları, yuvalama ve yavru çıkış döneminde kaplumbağaları yanıltmayacak biçimde seçilmelidir. Tesis sınırı dışındaki altyapı bağlantılarını ilgilendiren kalemlerde bölgedeki yatırımcı birliği BETUYAB ile koordinasyon gerekebilir. Bu koordinasyon gecikirse iç mekân işleri biterken dış bağlantılar eksik kalabilir.",
+   "timber": "Yuvalama kumsalına inen ahşap yürüme yolları, plaj platformları ve pavyonlarda kumul ve yuva bandına kalıcı temel açılmaması esastır; sökülüp takılabilir, zemine noktasal basan sistemler tercih edilmelidir. Uygulama takvimi yuvalama dönemiyle çakışmayacak şekilde kurulmalı, kumsal üzerindeki her düzenleme için koruma bölgesi idaresinden görüş alınmalıdır. Golf sahası çevresindeki köprü ve teraslarda ise sürekli sulamaya maruz kalan ahşap için alt havalandırma kritik önemdedir.",
+   "furniture": "Belek'te tesisler geniş araziye yayılmış blok ve villa gruplarından oluştuğu için mobilya yenilemesi blok ve villa grupları halinde, kısa teslim aralıklarıyla planlanmalıdır. Golf misafirine yönelik tesislerde ekipman dolabı, bavul sehpası ve teras mobilyası gibi kalemler oda setinin ayrılmaz parçasıdır. Kıyı nemine karşı gövde malzemesinin neme dayanıklı seçilmesi ve metal aksamın paslanmaz olması önerilir. Numune odanın her tip için ayrı onaylanması teslim riskini azaltır."
+  },
+  "sss": [
+   [
+    "Belek'te kumsal tarafına ahşap platform veya iskele yapılabilir mi?",
+    "Belek kıyısı hem Özel Çevre Koruma Bölgesi hem de deniz kaplumbağası yuvalama kumsalıdır. Bu nedenle kumsal ve kumul üzerindeki her türlü yapı izne tabi olabilir; kalıcı temelli çözümler yerine sökülebilir sistemler gündeme gelir. Koşullar proje başında Tabiat Varlıklarını Koruma idaresinden ve il müdürlüğünden teyit edilmelidir."
+   ],
+   [
+    "Belek otellerinde renovasyon için hangi dönem uygundur?",
+    "Resmî kaynaklarda yaz turizmi nisan–kasım arası olarak tanımlanır; sezon dışında açık kalan tesislerde tam kapanış yerine blok ve villa grupları halinde etaplama tercih edilebilir. Ağır taşıt ve hafriyat gerektiren işler ise yaz dönemindeki inşaat kısıtlamaları dışında kalan aylara yerleştirilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://webdosya.csb.gov.tr/db/tabiat/icerikler/belek-20211124120256.pdf",
+   "https://cnnturk.com/turkiye/caretta-carettalarin-ureme-alani-kesin-korunacak-hassas-alan-ilan-edildi-1633832",
+   "https://www.sabah.com.tr/ekonomi/betuyabdan-bakan-ersoya-ziyaret-7384006",
+   "https://en.wikipedia.org/wiki/Belek",
+   "https://www.alomaliye.com/2025/04/28/turistik-yorelerde-yurutulen-insaat-faaliyetleriyle-ilgili-genelge-2025-3/"
+  ]
+ },
+ "kemer": {
+  "bolge": [
+   "Kemer, Antalya'nın yaklaşık 43 km batısında, Batı Toroslar ile deniz arasındaki dar şeritte kurulu bir ilçedir. Bölgeye 1960'lara kadar karayolu ulaşmamış, yerleşimlere yalnızca denizden erişilmiştir; turizm altyapısı 1980'lerden itibaren devlet eliyle planlı biçimde kurulmuştur. Beldibi'nden Tekirova'ya uzanan koylarda plajlar çoğunlukla çakıllıdır. Tatil köyleri ve oteller, çam ormanının içine yerleşmiş alçak bloklar ve bungalovlardan oluşan bir yapı stoku sunar. Bu yerleşim düzeni, şantiye alanlarını da ağaçlık bölümlerle sınırlar.",
+   "Kemer–Kumluca kıyısına paralel uzanan Beydağları Sahil Milli Parkı 1972'de ilan edilmiştir; Tekirova yakınındaki Phaselis antik kenti de park içindedir. Park sınırındaki veya orman alanına komşu tesislerde yapılacak işler Doğa Koruma ve Milli Parklar idaresinin iznine tabi olabilir. Yazları sıcaklığın sık sık 40 dereceyi aştığı, yağışın ise kış aylarına yığıldığı iklim, dış mekân işlerinin ilkbahar ve sonbahara toplanmasını zorunlu kılar. Orman içi parsellerde kuru dönemde yangın önlemleri ayrıca planlanmalıdır."
+  ],
+  "notlar": {
+   "hospitality": "Kemer'e sevkiyat tek bir ana aks olan sahil karayolundan yapılır; Beldibi, Göynük ve Tekirova'daki tesislere uzun araçların girişi, yol üzerindeki tatil trafiğine göre saatlendirilmelidir. Orman içindeki tesislerde yaz aylarında yangın riskine karşı kaynak ve kesme gibi kıvılcım çıkaran işler için ek önlem alınmalıdır. Altyapı bağlantılarına dokunan kalemlerde Güney Antalya'daki altyapı işletme birliği GATAB'ın koşulları proje başında öğrenilmelidir.",
+   "timber": "Kemer'in çakıllı kıyılarında dalgayla hareket eden çakıl, iskele ayaklarını ve alt bağlantıları mekanik olarak yıpratır; ayak koruma manşonları ve erişilebilir bağlantı detayları ömrü uzatır. Bakanlığın 2021 tarihli genelgesi, rekreasyon amaçlı iskelelerin sökülüp takılabilir ahşap veya benzeri malzemeden yapılmasını ve yüzmeye elverişli kumluk-çakıllık kıyılar yerine kayalık kıyılarda konumlanmasını öngörür. Mevcut iskelelerde yenileme öncesi ruhsat durumu kontrol edilmelidir."
+  },
+  "sss": [
+   [
+    "Kemer'de milli park sınırına yakın bir tesiste dış mekân yapısı için kimden izin alınır?",
+    "Beydağları Sahil Milli Parkı sınırları içinde veya orman alanına bitişik parsellerde pergola, deck ve benzeri yapılar için belediye ruhsat süreçlerinin yanında Doğa Koruma ve Milli Parklar idaresinin görüşü gerekebilir. Parselin park sınırına göre konumu ve geçerli plan koşulları proje başında ilgili idarelerden teyit edilmelidir."
+   ],
+   [
+    "Beldibi, Göynük ve Tekirova'daki tesislere malzeme ulaşımı nasıl planlanır?",
+    "Kemer, Antalya'nın yaklaşık 43 km batısındadır ve yerleşimler sahil karayolu üzerinde sıralanır. Dağ ile deniz arasındaki dar şeritte depolama alanı sınırlı olduğundan malzemenin montaj sırasına göre parti parti sevk edilmesi önerilir. Yaz döneminde ağır taşıt hareketine yönelik kısıtlamalar ayrıca dikkate alınmalıdır."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Kemer",
+   "https://en.wikipedia.org/wiki/Beyda%C4%9Flar%C4%B1_Coastal_National_Park",
+   "https://webdosya.csb.gov.tr/db/mpgm/editordosya/file/CDP_25000/Adrasan/Adrasan_PLAN_ACIKLAMA_RAPORU.pdf",
+   "https://www.ntv.com.tr/turkiye/sahillere-iskele-yasagi81-ile-yeni-genelge,J-0JcUigpEKMA2DCKY5IOw",
+   "https://www.alomaliye.com/2025/04/28/turistik-yorelerde-yurutulen-insaat-faaliyetleriyle-ilgili-genelge-2025-3/"
+  ]
+ },
+ "side": {
+  "bolge": [
+   "Antik Side, yaklaşık bir kilometre uzunluğunda dar bir yarımada üzerindedir ve bugünkü yerleşim antik kent kalıntılarının arasında yer alır. Alan 1990'da I. derece arkeolojik sit olarak tescil edilmiş; 2012'de yerleşim dokusu kentsel sit ve III. derece arkeolojik sit statüsüne alınmıştır. 2014'te yürürlüğe giren koruma amaçlı revizyon imar planı konut ve ticaret yapılarında iki kat ve 6,50 metre, rekreasyon amaçlı ticari yapılarda tek kat sınırı getirir.",
+   "Yarımadanın dışında Kumköy, Çolaklı, Sorgun ve Titreyengöl boyunca uzanan kumsal kuşağı, geniş arazili tatil köyleri ve resort otellerden oluşur; Side, Antalya'ya yaklaşık 78 km uzaklıktadır. Antik kent içinde koruma planı yaya yollarını acil durum ve görevli araçlar dışında trafiğe kapatır; bu nedenle malzeme taşıması küçük araçlarla ve izin verilen saatlerde yapılır. Manavgat'ın batı kıyısının bir bölümü Belek Özel Çevre Koruma Bölgesi sınırına girer."
+  ],
+  "notlar": {
+   "hospitality": "Yarımadadaki pansiyon ve butik otellerde temel, havuz veya altyapı için kazı gerektiren her iş arkeolojik açıdan hassastır; koruma planı parsellerdeki inşaat için Antalya Kültür Varlıklarını Koruma Bölge Kurulunca onaylanmış kazı raporu arar. Geleneksel yapılar yıkılamaz, yeni imalatların malzeme ve cephe düzeni mevcut dokuyla uyumlu olmalıdır. Onarımın kapsamı ne olursa olsun izin sürecinin süresi iş programına baştan eklenmelidir.",
+   "timber": "Antik Side içindeki teras, pergola ve ahşap cephe elemanları, koruma planının geleneksel dokuya uyum şartı nedeniyle kesit, renk ve detay bakımından kurul onayına tabi olabilir; hazır sistemler yerine yerinde ölçüye göre üretim gerekir. Yarımadaya araç girişi kısıtlı olduğundan uzun kerestelerin sahaya taşınması önceden planlanmalı, kesim ve yüzey işlemleri mümkün olduğunca atölyede tamamlanmalıdır. Resort kuşağında ise geniş kum plajlar sökülebilir platform sistemlerini öne çıkarır.",
+   "architecture": "Side çarşısındaki restoran ve dükkânlarda tek kat ve 3,50 metre yükseklik sınırı, asma kat veya çatı terası gibi kapasite artırıcı çözümleri çoğu parselde devre dışı bırakır; yenileme mevcut hacmin verimli kullanımına odaklanmalıdır. Cephe, tabela, tente ve dış oturma düzeni koruma kurulunun değerlendirmesine girebilir. Araç titreşiminin antik yapılara zarar verdiği belirtildiğinden şantiye lojistiği hafif ekipmanla kurgulanmalıdır."
+  },
+  "sss": [
+   [
+    "Antik Side içindeki bir pansiyonda tadilat için hangi kurumdan izin gerekir?",
+    "Yerleşim kentsel sit ve III. derece arkeolojik sit statüsündedir; müdahaleler Antalya Kültür Varlıklarını Koruma Bölge Kurulunun iznine tabi olabilir. Kazı gerektiren işlerde kurul onaylı kazı raporu aranır. Basit onarımların hangi usulle yürütüleceği proje başında kurul müdürlüğünden ve Manavgat Belediyesinden teyit edilmelidir."
+   ],
+   [
+    "Side yarımadasında bina yüksekliği sınırı nedir?",
+    "2014 tarihli koruma amaçlı revizyon imar planı, konut ve ticaret alanlarında 6,50 metre (iki kat), rekreasyon amaçlı ticari alanlarda 3,50 metre (tek kat) yükseklik öngörür. Parsele özgü koşullar ve plan notlarındaki güncel hükümler proje başında ilgili idareden teyit edilmelidir; izinsiz kat veya çatı eklentisi sit alanında ciddi yaptırım riski taşır."
+   ]
+  ],
+  "kaynaklar": [
+   "https://dergipark.org.tr/en/download/article-file/2449828",
+   "https://avesis.gazi.edu.tr/advisingtheses/details/8e5eeab0-c70c-495c-a0d0-2edbc9ae2e4a/kentsel-arkeolojik-sit-alanlarinda-korumaya-yonelik-uygulamalarin-degerlendirilmesi-antalya-side-ornegi",
+   "https://en.wikipedia.org/wiki/Side,_Turkey",
+   "https://webdosya.csb.gov.tr/db/tabiat/icerikler/belek-20211124120256.pdf"
+  ]
+ },
+ "alanya": {
+  "bolge": [
+   "Alanya, Antalya'nın yaklaşık 133 km doğusunda, Toroslar'ın eteğinde denize uzanan kayalık bir yarımadanın iki yanına yayılır. Yarımadadaki Alanya Kalesi ve Selçuklu tersanesi 2009'da UNESCO Dünya Mirası Geçici Listesi'ne alınmıştır. Kale içindeki Tophane ve Hisariçi mahallelerinde, zemin katı moloz taş, üst katı ahşap karkas olan geleneksel evler korunur; bu yapıların bir bölümü tescilli sivil mimarlık örneğidir. Bu yapılarda yapılacak müdahalelerin kapsamı tescil durumuna göre değişir.",
+   "İlçeye hava yoluyla iki noktadan ulaşılır: 2010'da açılan Gazipaşa–Alanya Havalimanı karayoluyla yaklaşık yarım saat, Antalya Havalimanı ise yaklaşık 121 km mesafededir. D400 karayolu şehir merkezinin içinden geçer. Batıdaki Avsallar ve Okurcalar, kumsal boyunca dizilen resort otellerle tanınır; Avsallar'daki İncekum Tabiat Parkı D400'ün güneyinde, kıyıdadır. Kışları ılık ve yağışlı, yazları uzun ve sıcak geçen nemli iklim malzeme seçiminde belirleyicidir. Şehir merkezi, kale yamacı ve batıdaki resort kuşağı birbirinden çok farklı şantiye koşulları sunar."
+  ],
+  "notlar": {
+   "hospitality": "Kale içindeki butik otel ve pansiyonlarda onarım talepleri Alanya Belediyesi bünyesindeki Koruma Uygulama ve Denetim Bürosu ile Antalya Kültür Varlıklarını Koruma Bölge Kurulu süreçlerinden geçer; sarp arazi ve sur içi yerleşim nedeniyle malzeme birçok noktaya elle taşınır. Avsallar–Okurcalar hattındaki resortlarda ise iki havalimanı arasında kalan konum, ekip ve numune lojistiğinde esneklik sağlar; tabiat parkına komşu parsellerde ek izin gerekip gerekmediği teyit edilmelidir.",
+   "timber": "Geleneksel Alanya evlerinde taş duvarların içine belirli aralıklarla ahşap hatıllar yerleştirilmiş, manzaraya bakan üst katlar bağdadi tekniğiyle kurulmuş ve çardak adı verilen açık çıkmalar eklenmiştir. Kaynaklar bu yapılarda katran, karaçam ve kızılçam kullanıldığını belirtir. Restorasyon niteliğindeki işlerde ağaç türü, kesit ve birleşim detayının özgün örneğe uyması beklenir; yeni yapılan teras ve pergolalarda da bu dil referans alınabilir.",
+   "architecture": "Kale yamacındaki evlerin restoran, kafe veya butik konaklamaya dönüştürülmesinde mutfak bacası, ıslak hacim ve iklimlendirme gibi çağdaş donatıların özgün taş ve ahşap strüktüre zarar vermeden yerleştirilmesi ana tasarım problemidir. Şehir merkezindeki ticari mekânlarda ise D400'ün kent içinden geçmesi ve yaz trafiği, sevkiyat ve moloz çıkışının gece ya da erken sabah saatlerine alınmasını gerektirebilir. Kale içinde ise taşıma büyük ölçüde elle yapılır."
+  },
+  "sss": [
+   [
+    "Alanya Kalesi içindeki bir yapıda onarım için süreç nasıl işler?",
+    "Kale içindeki Tophane ve Hisariçi mahallelerinde tescilli sivil mimarlık örnekleri bulunur. Onarım ve restorasyon talepleri Alanya Belediyesi Koruma Uygulama ve Denetim Bürosu ile Antalya Kültür Varlıklarını Koruma Bölge Kurulunun iznine tabi olabilir; yapının tescil durumu ve izlenecek usul proje başında bu idarelerden teyit edilmelidir."
+   ],
+   [
+    "Alanya'daki bir şantiyeye ekip ve malzeme ulaşımında hangi havalimanı kullanılır?",
+    "En yakın seçenek, 2010'da hizmete giren ve Alanya'ya karayoluyla yaklaşık yarım saat uzaklıktaki Gazipaşa–Alanya Havalimanı'dır. Uçuş seçeneği daha geniş olan Antalya Havalimanı ise yaklaşık 121 km mesafededir. Batıdaki Avsallar ve Okurcalar tesisleri için Antalya yönü, merkez ve doğu için Gazipaşa yönü genellikle daha kısa sürer."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Alanya",
+   "https://dergipark.org.tr/en/download/article-file/395352",
+   "https://en.wikipedia.org/wiki/Gazipa%C5%9Fa%E2%80%93Alanya_Airport",
+   "https://en.wikipedia.org/wiki/%C4%B0ncekum_Nature_Park"
+  ]
+ },
+ "kas": {
+  "bolge": [
+   "Kaş, Antalya kent merkezinin yaklaşık 170 km batısında, denize doğru inen bir yamaca kurulu küçük bir liman kasabasıdır; antik Antiphellos'un üzerinde gelişmiştir. İlçede havalimanı yoktur; ulaşım Antalya veya Dalaman havalimanlarından D400 karayoluyla sağlanır. Konaklama stoku butik oteller, pansiyonlar ve yamaç villalarından oluşur; dalış, yat ve doğa sporları turizmi belirleyicidir. Kasabanın karşısındaki Meis Adası'na düzenli feribot seferleri yapılır. Eğimli ve dar sokaklar, şantiye ölçeğini doğrudan sınırlar.",
+   "İlçenin doğusunda Uluburun'dan Demre ovasına uzanan kıyı, 1990'da Kaş-Kekova Özel Çevre Koruma Bölgesi ilan edilmiştir; resmî kaynaklar bu kıyının sarp olduğunu, plaj bulunmadığını ve erişimin çoğunlukla tekneyle sağlandığını belirtir. İlçedeki bazı planlama alanlarının jeolojik etütlerinde yüksek eğimli yamaçlar, heyelan ve kaya düşmesi açısından önlem gerektiren alan olarak sınıflandırılmıştır. Yağış kasım–mart arasında yoğunlaşır; yazlar sıcak ve kuraktır. Bu nedenle yamaç parsellerinde zemin değerlendirmesi önem taşır."
+  ],
+  "notlar": {
+   "hospitality": "Kaş'ta butik otel ve pansiyonlar küçük, eğimli parsellerde yer aldığından şantiye alanı çoğu zaman yapının kendisiyle sınırlıdır; malzeme küçük araçlarla ve günlük ihtiyaç kadar getirilir. En yakın havalimanlarının saatler süren karayolu mesafesinde olması, eksik malzemenin hızla tamamlanmasını zorlaştırır; sipariş listesi yedekli hazırlanmalıdır. Yağışın kasım–mart arasına toplanması nedeniyle çatı ve cephe işleri sonbahar başına veya ilkbahara yerleştirilmelidir.",
+   "timber": "Plajın az olduğu sarp ve kayalık Kaş kıyısında denize giriş çoğunlukla kayaya oturtulan ahşap platformlar ve merdivenlerle sağlanır. Bu yapılarda ankrajın kayaya nasıl yapılacağı, dalga sıçramasına açık bağlantı elemanlarının korozyon sınıfı ve kış fırtınalarında sökülebilirlik birlikte tasarlanmalıdır. Kıyıdaki her platform kıyı mevzuatına, Kekova tarafında ayrıca özel çevre koruma bölgesi koşullarına tabi olabilir; izin durumu önceden teyit edilmelidir.",
+   "architecture": "Yamaç villalarında teras, havuz ve istinat duvarı birlikte çalışan bir sistemdir; renovasyonda yalnızca kaplamaların değil, drenajın ve duvar arkasındaki su basıncının da incelenmesi gerekir. Jeolojik etütlerde heyelan ve kaya düşmesi riski tanımlanan yamaçlarda yük artıran eklemeler için zemin ve statik değerlendirme yaptırılmalıdır. Sahibi bölge dışında yaşayan villalarda uzaktan onay ve düzenli fotoğraflı raporlama düzeni işin başında kurulmalıdır."
+  },
+  "sss": [
+   [
+    "Kaş'a en yakın havalimanı hangisidir ve bu durum şantiyeyi nasıl etkiler?",
+    "Kaş'ta havalimanı yoktur; ilçeye Antalya veya Dalaman havalimanlarından karayoluyla ulaşılır ve Antalya kent merkezi yaklaşık 170 km uzaklıktadır. Bu mesafe nedeniyle malzeme sevkiyatının toplu ve eksiksiz yapılması, ekip konaklamasının ise iş süresince ilçede çözülmesi önerilir."
+   ],
+   [
+    "Kekova ve Üçağız tarafındaki bir tesiste çalışma için özel izin gerekir mi?",
+    "Bu kıyı 1990'dan beri Kaş-Kekova Özel Çevre Koruma Bölgesi içindedir ve arkeolojik kalıntılar bakımından zengindir. Yapı ve kıyı düzenlemeleri Tabiat Varlıklarını Koruma idaresinin, kalıntı bulunan alanlarda ayrıca koruma kurulunun iznine tabi olabilir; erişimin büyük ölçüde tekneyle sağlandığı da hesaba katılmalıdır."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Ka%C5%9F",
+   "https://webdosya.csb.gov.tr/db/tabiat/icerikler/kekova-20211124130122.pdf",
+   "https://webdosya.csb.gov.tr/db/antalya/duyurular/5000_n-p_par-20231121091454.pdf",
+   "https://en.wikipedia.org/wiki/Dalaman_Airport"
+  ]
+ },
+ "kalkan": {
+  "bolge": [
+   "Kalkan, Kaş ilçesine bağlı bir mahalledir; 1920'lere kadar Kalamaki adıyla anılan bir Rum liman kasabasıydı ve Kaş ile Fethiye arasındaki tek korunaklı limandı. Köyiçi olarak bilinen tarihi çekirdek 1982'de kentsel sit alanı ilan edilmiştir. Buradaki geleneksel evler çoğunlukla iki katlı, dikdörtgen planlı taş yapılardır; duvarlarda ahşap hatıl, çatıda ahşap strüktür ve denize bakan cephede ahşap balkon karakteristiktir. Bu öğeler, tarihi çekirdekteki yenileme kararlarının ana referansıdır.",
+   "Yerleşim yüzde 15–25 eğimli yamaçlara kuruludur; yapılar kademelenerek denize iner, bazı çatılar teras olarak kullanılır. Turizm 1970'lerde başlamış, 2000'lerden sonra yamaçlara yayılan yeni yapılaşmayla büyümüştür. Kalkan idari olarak Antalya'ya bağlı olsa da ulaşım bakımından Fethiye yönüyle daha güçlü ilişkilidir; hava yolu erişiminde Dalaman Havalimanı kullanılır. Yakınındaki Patara kumsalı deniz kaplumbağası yuvalama alanıdır ve özel çevre koruma bölgesi içindedir. Yamaç yerleşimi, şantiye erişimini de belirleyen ana etkendir."
+  ],
+  "notlar": {
+   "hospitality": "Köyiçi'ndeki butik otel ve pansiyonlarda koruma planının durumu zaman içinde değiştiğinden, hangi plan hükmünün geçerli olduğu ve müdahalenin kurul iznine tabi olup olmadığı proje başında Antalya Kültür Varlıklarını Koruma Bölge Kurulu ile Kaş Belediyesinden teyit edilmelidir. Eğim nedeniyle bazı zemin katlar toprağa gömülüdür; bu hacimlerde nem, havalandırma ve su yalıtımı, iç mekân yenilemesinden önce çözülmesi gereken konulardır.",
+   "timber": "Geleneksel Kalkan evlerinin ahşap balkonları yaklaşık 120 cm derinliğinde, cephe genişliğinin üçte biri kadardır ve çoğunlukla denize bakar; sit içindeki yenilemelerde bu oran ve detay referans alınmalıdır. Yamaç villalarında ise deniz manzaralı teras deckleri yoğun güneşe ve tuzlu rüzgâra tam açıktır; yüksek yoğunluklu sert ağaçlar, gizli bağlantı ve teras altında etkili su tahliyesi önerilir. Korkuluk yükseklikleri kot farkına göre ayrıca hesaplanmalıdır.",
+   "architecture": "Kademeli oturan villalarda bir üst kotun terası çoğu zaman alt kotun çatısıdır; kaplama yenilemesi su yalıtımıyla birlikte ele alınmazsa alt hacimlerde sızıntı kaçınılmaz olur. Eğimli sokaklar büyük araç girişini sınırladığından havuz ekipmanı, cam ve uzun keresteler için taşıma yöntemi keşifte belirlenmelidir. Yaz sezonuna yetişmesi gereken villalarda işlerin kış aylarına sığdırılması, yağışlı günlere karşı yedek süre bırakılmasını gerektirir."
+  },
+  "sss": [
+   [
+    "Kalkan Köyiçi'ndeki bir evde cephe veya balkon yenilemesi izne tabi mi?",
+    "Köyiçi 1982'den beri kentsel sit alanıdır; buradaki yapılarda cephe, çatı ve balkon gibi dış görünümü etkileyen müdahaleler Antalya Kültür Varlıklarını Koruma Bölge Kurulunun iznine tabi olabilir. Yapının tescil durumu ve geçerli plan koşulları proje başında kurul müdürlüğünden teyit edilmelidir."
+   ],
+   [
+    "Kalkan'a ulaşım ve malzeme sevkiyatı hangi yönden yapılır?",
+    "Kalkan idari olarak Antalya'ya bağlıdır, ancak ulaşım açısından Fethiye yönüyle daha yakın ilişkilidir ve hava yolunda Dalaman Havalimanı kullanılır. Sevkiyat kıyı karayolundan gelir; yamaçtaki eğimli sokaklarda son taşıma çoğu zaman küçük araçlarla veya elle yapılır, bu nedenle paket boyutları önceden planlanmalıdır."
+   ]
+  ],
+  "kaynaklar": [
+   "https://openaccess.bilgi.edu.tr/bitstreams/97666e5f-98aa-43e3-9ff2-4e42aec36a3c/download",
+   "https://en.wikipedia.org/wiki/Kalkan",
+   "https://en.wikipedia.org/wiki/Dalaman_Airport",
+   "https://webdosya.csb.gov.tr/db/tabiat/icerikler/patara-20200128101000.pdf"
+  ]
+ },
+ "cirali": {
+  "bolge": [
+   "Çıralı, Kemer ilçesinde, yaklaşık 3,5 km uzunluğundaki kumsalıyla Caretta caretta kaplumbağalarının önemli yuvalama alanlarından biridir; kumsalın ucunda Olympos antik kenti, yamaçta ise Yanartaş bulunur. Çıralı-Yanartaş doğal sit alanı 2021'de kesin korunacak hassas alan ilan edilmiştir. Adrasan ise Kumluca'ya bağlıdır ve Antalya'ya yaklaşık 90 km uzaklıktadır. Her iki koy da Olimpos-Beydağları Sahil Milli Parkı'nın yakın çevresindedir. Bu nedenle küçük ölçekli işlerde bile statü kontrolü gerekir.",
+   "Bölgede konaklama pansiyon, bungalov ve küçük butik tesislerle sınırlıdır. Adrasan için hazırlanan çevre düzeni planında otel ve pansiyonlar için iki kat ve 6,50 metre yükseklik, bungalov türü temelsiz ve sökülüp takılabilir yapılar için 3,50 metre sınırı; ekolojik turizm alanlarında ise doğal taş veya ahşap kullanımı öngörülmüştür. Aynı plan raporu, aşırı yağışta sazlık alanda su basma, yamaçlarda ise kaya düşmesi riskine dikkat çeker."
+  ],
+  "notlar": {
+   "hospitality": "Çıralı ve Adrasan'daki küçük tesislerde yenileme, parselin sit derecesi, milli parka konumu ve geçerli plan hükümleri netleşmeden programlanmamalıdır; bu statüler komşu parseller arasında bile değişebilir. Kumsala yakın işletmelerde dış aydınlatmanın yuvalama döneminde kumsala taşmaması, bahçe düzenlemelerinin ise kum alanına müdahale etmemesi beklenir. Dere yatağına ve sazlığa komşu parsellerde zemin kotu ve drenaj, iç mekân işlerinden önce ele alınmalıdır.",
+   "timber": "Ahşap bungalovlar bölgenin tipik konaklama birimidir; Adrasan'a ilişkin plan hükümleri bu yapıları temelsiz, sökülüp takılabilir ve ruhsata bağlı olarak tanımlar. Bu çerçevede taşıyıcının zemine noktasal ayaklarla oturması, zeminle ahşap arasında hava boşluğu bırakılması ve birleşimlerin sökülebilir olması hem mevzuata hem malzeme ömrüne hizmet eder. Dere kenarındaki nemli mikroiklimde alt yüzeylerin havalandırılması ve düzenli koruyucu uygulaması özellikle önemlidir."
+  },
+  "sss": [
+   [
+    "Adrasan'da ahşap bungalov yapmak veya yenilemek için ruhsat gerekir mi?",
+    "Adrasan'a ilişkin çevre düzeni planı hükümleri, bungalov türü temelsiz ve sökülüp takılabilir yapılara ruhsat alınması şartıyla ve en fazla 3,50 metre yükseklikle izin verir. Parsele uygulanacak güncel plan ve yapılaşma koşulları proje başında Kumluca Belediyesi ve ilgili idarelerden teyit edilmelidir."
+   ],
+   [
+    "Çıralı'da kumsala yakın tesislerde hangi koruma statüleri devreye girer?",
+    "Çıralı kumsalı deniz kaplumbağası yuvalama alanıdır; Çıralı-Yanartaş doğal sit alanı 2021'de kesin korunacak hassas alan ilan edilmiş, çevrede ayrıca milli park ve arkeolojik alanlar bulunmaktadır. Bir parselin hangi statüde kaldığı ve yapılabilecek işler proje başında Tabiat Varlıklarını Koruma idaresinden teyit edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/%C3%87%C4%B1ral%C4%B1",
+   "https://webdosya.csb.gov.tr/db/mpgm/editordosya/file/CDP_25000/Adrasan/Adrasan_PLAN_ACIKLAMA_RAPORU.pdf",
+   "https://www.gazetevatan.com/gundem/galeri-ciralidaki-yanartas-kesin-korunacak-hassas-alan-ilan-edildi-1394279",
+   "https://en.wikipedia.org/wiki/Beyda%C4%9Flar%C4%B1_Coastal_National_Park"
+  ]
+ },
+ "bodrum": {
+  "bolge": [
+   "Bodrum yarımadasının yapı kimliği, Kültür ve Turizm Bakanlığının tanıtım metinlerinde de vurgulanan mavi pencereli beyaz evlerle tanımlanır. Bodrum Belediyesinin 2009'da kabul ettiği ve onay için Muğla koruma kuruluna gönderilen planlar, daha önce beş kata kadar izin verilen bölgelerde yapı yüksekliğini iki kat ve yaklaşık 6,50 metreyle sınırlamayı hedeflemiştir. Yarımadada butik oteller, villa siteleri, beach club'lar ve büyük resortlar iç içedir; Gümüşlük gibi antik kent üzerine kurulu yerleşimler sit alanı statüsündedir.",
+   "Milas-Bodrum Havalimanı, Bodrum'un yaklaşık 36 km kuzeydoğusundadır; Dalaman ve İzmir havalimanları çok daha uzaktadır. Yarımadada hâkim rüzgâr kuzeybatı yönlüdür, ilkbaharda ise güney rüzgârları öne çıkar. Bodrum Kalesi'nin iki yanındaki koylar ile Turgutreis ve Yalıkavak'taki marinalar yat trafiğini belirler. Turistik yörelere ilişkin uygulama kapsamında yarımadada 15 Mayıs–15 Ekim arasında inşaat faaliyetleri durdurulmakta, ağır tonajlı araç, hafriyat kamyonu, beton mikseri ve kırıcı kullanımı denetlenmektedir."
+  ],
+  "notlar": {
+   "hospitality": "Bodrum'da otel yenilemesinin takvimi neredeyse tamamen 15 Ekim–15 Mayıs aralığına sıkışır; yasak dönemi başladığında kırıcı, mikser ve hafriyat aracı gerektiren hiçbir kalem açıkta kalmamalıdır. Kış aylarında yarımadadaki tüm şantiyeler aynı pencereyi kullandığından usta, iskele ve nakliye kapasitesi erken bağlanmalıdır. Kat ekleme, kütle büyütme veya cephe değişikliği içeren işlerde parselin plan notları ve sit durumu proje başında belediye ve ilgili kuruldan teyit edilmelidir.",
+   "timber": "Kuzeybatıdan esen hâkim rüzgâra açık kıyılarda ahşap pergola ve gölgelik sistemlerinin kaldırma kuvvetine karşı ankrajı, kaplama seçiminden önce hesaplanmalıdır. Bakanlığın 2021 genelgesine göre rekreasyon amaçlı iskeleler sökülüp takılabilir ahşap veya benzeri malzemeden, en fazla 3 metre genişlik ve 100 metrekare alanla yapılabilir; üzerinde kapalı yapı ve ticari faaliyet bulunamaz. Başvurular Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğüne yapılır.",
+   "architecture": "Yarımadadaki villalarda iki kat ve düşük yükseklik sınırı, ilave hacim ihtiyacını çoğu zaman bodrum katlara ve teraslara yönlendirir; bu alanların plan hükümleri açısından hesaba katılıp katılmadığı mutlaka kontrol edilmelidir. Beyaz kübik cephe dili, sıva ve boya seçiminde güneş ışığını yansıtan, tuzlu havaya dayanıklı ürünleri öne çıkarır. Kıyıya taşan teras veya platform düzenlemeleri, belediye yetkisini aşarak Bakanlık iznine bağlı olabilir."
+  },
+  "sss": [
+   [
+    "Bodrum'da inşaat yasağı hangi tarihler arasında uygulanır?",
+    "Son yıllarda yarımada genelinde 15 Mayıs–15 Ekim arasında inşaat faaliyetleri durdurulmakta; belediye bu dönemde ağır tonajlı araçlar, hafriyat kamyonları, beton mikserleri ve kırıcıların kullanılmamasını istemektedir. Kapsam ve istisnalar her yıl değişebileceğinden takvim kurulurken Muğla Valiliği ve Bodrum Belediyesinin güncel duyurusu teyit edilmelidir."
+   ],
+   [
+    "Bodrum'da bir yapıya kat eklenebilir mi?",
+    "Yarımadanın büyük bölümünde planlar düşük yoğunluk ve iki katlı yapılaşmayı esas alır; bazı plan notlarında yükseklik 6,50 metre olarak belirlenmiştir. Kat ekleme ruhsata ve parselin plan koşullarına bağlıdır, sit alanlarında ayrıca koruma kurulu izni gerekebilir. Proje başında belediyenin imar birimiyle teyit edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://mugla.ktb.gov.tr/Eklenti/104513%2Cbodrum-trpdf.pdf",
+   "https://www.ntv.com.tr/ekonomi/bodrum-artik-iki-katli,VtJZPFbJe0-hcmk4u1KSeg",
+   "https://webdosya.csb.gov.tr/db/mugla/duyurular/mugla-ili--8230-89254-20240819153929.pdf",
+   "https://en.wikipedia.org/wiki/Bodrum_Airport",
+   "https://webdosya.csb.gov.tr/db/mugla/duyurular/turkbuku-dogusu--8230-89326-20240821143907.pdf",
+   "https://www.dha.com.tr/gundem/bodrumda-insaat-yasaklari-basladi-2639974",
+   "https://www.gzt.com/gundem/bodrum-insaat-yasagi-15-ekime-kadar-surecek-olan-kisitlamalar-bugun-resmen-basladi-ekonomi-haberleri-4224222",
+   "https://www.alomaliye.com/2025/04/28/turistik-yorelerde-yurutulen-insaat-faaliyetleriyle-ilgili-genelge-2025-3/",
+   "https://www.ntv.com.tr/turkiye/sahillere-iskele-yasagi81-ile-yeni-genelge,J-0JcUigpEKMA2DCKY5IOw",
+   "https://www.bodrum.bel.tr/en/haber.php?id=9282"
+  ]
+ },
+ "yalikavak": {
+  "bolge": [
+   "Yalıkavak, Bodrum yarımadasının kuzey kıyısında, Bodrum merkezine yaklaşık 18 km uzaklıkta bir mahalledir. Geçmişte yarımadanın başlıca sünger avcılığı limanıydı; bugün ise büyük bir marina, tatil konutları, butik oteller, mağaza ve restoranlarla bir turizm merkezine dönüşmüştür. Tepelerdeki yel değirmenleri yerleşimin simgesidir; bunlardan 1859'da yapılan biri 2005'te restore edilmiştir. Perşembe günleri kurulan geniş pazar, yerel trafik planlamasında hesaba katılması gereken bir gündür.",
+   "Kuzeyde Yalıkavak'a bağlı Küdür Yarımadası'nda kaya mezarları ve kesin korunacak doğa alanı bulunur. Bodrum genelinde hâkim rüzgâr kuzeybatıdandır ve Yalıkavak bu rüzgâra açık bir koydadır; bölge 2009'da bir uluslararası rüzgâr sörfü şampiyonasına ev sahipliği yapmıştır. Ulaşım Milas-Bodrum Havalimanı üzerinden yarımada içi yollarla sağlanır. Yalıkavak da yarımadanın geri kalanı gibi yaz aylarındaki inşaat kısıtlamalarına tabidir. Rüzgâr, dış mekân imalatlarının detaylandırılmasında belirleyici etkendir."
+  ],
+  "notlar": {
+   "hospitality": "Marina çevresindeki butik otel ve rezidanslarda misafir profili sezon boyunca yüksek beklentiyle gelir; yenileme kış penceresine sıkıştığından tasarım onayı, numune ve sipariş süreçleri yaz bitmeden tamamlanmalıdır. Perşembe pazarı ve marina etkinlikleri gibi yoğun günlerde dar mahalle yollarında sevkiyat zorlaşır. Küdür tarafındaki koruma alanlarına komşu parsellerde yapılacak dış mekân düzenlemelerinin izin durumu ayrıca teyit edilmelidir. Onay süreçleri uzarsa kış penceresi kolayca kaçırılır.",
+   "timber": "Rüzgâra açık Yalıkavak kıyısında teras decklerinin alt yapısı yalnızca düşey yüke göre değil, rüzgârın plakaların altına girerek yarattığı emme etkisine göre de bağlanmalıdır. Restoran ve beach club platformlarında sık değişen kalabalık, yüzeyde hızlı aşınma ve gevşeyen vidalar olarak geri döner; gizli klips sistemlerinin sezon öncesi kontrol listesine alınması önerilir. Gölgelik bezleri ve hareketli örtüler rüzgâr hızına göre otomatik toplanabilmelidir.",
+   "architecture": "Yamaçlara yerleşen villalarda manzara için büyük açıklıklı cam cepheler yaygındır; kuzeybatı rüzgârının taşıdığı tuz ve toz, doğramaların ve sürme mekanizmaların bakım aralığını kısaltır. Havuz, teras ve peyzaj genellikle kademeli istinat duvarlarına dayandığından renovasyon öncesinde drenaj hatları incelenmelidir. Marina çevresindeki ticari birimlerde ise yönetim kurallarının çalışma saatlerini ve malzeme girişini sınırlayabileceği dikkate alınmalıdır. Bu tür kurallar iş programına baştan eklenmelidir."
+  },
+  "sss": [
+   [
+    "Yalıkavak'ta perşembe günleri şantiye lojistiği neden zorlaşır?",
+    "Yalıkavak'ta perşembe günleri geniş bir semt pazarı kurulur ve çevre illerden gelen satıcılarla mahalle trafiği belirgin şekilde artar. Bu nedenle büyük sevkiyatların, vinç gerektiren işlerin ve moloz çıkışının mümkünse pazar günü dışına planlanması önerilir. Erken saat sevkiyatı da bir seçenektir."
+   ],
+   [
+    "Yalıkavak'ta yaz aylarında tadilat yapılabilir mi?",
+    "Bodrum yarımadasında son yıllarda 15 Mayıs–15 Ekim arasında gürültü ve kirlilik yaratan inşaat faaliyetleri durdurulmaktadır. Hangi tadilat kalemlerinin bu kapsamın dışında kalabileceği her yıl yayımlanan karara bağlıdır; iş takvimi kurulmadan önce Bodrum Belediyesi ve Muğla Valiliğinden teyit edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Yal%C4%B1kavak",
+   "https://mugla.ktb.gov.tr/Eklenti/104513%2Cbodrum-trpdf.pdf",
+   "https://webdosya.csb.gov.tr/db/mugla/duyurular/turkbuku-dogusu--8230-89326-20240821143907.pdf",
+   "https://www.gzt.com/gundem/bodrum-insaat-yasagi-15-ekime-kadar-surecek-olan-kisitlamalar-bugun-resmen-basladi-ekonomi-haberleri-4224222",
+   "https://www.alomaliye.com/2025/04/28/turistik-yorelerde-yurutulen-insaat-faaliyetleriyle-ilgili-genelge-2025-3/"
+  ]
+ },
+ "turkbuku": {
+  "bolge": [
+   "Göltürkbükü, Bodrum yarımadasının kuzey kıyısında, Bodrum merkezine yaklaşık 14 km, havalimanına yaklaşık 45 km uzaklıktadır. Türkbükü, antik Karyanda kentinin bulunduğu yerde, çevresi yüksek tepelerle kuşatılmış korunaklı bir limana sahiptir. Geniş kum plajı yoktur; bunun yerine yarım daire biçiminde uzanan kıyı yürüyüş yolu boyunca restoranlar, butik oteller, beach club'lar ve denize uzanan iskeleler sıralanır. Konaklama stoku büyük ölçüde villalar ve küçük ölçekli lüks otellerden oluşur.",
+   "Koyun doğusunda ilan edilmiş Türkbükü Doğusu Turizm Merkezi bulunur; buraya ilişkin plan raporunda alanın bir bölümünün III. derece arkeolojik sit içinde kaldığı, yamaçların kaya düşmesi açısından önlem gerektirdiği ve kıyının ilk bandının kamu kullanımına açık tutulacağı belirtilir. Bodrum'un genel rüzgâr rejimi kuzeybatı yönlüdür. Kısa ve yoğun yaz sezonu, yarımadadaki yaz inşaat kısıtlamasıyla birleşince uygulama penceresini sonbahar ortasından ilkbahar ortasına daraltır."
+  ],
+  "notlar": {
+   "hospitality": "Türkbükü'nde oteller ile beach club'lar aynı kıyı yürüyüş yolunu paylaşır; yenileme sırasında yolun kamu kullanımına açık kalması ve malzemenin yaya trafiğini kesmeden taşınması gerekir. Tepelerle çevrili koyda araç erişimi sınırlı olduğundan büyük parçalar için tekneyle taşıma da seçenekler arasında değerlendirilebilir. Yamaçtaki tesislerde kaya düşmesi riski tanımlanmış alanlar bulunduğundan ek yük getiren işlerde zemin değerlendirmesi yapılmalıdır.",
+   "timber": "Bakanlığın 2021 genelgesi rekreasyon iskelelerinde kapalı yapıyı ve ticari kullanımı yasaklar; ruhsatsız veya ruhsatına aykırı iskelelerin kıyı mevzuatı kapsamında kaldırılacağını belirtir. Türkbükü'nde mevcut bir iskelenin yenilenmesine geçmeden önce ruhsatı, ölçüleri ve kullanım biçimi bu çerçeveyle karşılaştırılmalıdır. Uygun bulunan yapılarda sökülebilir taşıyıcı, paslanmaz bağlantı ve modüler panel kurgusu, sonraki denetim ve bakımı kolaylaştırır. Bu kayıtlar, olası denetimlerde de işletmenin elini güçlendirir.",
+   "architecture": "Kıyı şeridindeki restoranlarda mutfak, depo ve servis alanları çoğunlukla dar arka parsellere sıkışmıştır; yenilemede bu alanların havalandırma ve yangın güvenliği koşulları da birlikte ele alınmalıdır. Beach club'larda gece kullanımı nedeniyle aydınlatma, ses yalıtımı ve dış mekân elektrik tesisatının neme dayanımı tasarımın parçası olmalıdır. Koyun kuzeye açık konumu, gölgelendirme sistemlerinde rüzgâr yükünü ayrıca hesaplamayı gerektirir. Ankraj detayları kaplamadan önce çözülmelidir."
+  },
+  "sss": [
+   [
+    "Türkbükü'nde bir beach club iskelesi yenilenebilir mi?",
+    "Mevcut iskelenin ruhsatlı olup olmadığı ve ruhsatına uygun kullanılıp kullanılmadığı belirleyicidir. 2021 genelgesine göre rekreasyon iskeleleri sökülebilir malzemeden yapılır, üzerinde kapalı yapı ve ticari faaliyet bulunamaz. Yenileme öncesinde Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğünden durum teyit edilmelidir."
+   ],
+   [
+    "Türkbükü'ne ekip ve malzeme hangi yoldan ulaşır?",
+    "Göltürkbükü Bodrum merkezine yaklaşık 14 km, Milas-Bodrum Havalimanı'na yaklaşık 45 km uzaklıktadır. Koy yüksek tepelerle çevrili olduğundan iniş yolları eğimli ve dardır; uzun malzemenin taşınması için araç boyu ve dönüş yarıçapı keşif sırasında kontrol edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://mugla.ktb.gov.tr/Eklenti/104513%2Cbodrum-trpdf.pdf",
+   "https://en.wikipedia.org/wiki/T%C3%BCrkb%C3%BCk%C3%BC",
+   "https://webdosya.csb.gov.tr/db/mugla/duyurular/turkbuku-dogusu--8230-89326-20240821143907.pdf",
+   "https://www.ntv.com.tr/turkiye/sahillere-iskele-yasagi81-ile-yeni-genelge,J-0JcUigpEKMA2DCKY5IOw",
+   "https://www.gzt.com/gundem/bodrum-insaat-yasagi-15-ekime-kadar-surecek-olan-kisitlamalar-bugun-resmen-basladi-ekonomi-haberleri-4224222"
+  ]
+ },
+ "gundogan": {
+  "bolge": [
+   "Gündoğan, Bodrum yarımadasının kuzeyinde, Yalıkavak ile Göltürkbükü arasındaki yol üzerinde yer alan küçük bir turistik yerleşimdir. Eski adları Vera ve Farilya olan mahalle, Gündoğan adını 1961'den sonra almıştır. Çevrede Leleg mezar taşları, eski yel değirmenleri, su sarnıçları, Bakır ve Tunç Çağı buluntuları veren Peynir Çiçeği Mağarası ile çeşitli kilise kalıntıları bulunur; bu nedenle bazı parsellerde arkeolojik açıdan hassasiyet söz konusu olabilir.",
+   "Kültür ve Turizm Bakanlığı Gündoğan'ı yarımadanın en uzun plajlarından birine sahip yerleşimler arasında sayar; koydan tekneyle kısa sürede Apostol Adası'na ulaşılır. Bakanlık kaynakları Gündoğan'ı rüzgâr sörfüne elverişli yerler arasında gösterir; yarımadanın hâkim rüzgârı kuzeybatı yönlüdür. Konaklama ağırlıklı olarak villalar, küçük butik oteller ve pansiyonlardan oluşur. Ulaşım Milas-Bodrum Havalimanı'ndan yarımada içi yollarla sağlanır. Sakin koy ölçeği, şantiye düzeninin de küçük tutulmasını gerektirir."
+  ],
+  "notlar": {
+   "hospitality": "Gündoğan'daki tesislerin çoğu az odalı butik otel ve pansiyonlardır; bu ölçekte yenileme, tek seferde tüm tesisi kapatıp kış aylarında tamamlanacak biçimde planlanabilir. Çevrede kayıtlı arkeolojik kalıntılar bulunduğundan zemin kazısı, havuz veya altyapı hattı gerektiren işlerde parselin sit durumunun önceden sorgulanması önerilir. Yarımadanın tüm şantiyeleri aynı kış penceresini kullandığından ekip planlaması erken yapılmalıdır. Bu da tasarım ve sipariş süreçlerinin yaz aylarında tamamlanmasını gerektirir.",
+   "timber": "Rüzgâr sörfüne elverişli olarak anılan Gündoğan kıyısında plaj üstü platform ve gölgeliklerde yatay yüke dayanıklı bağlantılar ile hızla toplanabilen örtü sistemleri öne çıkar. Uzun kumsal üzerinde kurulan ahşap yürüme yollarında kumun alt yapıya dolmaması için yükseltilmiş taşıyıcı ve açık derzler tercih edilmelidir. Kıyıya taşan her yapının kıyı mevzuatı açısından izne tabi olabileceği proje başında dikkate alınmalıdır.",
+   "architecture": "Gündoğan'da yamaç villaları, sakin koy ölçeğiyle uyumlu düşük kütleli yapılardır; renovasyonda ek hacim yerine mevcut teras ve avluların daha verimli kullanımı öne çıkar. Taş duvar ve beyaz sıva kombinasyonunda tuzlu rüzgârın neden olduğu yüzey kabarmaları, boya yenilemeden önce sıva onarımı gerektirebilir. Eğimli parsellerde istinat duvarı arkasındaki drenaj, havuz ve teras yenilemesiyle birlikte ele alınmalıdır. Bu kontroller kaplama işlerinden önce yapılmalıdır."
+  },
+  "sss": [
+   [
+    "Gündoğan'da kazı gerektiren bir işte nelere dikkat edilmelidir?",
+    "Gündoğan çevresinde Leleg mezar taşları, sarnıçlar, kilise kalıntıları ve Peynir Çiçeği Mağarası gibi arkeolojik değerler bulunur. Temel, havuz veya altyapı kazısı öncesinde parselin sit alanı içinde olup olmadığı Muğla Kültür Varlıklarını Koruma Bölge Kurulu ve belediyeden teyit edilmelidir."
+   ],
+   [
+    "Gündoğan'daki bir villada yenileme için en uygun dönem hangisidir?",
+    "Yarımadada yaz aylarında inşaat faaliyetleri kısıtlandığından ve villalar sezonda kullanıldığından işler genellikle ekim ortasından mayıs ortasına kadar yürütülür. Yağışlı günler ve kuzeybatı rüzgârı dış cephe işlerini aksatabileceğinden takvimde yedek süre bırakılmalıdır. Malzeme siparişlerinin yaz bitmeden verilmesi de takvimi rahatlatır."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/G%C3%BCndo%C4%9Fan,_Bodrum",
+   "https://mugla.ktb.gov.tr/Eklenti/104513%2Cbodrum-trpdf.pdf",
+   "https://webdosya.csb.gov.tr/db/mugla/duyurular/turkbuku-dogusu--8230-89326-20240821143907.pdf",
+   "https://www.gzt.com/gundem/bodrum-insaat-yasagi-15-ekime-kadar-surecek-olan-kisitlamalar-bugun-resmen-basladi-ekonomi-haberleri-4224222"
+  ]
+ },
+ "torba": {
+  "bolge": [
+   "Torba, Bodrum merkezinin yaklaşık 6 km kuzeydoğusunda, torba biçimli koyu nedeniyle dalgaya ve rüzgâra karşı korunaklı bir mahalledir. Yamaçları zeytinlik ve çam ormanlarıyla kaplıdır; kıyıda kafe ve açık hava restoranları, yamaçlarda ise üst segment oteller ve her şey dahil resortlar yer alır. Bazı üst ölçekli yapılaşmaya rağmen yerleşim kırsal karakterini kısmen korur. Koyda deniz kaplumbağası, yunus ve nadir görülen Akdeniz foku görüldüğü kaydedilmiştir.",
+   "Torba'nın Bodrum merkezine ve havalimanı yönüne yakınlığı, yarımadanın uzak koylarına göre ekip ve malzeme ulaşımını kolaylaştırır. Bodrum genelinde zeytinlik parsellerde emsal değerlerinin düşük tutulduğu, yükseklik sınırlarının ise geleneksel mimariyle uyum gerekçesiyle korunduğu plan belgelerinde görülür. Yarımadanın tamamında olduğu gibi Torba'da da 15 Mayıs–15 Ekim arasında inşaat faaliyetleri durdurulmaktadır; uygulama takvimi bu pencereye göre kurulmalıdır. Kısa mesafe, kış penceresinde iş planını esnekleştirir."
+  ],
+  "notlar": {
+   "hospitality": "Korunaklı koydaki resortlar genellikle yamaç boyunca kademelenen blok ve villa birimlerinden oluşur; yenileme, alt kotlardaki plaj ve restoran alanlarından yukarı doğru veya bloklar halinde etaplanabilir. Bodrum merkezine yakınlık, kısa süreli kapanışlarda bile tedarikçilere hızlı ulaşım sağlar. Zeytinlik niteliğindeki parsellerde ek yapı veya peyzaj değişikliklerinin ayrı kısıtlara tabi olabileceği proje başında belediyeden teyit edilmelidir. Bu kontrol, peyzaj yenilemelerinde de geçerlidir.",
+   "timber": "Dalgadan korunan Torba koyunda iskele ve platformlar açık kıyılara göre daha az dinamik yüke maruz kalır; buna karşın durgun suyun yüzeye yakın kısmında yosun ve kabuklu canlı birikimi taşıyıcı ayaklarda daha belirgin olabilir. Bu nedenle ayak kaplamaları ve sezon başı temizlik erişimi tasarımda düşünülmelidir. Yamaç tesislerindeki teraslarda ise çam iğnesi ve reçine birikimine karşı açık derz ve kolay temizlenen yüzey önerilir.",
+   "architecture": "Torba'daki restoran ve kafeler kıyı yolu boyunca küçük parsellerde yer alır; yenileme sırasında açık oturma alanlarının kıyı kullanımına taşmaması ve kamu geçişinin korunması gerekir. Zeytinlik ve çam ormanıyla çevrili yamaçlarda yaz aylarında yangın riski yüksek olduğundan, dış mekânda kullanılacak malzemelerin ve aydınlatma tesisatının bu açıdan değerlendirilmesi önerilir. Villa yenilemelerinde mevcut zeytin ağaçlarının korunması plan koşulu olabilir."
+  },
+  "sss": [
+   [
+    "Torba'daki bir resortta renovasyon hangi sırayla planlanabilir?",
+    "Yamaç boyunca kademelenen tesislerde iş, bloklar veya kotlar halinde bölünerek yürütülebilir. Ağır taşıt ve hafriyat gerektiren kalemler 15 Ekim'den sonra başlatılıp ilkbahar ortasında bitirilmelidir; sezon açılmadan önce peyzaj ve plaj tesislerinin son kontrolleri için ayrıca süre bırakılması önerilir."
+   ],
+   [
+    "Torba'nın konumu malzeme lojistiğini nasıl etkiler?",
+    "Torba, Bodrum merkezinin yaklaşık 6 km kuzeydoğusundadır; bu yakınlık depolama alanı sınırlı şantiyelerde malzemenin parça parça ve ihtiyaç anında getirilmesine imkân verir. Yine de yaz aylarında ağır araç kısıtlamaları sürdüğünden büyük sevkiyatların kış dönemine toplanması gerekir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Torba,_Bodrum",
+   "https://mugla.ktb.gov.tr/Eklenti/104513%2Cbodrum-trpdf.pdf",
+   "https://webdosya.csb.gov.tr/db/mugla/duyurular/mugla-ili--8230-89254-20240819153929.pdf",
+   "https://www.gzt.com/gundem/bodrum-insaat-yasagi-15-ekime-kadar-surecek-olan-kisitlamalar-bugun-resmen-basladi-ekonomi-haberleri-4224222"
+  ]
+ },
+ "marmaris": {
+  "bolge": [
+   "Marmaris, 1957 Fethiye depremlerinde neredeyse tamamen yıkılmış ve yeniden inşa edilmiş bir liman kentidir; depremden yalnızca kale ve çevresindeki tarihi yapılar zarar görmeden çıkmıştır. 1522'de yeniden inşa edilen kale bugün müze olarak kullanılır. Şehri çevreleyen Marmaris Milli Parkı 1996'da ilan edilmiştir; ormanlarında kızılçam baskındır, nemli vadilerde sığla ağaçları bulunur. Kentin hemen batısındaki İçmeler ile Marmaris neredeyse birbirine bitişik iki tatil bölgesi gibi işler.",
+   "Turunç, Marmaris'in yaklaşık 20 km güneyindedir ve dağlık, düşük hız sınırlı bir yolla ulaşılır; sezonu nisan–ekim arasıdır. En yakın havalimanı olan Dalaman'a otobüsle yaklaşık iki saat sürer. Marmaris ilçesine bağlı Bozburun yarımadasındaki Orhaniye, Hisarönü, Taşlıca ve Bozburun, 1990'da ilan edilen Datça-Bozburun Özel Çevre Koruma Bölgesi içindedir. Kış yağışları yüksektir, mayıs–ekim arası ise genellikle kurak geçer. Bu durum, dış işlerin takvimini belirleyen ana etkendir."
+  ],
+  "notlar": {
+   "hospitality": "Deprem sonrası hızla yeniden yapılaşan Marmaris'te otel stokunun önemli bir kısmı benzer dönemlerde inşa edilmiş betonarme binalardan oluşur; kapsamlı renovasyon öncesinde taşıyıcı sistemin güncel deprem yönetmeliğine göre değerlendirilmesi önerilir. Milli park sınırına komşu tesislerde ilave yapı ve ağaç kesimi ayrı izne tabi olabilir. Kış yağışlarının yoğun olması çatı ve cephe işlerini sonbahar başına veya ilkbahara itmektedir.",
+   "timber": "Marmaris'in yağışlı kışları, sezon dışında açıkta bekleyen ahşap decklerde uzun süreli ıslanma ve yosunlaşma anlamına gelir; kaplamalar arasında hava akışı ve eğimli tahliye bu yüzden kritiktir. Bozburun yarımadasındaki koy işletmelerinde yapılacak iskele ve platformlar Özel Çevre Koruma Bölgesi koşullarına tabi olabilir. Orman içindeki tesislerde kesim ve kaynak gibi kıvılcım çıkaran işler yangın sezonunun dışında planlanmalıdır.",
+   "architecture": "Marmaris çarşısı ve kale çevresindeki dar sokaklarda yer alan restoran ve dükkânlarda malzeme taşıma küçük araçlarla sınırlıdır; tarihi yapılara komşu parsellerde cephe müdahaleleri koruma kurulu iznine tabi olabilir. Yat limanlarına bakan ticari mekânlarda kış aylarında da yatçılara hizmet verildiğinden tamamen kapanmak yerine bölümlere ayrılmış çalışma gerekebilir. Turunç'ta ise sezon nisan–ekim arasıyla sınırlıdır ve işler bu aralığın dışına yerleştirilmelidir."
+  },
+  "sss": [
+   [
+    "Turunç'taki bir tesise malzeme sevkiyatı nasıl planlanmalıdır?",
+    "Turunç, Marmaris'in yaklaşık 20 km güneyindedir ve dağlık, virajlı, düşük hız sınırlı bir yolla ulaşılır. Uzun ve ağır yükler için araç tipi önceden belirlenmeli, sevkiyatlar toplu yapılmalıdır. En yakın havalimanı Dalaman'dır ve ekip ulaşımında yol süresi hesaba katılmalıdır."
+   ],
+   [
+    "Bozburun yarımadasındaki bir otelde yenileme ek izne tabi midir?",
+    "Orhaniye, Hisarönü, Taşlıca, Osmaniye ve Bozburun, Datça-Bozburun Özel Çevre Koruma Bölgesi içindedir. Kütle, kıyı ve peyzaj değişiklikleri içeren işler Tabiat Varlıklarını Koruma idaresinin onayına tabi olabilir; parselin plan durumu proje başında ilgili idareden teyit edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Marmaris",
+   "https://en.wikipedia.org/wiki/Marmaris_National_Park",
+   "https://en.wikipedia.org/wiki/Turun%C3%A7",
+   "https://ktb.gov.tr/EN-36209/how-to-get.html",
+   "https://webdosya.csb.gov.tr/db/tabiat/icerikler/datca-20211124122758.pdf"
+  ]
+ },
+ "fethiye": {
+  "bolge": [
+   "Fethiye, antik Telmessos kentinin üzerine kuruludur; 1934'te bugünkü adını almıştır. Nisan 1957 depremlerinde kentin yapılarının yaklaşık yüzde doksanı hasar görmüş veya yıkılmış, şehir sonrasında modern bir limanla yeniden inşa edilmiştir. Kentin üzerindeki kayalara oyulmuş Amyntas Mezarı ve rıhtım yakınındaki Helenistik tiyatro, tarihi dokunun bugüne kalan parçalarıdır. Kayaköy, merkezin yaklaşık 4 km güneybatısında, terk edilmiş eski bir Rum köyüdür. Bu nedenle kentin yapı stokunun büyük kısmı deprem sonrası döneme aittir.",
+   "Fethiye ve çevresi, 12 Haziran 1988'de ilan edilen Fethiye-Göcek Özel Çevre Koruma Bölgesi içindedir; Çalış sahili Caretta caretta kaplumbağalarının yuvalama alanıdır. Çalış, Barış Manço Bulvarı ve kıyı promenadı boyunca otellerle çevrilidir; Hisarönü ve Ovacık ise iç kesimdeki otel bölgeleridir. Hava yolu ulaşımı Dalaman Havalimanı üzerinden sağlanır. Yazlar uzun, sıcak ve kurak; kışlar ılık ve yağışlıdır. Bu iklim, dış işlerin ilkbahar ve sonbahara toplanmasını gerektirir."
+  ],
+  "notlar": {
+   "hospitality": "Özel Çevre Koruma Bölgesi içinde kalan Fethiye'de ilave yapı, kütle değişikliği veya kullanım dönüşümü içeren otel projeleri Tabiat Varlıklarını Koruma idaresinin plan ve onay süreçlerine tabi olabilir. Çalış kıyısındaki tesislerde kumsala bakan aydınlatma ve plaj düzenlemeleri yuvalama dönemi dikkate alınarak tasarlanmalıdır. Hisarönü ve Ovacık'taki apart ve otellerde ise kıyıya uzaklık lojistiği kolaylaştırırken eğimli yollar araç boyunu sınırlayabilir.",
+   "timber": "Fethiye'nin yat limanı ve marinasındaki tekne trafiği, rıhtım üstü ahşap yüzeylerde yakıt, halat ve ekipman sürtünmesi kaynaklı yıpranma yaratır; yüzey profili ve yağ lekesine dayanım seçimde belirleyicidir. Çalış'ın kum plajında ise yuva bandına giren kalıcı yapılar yerine kaldırılabilir yürüyüş yolları tercih edilmelidir. Kıyı yapılarında izin, Özel Çevre Koruma Bölgesi ve kıyı mevzuatı birlikte değerlendirilerek teyit edilmelidir.",
+   "architecture": "1957 sonrası hızla inşa edilen kent merkezinde ticari yapıların önemli bir kısmı benzer dönem ve tekniklerle yapılmıştır; restoran ve mağaza yenilemelerinde duvar kaldırma veya açıklık büyütme gibi taşıyıcıya dokunan işler statik rapora dayanmalıdır. Kayaköy gibi tarihi alanlara komşu parsellerde ise cephe ve malzeme seçimi koruma kurulu iznine tabi olabilir. Merkezdeki dar sokaklarda sevkiyat küçük araçlarla ve trafiğin seyrek olduğu saatlerde planlanmalıdır."
+  },
+  "sss": [
+   [
+    "Fethiye'de bir otel projesinde hangi idare yetkilidir?",
+    "Fethiye, 1988'den beri Fethiye-Göcek Özel Çevre Koruma Bölgesi içindedir. Bu bölgede imar planları ve plan değişiklikleri Çevre, Şehircilik ve İklim Değişikliği Bakanlığına bağlı Tabiat Varlıklarını Koruma Genel Müdürlüğünün yetkisindedir; ruhsat aşaması ve tarihi alanlardaki ek izinler proje başında ilgili idarelerden teyit edilmelidir."
+   ],
+   [
+    "Çalış sahilindeki tesislerde kaplumbağa yuvalama dönemi neyi değiştirir?",
+    "Çalış plajı Caretta caretta yuvalama alanıdır. Kumsala bakan aydınlatmanın sınırlandırılması, plaj üzerinde kalıcı yapı ve kazıdan kaçınılması ve dış mekân işlerinin yuvalama dönemini rahatsız etmeyecek şekilde programlanması beklenir. Uygulamaya özgü koşullar koruma bölgesi idaresinden teyit edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/Fethiye",
+   "https://webdosya.csb.gov.tr/db/tabiat/icerikler/gocek-20211124123502.pdf",
+   "https://en.wikipedia.org/wiki/Dalaman_Airport"
+  ]
+ },
+ "oludeniz": {
+  "bolge": [
+   "Ölüdeniz, Fethiye'nin yaklaşık 14 km güneyinde, Babadağ'ın eteğinde yer alan bir tatil beldesidir. Lagün, milli doğa koruma alanı niteliğindedir ve çevresinde yapılaşma kesin olarak yasaktır; Ölüdeniz-Kıdrak Tabiat Parkı 1983'te ilan edilmiştir. Fethiye-Göcek Özel Çevre Koruma Bölgesi'ne ilişkin resmî tanıtım metni, lagünü Belcekız mahallesinde konumlandırır. Bu nedenle tesisler lagün kıyısında değil, Belcekız sahili gerisinde ve yamaçlarda yoğunlaşır. Bu durum, kıyı bandındaki her yenileme talebinin kapsamını baştan sınırlar.",
+   "Babadağ'ın yüksekliği ve istikrarlı hava koşulları Ölüdeniz'i yamaç paraşütü için önemli bir merkez yapar; Likya Yolu da buradan doğuya doğru başlar. Yazlar sıcak, kışlar ılıktır ve turizm ağırlıklı olarak yaz aylarında yoğunlaşır. Dalaman Havalimanı bölgeye hizmet veren havalimanıdır. Fethiye'ye bağlı bu beldede apart oteller, oteller ve yamaç villaları sezonluk talebe göre çalışır; bu nedenle kapsamlı işler kış aylarına sıkışır. İş takvimi bu sezonluk düzene göre kurulmalıdır."
+  ],
+  "notlar": {
+   "hospitality": "Ölüdeniz'de lagün ve tabiat parkı sınırlarına yakın tesislerde, mevcut yapı alanının dışına taşan her düzenleme ayrı izinlere tabi olabilir; renovasyon kapsamı bu yüzden mevcut kütle içinde kalacak şekilde tanımlanmalıdır. Belcekız sahili gerisindeki küçük parsellerde şantiye alanı dar olduğundan malzeme günlük ihtiyaca göre getirilmelidir. Yamaç paraşütü etkinlikleri ve yoğun yaya trafiği, sezon içinde sahil şeridinde çalışmayı fiilen kısıtlar.",
+   "timber": "Belcekız sahilindeki işletmelerin ahşap teras ve platformları, gün boyu yoğun güneşe ve kumlu, tuzlu rüzgâra maruz kalır; renk değişimini azaltan yağlar ve aşınmaya dayanıklı yüzey profilleri bu yüzden önemlidir. Tabiat parkı ve lagün kıyısında kalıcı ahşap yapı kurulması kısıtlıdır; sahildeki her yeni platformun izin durumu önceden sorgulanmalıdır. Yamaç villalarında ise teras kotları arasındaki merdiven ve korkuluklar ayrıca hesaplanmalıdır."
+  },
+  "sss": [
+   [
+    "Ölüdeniz lagünü çevresinde yapı yapılabilir mi?",
+    "Lagün koruma altındadır ve çevresinde yapılaşma kesin olarak yasaktır; alan ayrıca 1983'te ilan edilen Ölüdeniz-Kıdrak Tabiat Parkı ve Fethiye-Göcek Özel Çevre Koruma Bölgesi kapsamında değerlendirilir. Mevcut tesislerde yapılacak her işin kapsamı proje başında ilgili idarelerden teyit edilmelidir."
+   ],
+   [
+    "Ölüdeniz'de yenileme işleri için en uygun dönem hangisidir?",
+    "Turizm yaz aylarında yoğunlaşır ve bu dönemde sahil şeridi yaya trafiği ve paraşüt etkinlikleriyle yoğundur. Kapsamlı işlerin sezon dışında, kış yağışlarının hafiflediği ilkbahar başına kadar tamamlanması önerilir; açık hava işleri için hava durumuna bağlı yedek süre bırakılmalıdır."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/%C3%96l%C3%BCdeniz",
+   "https://en.wikipedia.org/wiki/List_of_nature_parks_of_Turkey",
+   "https://webdosya.csb.gov.tr/db/tabiat/icerikler/gocek-20211124123502.pdf",
+   "https://en.wikipedia.org/wiki/Dalaman_Airport"
+  ]
+ },
+ "gocek": {
+  "bolge": [
+   "Göcek, Fethiye'ye bağlı bir mahalledir ve 1988'de ilan edilen Fethiye-Göcek Özel Çevre Koruma Bölgesi içinde yer alır. Yerleşimde çok katlı yapılara izin verilmez; konaklama ağırlıklı olarak iki katlı otel, motel, apart otel ve pansiyonlardan oluşur. Altı marina ile Mavi Yolculuk turlarının başlangıç ve bitiş noktasıdır; koyda yat kiralama ve teknik yat hizmetleri veren çok sayıda işletme bulunur. Körfezdeki adalara özel tekne, balıkçı teknesi veya yatlarla ulaşılır.",
+   "Göcek, Dalaman Havalimanı'na yaklaşık 17 km, Fethiye'ye yaklaşık 28 km uzaklıktadır. Dalaman–Fethiye karayolu üzerindeki ve 2006'da açılan yaklaşık 980 metrelik paralı tünel, Dalaman yönünden ulaşımı belirgin şekilde kolaylaştırmıştır. Koruma bölgesinin resmî tanıtımında Göcek koyu, Kalemya, Samanlık, Boncuklu, Sarsala ve Gemiler koyları ile Şövalye, Tersane, Yassıca ve Domuz adaları anılır. Bu koy ve adaların bir kısmındaki işletmelere yalnızca denizden ulaşılır; bu durum hem malzeme taşımacılığını hem de atık yönetimini doğrudan etkiler."
+  ],
+  "notlar": {
+   "hospitality": "Göcek'teki iki katlı otel ve pansiyonlarda kapasite artışı kat eklemekle değil, mevcut hacmin yeniden düzenlenmesiyle mümkündür; renovasyon kapsamı buna göre kurgulanmalıdır. Havalimanına yakınlık, yat sahibi ve yatırımcıların hızlı onay ziyaretlerine imkân tanır. Marina ve tekne trafiğinin sezon boyunca yoğun olduğu merkezde, iskele ve rıhtım çevresinde sevkiyat saatleri marina işletmeleriyle eşgüdüm içinde belirlenmelidir. Bu eşgüdüm, iş programına baştan yazılmalıdır.",
+   "timber": "Göcek'te koy restoranlarının iskeleleri ve yüzer platformları, Özel Çevre Koruma Bölgesi kuralları ile kıyı mevzuatının kesiştiği bir alandadır; mevcut yapının ruhsatı ve izin kapsamı yenilemeden önce netleştirilmelidir. Rüzgârdan korunan koylarda dalga yükü düşük olsa da yat bağlama halatları ve usturmaçalar ahşap kenarlarda yerel aşınma yaratır. Kenar profillerinde değiştirilebilir koruma şeritleri ve paslanmaz bağlantılar önerilir. Değişim kolaylığı bakım maliyetini düşürür.",
+   "architecture": "Marina çevresindeki restoran, kafe ve yat hizmet binalarında müşteri profili büyük ölçüde yat kullanıcılarından oluşur; sezon boyunca açık kalan bu işletmelerin yenilemesi kış aylarına sığdırılmalıdır. Düşük yükseklikli yapılaşma kuralı, çatı terası ve gölgelik gibi ilavelerin de izin açısından değerlendirilmesini gerektirebilir. Villa projelerinde zemin etüdü ve yamaç drenajı, körfeze bakan cam yüzeylerin seçimi kadar önemlidir. Bu kontroller, iç mekân işlerinden önce yapılmalıdır."
+  },
+  "sss": [
+   [
+    "Göcek'te bir otel veya pansiyona kat eklenebilir mi?",
+    "Göcek'te çok katlı yapılara izin verilmez ve tesisler genellikle iki katlıdır. Bölge 1988'den beri Fethiye-Göcek Özel Çevre Koruma Bölgesi içinde olduğundan plan ve yapılaşma kararları Tabiat Varlıklarını Koruma idaresinin yetkisindedir; parsel bazındaki koşullar proje başında teyit edilmelidir."
+   ],
+   [
+    "Göcek'e malzeme ve ekip ulaşımı nasıl sağlanır?",
+    "Göcek, Dalaman Havalimanı'na yaklaşık 17 km uzaklıktadır ve Dalaman–Fethiye karayolu üzerindeki tünel sayesinde karayolu erişimi kolaydır. Yalnızca denizden ulaşılan koy işletmelerinde ise malzemenin marinadan tekneyle taşınması gerekir; paket boyutları ve yükleme noktası buna göre planlanmalıdır."
+   ]
+  ],
+  "kaynaklar": [
+   "https://en.wikipedia.org/wiki/G%C3%B6cek,_Fethiye",
+   "https://www.cnnturk.com/seyahat/gocek-nerede-goceke-nasil-gidilir-gocek-hakkinda-bilinmesi-gerekenler-1660096",
+   "https://webdosya.csb.gov.tr/db/tabiat/icerikler/gocek-20211124123502.pdf"
+  ]
+ },
+ "dalyan": {
+  "bolge": [
+   "Dalyan, Ortaca ilçesine bağlı bir mahalledir ve Köyceğiz ile birlikte 12 Haziran 1988'de ilan edilen Köyceğiz-Dalyan Özel Çevre Koruma Bölgesi içinde yer alır. Resmî kaynaklar Dalyan'daki konaklama yapılarını düşük yoğunluklu, iki katlı ve doğayla uyumlu olarak tanımlar; Köyceğiz'de de çok katlı yapılaşma sınırlandırılmıştır. Dalyan Çayı'nın karşı kıyısındaki Kaunos antik kenti ve nehrin üzerindeki kayalara oyulmuş Likya kaya mezarları bölgenin simgeleridir.",
+   "İztuzu kumsalı Caretta caretta ve Nil kaplumbağası için önemli bir yuvalama alanıdır; mayıs–ekim arasında 20.00 ile 08.00 saatleri arasında ziyarete kapalıdır ve kumsalda araç kullanılamaz. Köyceğiz Gölü ile deniz arasındaki sazlık kanallarda ulaşım ağırlıklı olarak teknelerle yapılır; nehirde sürat teknesi kullanımı yasaktır. Gölün güneyindeki Sultaniye kaplıcaları ve sığla ormanları da koruma bölgesinin hassas alanlarındandır. Bölgeye en yakın havalimanı Dalaman'dır. Kumsala yakın işlerin takvimi bu kısıtlara göre kurulmalıdır."
+  ],
+  "notlar": {
+   "hospitality": "Dalyan'daki butik otel ve pansiyonlar nehir ve sazlık kenarındaki alçak kotlarda yer aldığından zemin nemi ve yeraltı suyu, iç mekân yenilemesinde ilk ele alınması gereken konulardır. Koruma bölgesinde iki katlı ve düşük yoğunluklu yapılaşma esas alındığından kapasite artırıcı işlemler izin sürecine takılabilir. Kanal kenarındaki tesislere bazı malzemelerin tekneyle ulaştırılması gerekebilir; bu durumda paket boyutları ve iskele kapasitesi önceden belirlenmelidir.",
+   "timber": "Nehir kenarındaki ahşap iskele ve teraslar tatlı-tuzlu su geçişinin yaşandığı, nemin yıl boyu yüksek kaldığı bir ortamda çalışır; suyla temas eden ayaklarda doğal dayanımı yüksek türler veya ayrıştırılmış taşıyıcı detaylar tercih edilmelidir. Sazlık ve sığla ormanı gibi hassas habitatlara komşu alanlarda yapılacak her düzenleme koruma bölgesi idaresinin iznine tabi olabilir. İztuzu kumsalında ise kalıcı ahşap yapı kurulması kısıtlıdır."
+  },
+  "sss": [
+   [
+    "Dalyan'da bir otele yeni kat veya ek bina yapılabilir mi?",
+    "Dalyan, Köyceğiz-Dalyan Özel Çevre Koruma Bölgesi içindedir ve resmî kaynaklar buradaki yapılaşmayı düşük yoğunluklu, iki katlı olarak tanımlar. Ek kat veya bina talepleri plan koşullarına ve Tabiat Varlıklarını Koruma idaresinin onayına bağlı olabilir; proje başında teyit edilmelidir."
+   ],
+   [
+    "İztuzu kumsalındaki kısıtlamalar şantiye çalışmalarını etkiler mi?",
+    "İztuzu, deniz kaplumbağası yuvalama alanıdır; mayıs–ekim arasında 20.00–08.00 saatlerinde ziyarete kapalıdır, işaretli yuva bölgesinde şemsiye ve kazı yasaktır, araç girişine izin verilmez. Kumsala yakın her türlü çalışma bu dönemin dışında ve ilgili idarenin bilgisiyle planlanmalıdır."
+   ]
+  ],
+  "kaynaklar": [
+   "https://webdosya.csb.gov.tr/db/tabiat/icerikler/koyceg-z-20211124130143.pdf",
+   "https://en.wikipedia.org/wiki/Dalyan",
+   "https://en.wikipedia.org/wiki/K%C3%B6yce%C4%9Fiz-Dalyan_Special_Environmental_Protection_Area",
+   "https://en.wikipedia.org/wiki/Dalaman_Airport"
+  ]
+ },
+ "datca": {
+  "bolge": [
+   "Datça yarımadası uzun ve dar bir kara parçasıdır; ilçe merkezi birbirine yakın üç mahalleden, Eski Datça, Reşadiye ve İskele'den oluşur. Yarımada 22 Ekim 1990'da ilan edilen Datça-Bozburun Özel Çevre Koruma Bölgesi içindedir; batı ucundaki Tekir'de Knidos antik kenti yer alır. Resmî kaynaklar, yarımadaya uzun yıllar boyunca karayolu bulunmadığını ve ulaşımın ağırlıklı olarak denizden yapıldığını belirtir. Konaklama butik otel, pansiyon, taş ev ve küçük tatil köylerinden oluşur.",
+   "Marmaris'ten Datça'ya otobüsle yaklaşık bir buçuk saatte ulaşılır; en yakın havalimanı Dalaman'dır. Bodrum'dan kalkan araçlı feribotlar genellikle Datça merkezine yaklaşık 9–10 km uzaklıktaki Körmen limanına yanaşır ve sefer programı mevsime göre değişir. Batıdaki Palamutbükü iskelesi ve uzun plajıyla bilinir. Yarımada Mavi Yolculuk rotalarının da önemli duraklarındandır; son yıllarda kaya tırmanışı için de tercih edilmektedir. Bu ulaşım koşulları, şantiye planlamasının ana girdisidir."
+  ],
+  "notlar": {
+   "hospitality": "Datça'da taş evlerden dönüştürülmüş butik otel ve pansiyonlarda kalın duvarlardaki nem, küçük pencere açıklıkları ve sınırlı tesisat alanı renovasyonun ana belirleyicileridir. Özel Çevre Koruma Bölgesi içinde kütle ve kullanım değişiklikleri Bakanlık onayına tabi olabilir. Yarımadanın tek karayolu bağlantısı nedeniyle eksik malzeme kısa sürede temin edilemez; sipariş listeleri yedekli hazırlanmalı, Bodrum feribotu ise sefer programına göre ikinci bir lojistik seçenek olarak değerlendirilmelidir.",
+   "timber": "Taş yapılarda ahşap doğrama, kiriş ve çatı elemanlarının yenilenmesinde özgün kesit ve görünüşe sadık kalmak, Eski Datça gibi tarihi dokulu mahallelerde beklenen yaklaşımdır. Koylardaki iskele ve platformlar için 2021 genelgesinin sökülebilir malzeme ve ölçü sınırları ile koruma bölgesi koşulları birlikte değerlendirilmelidir. Rüzgâra açık burunlarda gölgelik ve pergola sistemlerinde sağlam ankraj ile hızlı toplanabilir örtüler tercih edilmelidir.",
+   "architecture": "Datça'daki villalarda düşük yoğunluklu yapılaşma ve doğal peyzaj, yeni eklemelerin mevcut taş duvar, zeytin ve badem ağaçlarıyla birlikte tasarlanmasını gerektirir. Uzak koylardaki yapılara ulaşan yollar dar ve virajlı olabileceğinden büyük cam, havuz ekipmanı ve prefabrik elemanlar için taşıma yöntemi keşifte belirlenmelidir. Sahiplerin sezon dışında bölgede bulunmadığı projelerde düzenli raporlama baştan kurgulanmalıdır. Bu raporlama, onay süreçlerini de hızlandırır."
+  },
+  "sss": [
+   [
+    "Datça'ya malzeme sevkiyatında hangi seçenekler vardır?",
+    "Ana güzergâh Marmaris üzerinden gelen karayoludur; Marmaris'ten otobüsle yaklaşık bir buçuk saat sürer. Bodrum'dan kalkan araçlı feribotlar Datça merkezine yaklaşık 9–10 km mesafedeki Körmen limanına yanaşır, ancak sefer sıklığı mevsime göre değişir. Sevkiyat planı kurulmadan önce güncel feribot programı teyit edilmelidir."
+   ],
+   [
+    "Datça'da bir yapıda yenileme için hangi idare yetkilidir?",
+    "Datça, 1990'dan beri Datça-Bozburun Özel Çevre Koruma Bölgesi içindedir; plan ve yapılaşma kararlarında Tabiat Varlıklarını Koruma Genel Müdürlüğü yetkilidir. Knidos çevresi gibi arkeolojik alanlarda ayrıca koruma kurulu izni gerekebilir; ruhsat ve izin süreçleri proje başında ilgili idarelerden teyit edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://webdosya.csb.gov.tr/db/tabiat/icerikler/datca-20211124122758.pdf",
+   "https://en.wikipedia.org/wiki/Dat%C3%A7a",
+   "https://ktb.gov.tr/EN-36209/how-to-get.html",
+   "https://www.feribotseferleri.com.tr/seferler/bodrum-datca",
+   "https://www.ntv.com.tr/turkiye/sahillere-iskele-yasagi81-ile-yeni-genelge,J-0JcUigpEKMA2DCKY5IOw"
+  ]
+ },
+ "akyaka": {
+  "bolge": [
+   "Akyaka, Ula ilçesine bağlı, Gökova Körfezi'nin doğu ucunda yer alan bir mahalledir ve 1988'de ilan edilen Gökova Özel Çevre Koruma Bölgesi içindedir. Yerleşimin mimari kimliğini, geleneksel Ula evlerini yeniden yorumlayan ve kendi evi için 1983'te Ağa Han Mimarlık Ödülü alan Nail Çakırhan'ın üslubu belirler: ahşap balkonlar, geniş saçaklar, kiremit çatılar ve süslü tavanlar. Akyaka 2011'de Cittaslow (Sakin Şehir) ağına katılmıştır.",
+   "Bakanlığın 2023 tarihli plan raporuna göre 1997 planı yüzde 30–40 eğimli alaturka kiremit çatıyı, ahşap saçağı ve parapetsiz çatıyı esas alır; yapı yükseklikleri bir kat için 3,50, iki kat için 6,50 metredir. Son yıllarda onaylanan planlar mahkemece iptal edilmiştir. Akyaka, Muğla'ya yaklaşık 24 km, Dalaman Havalimanı'na yaklaşık 65 km uzaklıktadır; Sakar Geçidi'nden inen virajlı yolun dibindedir. Bu güzergâh, ağır ve uzun yüklerin taşınmasında dikkate alınmalıdır."
+  ],
+  "notlar": {
+   "hospitality": "Akyaka'daki pansiyon ve butik otellerde cephe açıklıklarının cephe alanının yüzde 30'unu geçmemesi, kapalı çıkmaların bir metreyle sınırlı tutulması ve parapetsiz kiremit çatı gibi kurallar, büyük cam yüzey veya teras çatı isteyen yenileme taleplerini doğrudan etkiler. Plan durumu mahkeme kararlarıyla değiştiğinden, yürürlükteki hükümler proje başında Ula Belediyesi ve Tabiat Varlıklarını Koruma idaresinden teyit edilmelidir. Bu kontrol, tasarım aşamasından önce yapılmalıdır.",
+   "timber": "Akyaka mimarisinde ahşap yalnızca kaplama değil, kimliğin kendisidir: plan hükümleri 0,50–1,00 metre arası saçaklarda ahşap kullanımını esas alır; balkon, korkuluk ve tavan detayları da ahşaptır. Yenilemede kesit, oran ve renk mevcut dokuya uyumlu seçilmeli, yerel hava koşullarında açıkta kalan saçak altları ve balkon döşemeleri için düzenli koruyucu bakım programı kurulmalıdır. Azmak kenarındaki nem bu bakım aralığını kısaltabilir.",
+   "architecture": "Akyaka birinci derece deprem bölgesindedir ve plan raporu kıyı kesiminde yeraltı suyunun yaklaşık 5 metrede bulunduğunu, bazı alanların mühendislik önlemi gerektirdiğini belirtir. Restoran ve kafe yenilemelerinde zemin etüdü, ahşap ağırlıklı cephe estetiğinin arkasındaki taşıyıcı sistemin değerlendirilmesiyle birlikte yapılmalıdır. Kadın Azmağı çevresindeki işletmelerde atık su ve kıyı düzenlemeleri ayrıca izne tabi olabilir. Bu değerlendirme, tasarım kararlarından önce yapılmalıdır."
+  },
+  "sss": [
+   [
+    "Akyaka'da bir yapının çatısını teras çatıya dönüştürmek mümkün mü?",
+    "1997 tarihli plan hükümleri yüzde 30–40 eğimli, kiremit kaplı çatıyı zorunlu tutar ve çatılarda parapete izin vermez. Bu nedenle teras çatı dönüşümü bu kurallarla bağdaşmaz. Akyaka'da plan durumu mahkeme kararlarıyla değiştiğinden güncel hükümler proje başında ilgili idareden teyit edilmelidir."
+   ],
+   [
+    "Akyaka'da cephe yenilemesinde hangi malzemeler beklenir?",
+    "Plan hükümlerine göre taş duvarlar yöresel dokuyu yansıtmak üzere sıvasız bırakılabilir, diğer duvarlar sıvanıp beyaz badana ile boyanır; saçaklarda ahşap kullanımı esastır ve açıklıklar cephe alanının yüzde 30'unu geçemez. Uygulamadan önce güncel plan notları ilgili idareden teyit edilmelidir."
+   ]
+  ],
+  "kaynaklar": [
+   "https://webdosya.csb.gov.tr/db/mugla/duyurular/akyaka_arastirma_aciklama_raporu_20.12.2023-20240105161933.pdf",
+   "https://webdosya.csb.gov.tr/db/tabiat/icerikler/gokova-20211124130922.pdf",
+   "https://en.wikipedia.org/wiki/Akyaka,_Ula"
+  ]
+ }
+}

@@ -9,8 +9,8 @@
   }
   function load() {
     if (LOCS) return Promise.resolve();
-    return Promise.all([fetch("/assets/data/lokasyonlar.json").then(function (r) { return r.json(); }),
-                        fetch("/assets/data/bolge-hizmet.json").then(function (r) { return r.json(); })])
+    return Promise.all([fetch("/veri/lokasyonlar.json?v=" + (q.getAttribute("data-v") || "")).then(function (r) { return r.json(); }),
+                        fetch("/veri/bolge-hizmet.json?v=" + (q.getAttribute("data-v") || "")).then(function (r) { return r.json(); })])
       .then(function (d) { LOCS = d[0]; SVC = d[1]; LOCS.forEach(function (x) { x.k = norm(x.n + " " + x.il); }); SVC.forEach(function (x) { x.k = norm(x.n + " " + x.il); }); });
   }
   function li(href, title, meta) {
