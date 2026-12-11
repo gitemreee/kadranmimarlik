@@ -6,12 +6,12 @@ Kaynak: `dist/` (build çıktısı). Komut: `python3 scripts/seo_audit.py --buil
 
 | Ölçüt | Değer |
 |---|---|
-| HTML sayfa (404 hariç) | 279 |
-| İndekslenebilir | 264 |
+| HTML sayfa (404 hariç) | 283 |
+| İndekslenebilir | 268 |
 | noindex | 15 |
 | 301 yönlendirme kuralı | 46 |
 | Sitemap dosyası | 11 |
-| Sitemap URL | 264 |
+| Sitemap URL | 268 |
 | Kırık iç bağlantı (404) | 0 |
 | Yönlendirmeye giden iç bağlantı | 0 |
 | Yinelenen başlık | 0 |
@@ -26,7 +26,7 @@ Kaynak: `dist/` (build çıktısı). Komut: `python3 scripts/seo_audit.py --buil
 | Düşük içerik (<300 kelime) | 13 |
 | Başlık uzunluğu dışı (20–75) | 0 |
 | Açıklama uzunluğu dışı (70–170) | 0 |
-| Build süresi | 1.0 sn |
+| Build süresi | 1.1 sn |
 
 ## Durum kodları
 
@@ -42,7 +42,7 @@ Statik çıktıdaki tüm sayfalar 200 döner; `_redirects` içindeki 46 kural 30
 | Tanımlı lokasyon hizmeti | 11 |
 | İndekslenebilir il sayfası | 4 |
 | İndekslenebilir bölge sayfası | 62 |
-| İndekslenebilir lokasyon-hizmet sayfası | 136 |
+| İndekslenebilir lokasyon-hizmet sayfası | 140 |
 | Aramada bulunabilen il+ilçe | 1054 |
 | Kendi sayfasına bağlanan il+ilçe | 64 |
 | Sayfa kapsama oranı (il+ilçe) | %6.1 |

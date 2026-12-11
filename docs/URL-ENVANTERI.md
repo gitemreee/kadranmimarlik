@@ -76,6 +76,7 @@
 | /canakkale/bozcaada/iroko-decking/ | tr | location-services | - |
 | /canakkale/bozcaada/otel-restorasyonu/ | tr | location-services | - |
 | /canakkale/gokceada/ | tr | districts | - |
+| /canakkale/gokceada/iroko-decking/ | tr | location-services | - |
 | /canakkale/gokceada/otel-restorasyonu/ | tr | location-services | - |
 | /cerez-politikasi/ | tr | pages | - |
 | /en/ | en | en | en:/en/, tr:/ |
@@ -97,6 +98,7 @@
 | /en/uae/iroko-decking-supply/ | en | en | - |
 | /erzurum/palandoken/ | tr | districts | - |
 | /erzurum/palandoken/ahsap-cephe-kaplama/ | tr | location-services | - |
+| /erzurum/palandoken/otel-mobilyalari/ | tr | location-services | - |
 | /erzurum/palandoken/otel-renovasyonu/ | tr | location-services | - |
 | /hakkimizda/ | tr | pages | - |
 | /havuz-kenari-decking/ | tr | timber | - |
@@ -186,6 +188,8 @@
 | /katalog/ | tr | pages | en:/en/catalogue/, tr:/katalog/ |
 | /kayseri/erciyes/ | tr | districts | - |
 | /kayseri/erciyes/ahsap-cephe-kaplama/ | tr | location-services | - |
+| /kayseri/erciyes/otel-mobilyalari/ | tr | location-services | - |
+| /kayseri/erciyes/otel-renovasyonu/ | tr | location-services | - |
 | /kocaeli/kartepe/ | tr | districts | - |
 | /kocaeli/kartepe/ahsap-cephe-kaplama/ | tr | location-services | - |
 | /kocaeli/kartepe/otel-mobilyalari/ | tr | location-services | - |
